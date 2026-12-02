@@ -4,6 +4,11 @@
 # an aspect position, re-stamped with that position, and gen-rules looks its closures up through the
 # element's own view, so `coat` serves what `pocket` serves. Before, the carrier reached the guard-record
 # arm, which read a `condition` a carrier does not have, and aborted uncatchably.
+# A carrier's TERM identity is the one mint over its fragments (den-hoag-47cn): `tippet`, a first-order
+# guard beside a plain definition, keys `guard-carrier:…`; `pocket` holds a module function's applied
+# element, which is sealed, so its term has no identity and `guardKey` refuses by name, catchably (the
+# message is `ci/refusals/` row `a-guard-carrier-holding-a-module-function-has-no-term-identity`).
+# Before, `pocket` keyed by source position (`guard-loc:pocket`) and `tippet` by a digest outside the mint.
 {
   genRules,
   genAspects,
@@ -40,6 +45,8 @@ let
     (load "gen-demo:coat:tuck" { aspects.pocket = tuck; })
     (load "gen-demo:coat:hem" { aspects.pocket = { config, ... }: { includes = [ hem ]; }; })
     ({ config, ... }: { config.aspects.coat.includes = [ config.aspects.pocket ]; })
+    { aspects.tippet = genAspects.guard (genAspects.pred.has "thimble") { description = "tippet"; }; }
+    { aspects.tippet.description = "tippet-plain"; }
   ];
   fire =
     (genAspects.mkGuardVocab (
@@ -79,4 +86,7 @@ in
   carriedByValueRegistrations = builtins.length (genRules.registrations tree.config.lambdas);
   carriedByValueCoat = served tree.config.aspects.coat;
   carriedByValuePocket = served tree.config.aspects.pocket;
+  carriedByValueTippetKey = genAspects.guardKey tree.config.aspects.tippet;
+  carriedByValuePocketKeyRefused =
+    !(builtins.tryEval (genAspects.guardKey tree.config.aspects.pocket)).success;
 }
