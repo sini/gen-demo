@@ -63,11 +63,11 @@
     },
     "gen-algebra": {
       "locked": {
-        "lastModified": 1796284901,
-        "narHash": "sha256-5dGUOgKg28ZV/oWs3tCnPTG6cRLjqfv+P4EWBl37v7k=",
+        "lastModified": 1796404141,
+        "narHash": "sha256-vrGhwSJJmJGoM7QwG8xO9wFBajDEgaRBmM6qpr0l18o=",
         "owner": "sini",
         "repo": "gen-algebra",
-        "rev": "fe2e5009d91d5960b179e1995ae755b4a4129b3f",
+        "rev": "c27851ceddc8961518689a6c83fa1acd6be1d681",
         "type": "github"
       },
       "original": {
@@ -413,11 +413,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796290337,
-        "narHash": "sha256-NLcfC8LWHV7RC51z25OX9+BjQ0Mu7HX9kVsF46+2TRw=",
+        "lastModified": 1796407471,
+        "narHash": "sha256-K+fagGRH8QrzZu5WiQoUSLuVZUF8UuhsiU9ZlvGxYSs=",
         "owner": "sini",
         "repo": "gen-merge",
-        "rev": "2f10ff9a22ca7bdabf1cbba1f93f4a103efd87ab",
+        "rev": "c08e1e49da51ab472793eee35de6ee91f462afa4",
         "type": "github"
       },
       "original": {
@@ -610,11 +610,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796292465,
-        "narHash": "sha256-6MAPQI+Q+1lE28xwC8ZltTh373asZWrQRb7Onkoc1YU=",
+        "lastModified": 1796404162,
+        "narHash": "sha256-g0xmk9EznlrWs12EiPBRTyuT/W6d4+uOKEUo/oIxHj4=",
         "owner": "sini",
         "repo": "gen-select",
-        "rev": "d8e23089bb6a5c10b11113b8e8617bdcef3d3ad7",
+        "rev": "c56ee13c2476f3589cc37684bd182bfd69df794f",
         "type": "github"
       },
       "original": {
@@ -684,11 +684,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796284926,
-        "narHash": "sha256-BS2y31kDtSTfqLvdJYyncA5c6wqjmI+q5eY1F8BOjb4=",
+        "lastModified": 1796404182,
+        "narHash": "sha256-WDoD4ODhlEyasLNinQgEHaaFVSzuSxdtiy+WI6SdCeE=",
         "owner": "sini",
         "repo": "gen-types",
-        "rev": "3b217efd33c68cdc7e2aaacb70f1ec47401e45f8",
+        "rev": "641ddba5b468007fbed16deb8b3d6ae8b3d3cce8",
         "type": "github"
       },
       "original": {

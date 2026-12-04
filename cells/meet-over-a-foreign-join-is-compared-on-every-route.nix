@@ -2,10 +2,10 @@
 # own types, once wrapped by a nixpkgs `addCheck`, is met over a FOREIGN join, and that met record takes one regime,
 # COMPARED, whichever route builds it: the leaf meet (`int`), the meet a union hides a module set in (`either str
 # submodule`), and the record carried at the bare module-set join. On every route it is not minted, it is one type with
-# itself and a different one from a second declaration of the same pair (a decision, no identity: ADR-0034), nixpkgs'
-# `valueMeta` is served for it where both declarations admit the value, and refused where the wrapper's check rejects
-# it, as its value is (ADR-0039). Red where a route mints (the twin refused), or the metadata is refused at a good value
-# or served at a bad one, or a value moves.
+# itself and refused by name against a second declaration of the same pair (a decision, no identity: ADR-0034; no mint
+# and not provably one value: den-hoag-jv430 Q3 "A"), nixpkgs' `valueMeta` is served for it where both declarations
+# admit the value, and refused where the wrapper's check rejects it, as its value is (ADR-0039). Red where a route
+# mints (`minted` true), or the metadata is refused at a good value or served at a bad one, or a value moves.
 {
   asserts,
   genMerge,
@@ -90,7 +90,7 @@ in
       in
       x.minted == false
       && x.self == true
-      && x.twin == false
+      && x.twin == "REFUSED"
       && x.served
       && x.refused == "REFUSED"
       && x.value == routes.${n}.good

@@ -19,7 +19,8 @@
 #   4. the search runner is RETIRED (den-hoag-b7u1v): gen-algebra publishes no `search`, so no key
 #      site reads the regime outside the regime's own readers;
 #   5. the UNMIGRATED regime decides on content, not the name — one program point, one shared `fn`,
-#      differing inert `closure` ⇒ unequal, while an equal closure still identifies. It is the
+#      differing inert `closure` ⇒ refused by name (no mint, not provably one value: den-hoag-jv430
+#      Q3 "A"), while an equal closure still identifies. It is the
 #      witness of ADR-0034's deleted name arm: a gen-algebra that still decides an unmigrated pair on
 #      `name` alone calls this pair equal;
 #   6. a `//` copy of a registered construction (an extension, another construction's subject carried
@@ -107,9 +108,9 @@ in
     && !(sealedEq { zz = "v"; } { zz = "w"; })
     # 4 — the search runner is retired (den-hoag-b7u1v): no key site outside the regime readers
     && !(genAlgebra ? search)
-    # 5 — the unmigrated regime: same name, differing closure, unequal
+    # 5 — the unmigrated regime: same name, differing closure, refused by name
     && regimeTagOf (identityOf unmigrated) == "u"
-    && !(conservativeEq unmigrated (unmigrated // { closure.thread = "woad"; }))
+    && !(decides (conservativeEq unmigrated (unmigrated // { closure.thread = "woad"; })))
     && conservativeEq unmigrated (unmigrated // { closure.thread = "madder"; })
     # 6 — a `//` copy of a construction is not the value its producer completed: refused by name,
     # never decided by the subject it carried over

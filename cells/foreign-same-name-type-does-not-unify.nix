@@ -3,10 +3,10 @@
 # `lib.extend`, a gen-merge `mkOptionType` named `int`, and nixpkgs' own `nonEmptyListOf str` (whose
 # name is `listOf`) all carry another type's name and structure with a different check. The hub's
 # `typeEq` minted each of them as the type whose name it carries and answered `true`. A foreign
-# record is now compared, never minted from its name (ADR-0034). `_intern` is the adverse interning
+# record is now compared, never minted from its name (ADR-0034), and an unminted pair that is not
+# provably one value is refused by name (den-hoag-jv430 Q3 "A"). `_intern` is the adverse interning
 # order. Live controls: each fixture pair really accepts different values, and a type still equals
-# itself, a shared binding and its `// { }` copy, so a `typeEq` answering `false` to everything
-# cannot pass.
+# itself, a shared binding and its `// { }` copy, so a `typeEq` refusing everything cannot pass.
 {
   asserts,
   genMerge,
@@ -46,6 +46,7 @@ in
           check = v: builtins.isInt v && v > 100;
         };
         x = t.listOf t.str;
+        refused = e: !(builtins.tryEval e).success;
       in
       !(pt.int.check 1)
       && qt.int.check 1
@@ -53,11 +54,11 @@ in
       && !(gB.check 5)
       && !((t.nonEmptyListOf t.str).check [ ])
       && x.check [ ]
-      && !(typeEq pt.int t.int)
-      && !(typeEq pt.int qt.int)
-      && !(typeEq gA gB)
-      && !(typeEq gA t.int)
-      && !(typeEq (t.nonEmptyListOf t.str) x)
+      && refused (typeEq pt.int t.int)
+      && refused (typeEq pt.int qt.int)
+      && refused (typeEq gA gB)
+      && refused (typeEq gA t.int)
+      && refused (typeEq (t.nonEmptyListOf t.str) x)
       && typeEq t.int t.int
       && typeEq gA gA
       && typeEq x x

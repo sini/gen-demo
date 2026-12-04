@@ -6,8 +6,9 @@
 #      its options dropped) keeps the mark, and is refused by name, never answered `true`;
 #   2. nixpkgs `addCheck` over `int`, re-tied as gen-merge's import door re-ties it, keeps `int`'s mark
 #      beside a rewritten check, and is compared, so it is not `int`;
-#   3. two foreign records with a back-edge (`description` is the record) decide `false` before `==`
-#      walks the edge, where the bare record `==` aborts the evaluator uncatchably.
+#   3. two foreign records with a back-edge (`description` is the record) are told apart before `==`
+#      walks the edge, where the bare record `==` aborts the evaluator uncatchably; carrying no mint,
+#      they are refused by name rather than called different (den-hoag-jv430 Q3 "A").
 # Each has an honest twin deciding `true`, so a relation refusing or separating everything cannot pass.
 {
   asserts,
@@ -64,7 +65,7 @@ in
     && eq grommet grommet
     && !(eq int short)
     && eq short short
-    && !(eq g (mk 2))
+    && !(decides (eq g (mk 2)))
     && eq g g
   );
 }
