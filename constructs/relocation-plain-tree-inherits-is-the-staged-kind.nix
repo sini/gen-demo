@@ -1,21 +1,16 @@
-# ── C21 — THE SCHEMA-INHERITANCE RELOCATION, AND ITS DEPRECATED SPELLING READ AS `inherits` ──
+# ── C21 — THE SCHEMA-INHERITANCE RELOCATION: A PLAIN-TREE `inherits` IS THE STAGED KIND ──
 # (ADR-0016 ruling 7, ADR-0033, ADR-0025 item 1). §2.6 of the relocation moved every kind
 # declaration off the live `config.schema.<k>` crossing and onto gen-schema's staged `evalSchema`
-# pass, where a parent travels as a NAME instead of being read out of the tree being declared.
-# gen-schema reads the deprecated spelling as `inherits`, with a warning (den-hoag-cxlc0, the alias
-# ruling): a kind value in a kind entry's `imports` is a value test's to see, and its name is
-# recorded where a declared parent's would be.
+# pass, where a parent travels as a NAME instead of being read out of the tree being declared. On a
+# plain module tree the kind entry desugars the same `inherits` onto the parent read off that tree
+# (den-hoag-8c8pr), so one declaration composes one kind on either tree.
 #
 # THREE ARMS, ONE COMPOSITION ATTRIBUTE APART, over the corpus's real instrument: gen-aspects'
 # own `schemaOption`, `mkInstanceRegistry`, and C17's `extraModules` inlet.
-#   head       — the DEPRECATED idiom, `imports = [ config.schema.hank ]`, read as
-#                `inherits = [ "hank" ]`: the same kind as `relocated`, and it warns.
+#   head       — `inherits = [ "hank" ]` on a plain `evalModuleTree`, desugared by the kind entry:
+#                the same kind as `relocated`.
 #   relocated  — `inherits = [ "hank" ]`, resolved by the staged pass.
 #   no-inherit — the same staged tree with the parent dropped: the PERTURBATION.
-#
-# The head arm is not rebuilt through the hand-applied functor, which composes unaliased: that form
-# is a member of the alias's declared exception, and making it the corpus's reference value would
-# let closing the exception silently change a pinned relation.
 #
 # `hank` carries ONE primitive option, so it enters the identity key set (`name`/`selvage`/
 # `spool` against `name`/`spool`): dropping the inheritance moves the KEY SET, which is where the
@@ -56,7 +51,7 @@ let
         { config, ... }:
         {
           config.schema.hank = c21Parent;
-          config.schema.thimble = c21ThimbleWith { imports = [ config.schema.hank ]; };
+          config.schema.thimble = c21ThimbleWith { inherits = [ "hank" ]; };
         }
       )
     ]).config.schema;
