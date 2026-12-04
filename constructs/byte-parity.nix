@@ -1,7 +1,7 @@
 # ── T2b — the incremental plane's byte-parity cell (ADR-0008) ──
-{ inputs, lib }:
+{ inputs }:
 let
-  roster = inputs.gen.lib.mkGenLibs { inherit lib; };
+  roster = inputs.gen.lib.roster;
 
   t2bCtors = {
     genMerge = roster.merge;

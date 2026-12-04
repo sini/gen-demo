@@ -21,7 +21,7 @@ let
   # `builtins.fetchTarball`, which a GitHub 403 failed; den-hoag-7h4ev).
   src = segs: (builtins.foldl' (i: s: i.inputs.${s}) inputs.gen segs).outPath;
   built = door.modules.merge;
-  roster = door.mkGenLibs { };
+  roster = door.roster;
   tag =
     l:
     l.marker or (
