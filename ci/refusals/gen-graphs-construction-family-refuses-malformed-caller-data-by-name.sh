@@ -5,7 +5,7 @@
 # with interpreter text (`expected a string but found an integer`, `attribute 'id' missing`). The
 # refusal now names the door, the field and the element's position. The unplanted arms build the
 # same two graphs well-formed and assert a STDOUT VALUE, so a constructor that refused everything
-# cannot pass them. Every addressing is bound in the prelude: a `}` inside a `${row100/BODY/...}`
+# cannot pass them. Every addressing is bound in the prelude: a `}` inside a `${row_gen_graphs_construction_family_refuses_malformed_caller_data_by_name/BODY/...}`
 # replacement would end the expansion early.
 row_gen_graphs_construction_family_refuses_malformed_caller_data_by_name='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;

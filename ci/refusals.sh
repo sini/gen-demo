@@ -9,8 +9,7 @@
 # UNPIPED: a piped `$?` reports the last stage of the pipe, not nix's.
 #
 # THE ROWS ARE FILES. Every `ci/refusals/*.sh` is one row (or one group of rows sharing a prelude),
-# named for the row (den-hoag-nv8fd; a pre-name `row<n>` resolves through `legacy-ids.nix`) and
-# sourced below in file-name order; this script holds only the `check`
+# named for the row (den-hoag-nv8fd) and sourced below in file-name order; this script holds only the `check`
 # function, the engines, the cross-row control and the exit. A new row lands by adding one file --
 # see README.md, "Adding a construct, a cell or a refusal row".
 #
@@ -325,15 +324,15 @@ done
 # Extended to rows 75/76, the rows 10/11 case at gen-select's two kind-admission doors: the two
 # refusals share every token but the site naming itself, so a leak either way would mean the by-name
 # half is matching the library rather than the door.
-# Extended to row87 against row76: both refuse at `adapters.registry.mkContext`, row76 a `kind`
-# argument with no mark and row87 a `kindFor` returning a kind NAME, so they are the pair most able to
-# cross-match by accident at that door; and row86 against row87, the two kind-NAME refusals, one at
-# the matcher and one at the adapter. Extended to row89 against row82: the same `selvage` pair and
-# the same sealed-collision sentence, refused at gen-select's `selectorEq` (row89) and at gen-schema's
-# `kindEq` (row82), so only the door prefix tells them apart and a leak either way would mean the
-# by-name half is matching the sentence rather than the site. Extended to row117 against row89: the same
+# Extended to `kindfor-returning-the-kind-value-answers` against `same-minted-kind-builds-a-context-that-answers`: both refuse at `adapters.registry.mkContext`, `same-minted-kind-builds-a-context-that-answers` a `kind`
+# argument with no mark and `kindfor-returning-the-kind-value-answers` a `kindFor` returning a kind NAME, so they are the pair most able to
+# cross-match by accident at that door; and `kind-is-keyed-by-its-minted-identity` against `kindfor-returning-the-kind-value-answers`, the two kind-NAME refusals, one at
+# the matcher and one at the adapter. Extended to `entity-of-a-sealed-only-kind-collision` against `sealed-only-kind-collision`: the same `selvage` pair and
+# the same sealed-collision sentence, refused at gen-select's `selectorEq` (`entity-of-a-sealed-only-kind-collision`) and at gen-schema's
+# `kindEq` (`sealed-only-kind-collision`), so only the door prefix tells them apart and a leak either way would mean the
+# by-name half is matching the sentence rather than the site. Extended to `product-coordinate-of-a-sealed-only-kind-collision` against `entity-of-a-sealed-only-kind-collision`: the same
 # `selvage` pair and the same sentence again, refused at `selectorEq` on two `entity` selectors
-# (row89) and on two `adapters.product.coord` selectors (row117), so only the parenthesised site tells
+# (`entity-of-a-sealed-only-kind-collision`) and on two `adapters.product.coord` selectors (`product-coordinate-of-a-sealed-only-kind-collision`), so only the parenthesised site tells
 # them apart.
 if grep -qF "unresolved relatum 'pewter'" "$tmpdir/policy-relatum-not-in-frozen-red.err"; then
   echo "FAIL control: binding-relatum-minted-in-the-same-pass's message leaked into policy-relatum-not-in-frozen's refusal"

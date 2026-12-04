@@ -6,7 +6,7 @@
 # whatever the "type" said. The unplanted arm applies the same constructor and asserts a STDOUT VALUE,
 # so a fold that refused every element cannot pass it; the planted arm's message names the element's
 # position and the reason. Every addressing is bound in the prelude: a `}` inside a
-# `${row95/BODY/...}` replacement would end the expansion early.
+# `${row_non_type_in_an_element_position/BODY/...}` replacement would end the expansion early.
 row_non_type_in_an_element_position='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   genMerge = gen.lib.modules.merge;

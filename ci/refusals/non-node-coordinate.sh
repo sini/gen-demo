@@ -6,7 +6,7 @@
 # it through the same pointwise not-a-node door as `cell`. The unplanted arm fibers on a registry
 # entry and asserts a STDOUT VALUE, so a `fiber` that refused everything cannot pass it; the slice arm
 # fixes a real node and a non-node, and the refusal names the non-node's dim. Every addressing is
-# bound in the prelude: a `}` inside a `${row91/BODY/...}` replacement would end the expansion early.
+# bound in the prelude: a `}` inside a `${row_non_node_coordinate/BODY/...}` replacement would end the expansion early.
 row_non_node_coordinate='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   genProduct = gen.lib.substrate.product;

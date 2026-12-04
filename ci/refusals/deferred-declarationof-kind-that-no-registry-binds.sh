@@ -5,7 +5,7 @@
 # reference in, so the value is refused rather than served raw. The unplanted arm binds the same type
 # through `mkInstanceRegistry` and asserts a STDOUT VALUE, the resolved declaration's field, so a
 # schema that refused every deferred declaration cannot pass it. Every addressing is bound in the
-# prelude: a `}` inside a `${row142/BODY/...}` replacement would end the expansion early.
+# prelude: a `}` inside a `${row_deferred_declarationof_kind_that_no_registry_binds/BODY/...}` replacement would end the expansion early.
 row_deferred_declarationof_kind_that_no_registry_binds='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   schema = gen.lib.substrate.schema;

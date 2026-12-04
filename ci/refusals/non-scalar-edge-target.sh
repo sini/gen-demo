@@ -8,7 +8,7 @@
 # and, since OQ13 closed the scalar residue (arm a, 2026-09-26: a node id is a string), an int, bool
 # or float target too, the same way. The unplanted arm walks a string graph and asserts a STDOUT
 # VALUE, so a door that refused everything cannot pass it. Every addressing is bound in the prelude:
-# a `}` inside a `${row106/BODY/...}` replacement would end the expansion early.
+# a `}` inside a `${row_non_scalar_edge_target/BODY/...}` replacement would end the expansion early.
 row_non_scalar_edge_target='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   genGraph = gen.lib.substrate.graph;

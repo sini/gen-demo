@@ -4,7 +4,7 @@
 # `sealed` is `loom` whose own relation refuses every partner; declared SECOND it decides and
 # refuses, declared FIRST it is the partner `loom` decides against, and it merges. Before e07bf both
 # halves were inverted. The planted stderr is row 30's template, so this row stays out of the
-# cross-row control, as row34 does.
+# cross-row control, as `refinement-over-a-foreign-parametric-base-is-discriminated-at-its-parameter` does.
 row_redeclared_options_type_is_decided_by_the_later_declaration='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   lib = (builtins.getFlake (toString ./.)).inputs.nixpkgs.lib;

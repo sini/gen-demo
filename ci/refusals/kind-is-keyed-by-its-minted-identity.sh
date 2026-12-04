@@ -8,8 +8,8 @@
 # declarations; the unplanted arms assert a STDOUT VALUE, so a library that refused everything, or
 # never matched, cannot pass them.
 # ★ TWO ROWS, because a kind NAME is refused at two different doors: the matcher, when a projection
-# carries a name where the kind's key belongs (row86), and the registry adapter, when `kindFor`
-# returns a name (row87). A name is a reference; resolving it needs the shared resolver.
+# carries a name where the kind's key belongs (`kind-is-keyed-by-its-minted-identity`), and the registry adapter, when `kindFor`
+# returns a name (`kindfor-returning-the-kind-value-answers`). A name is a reference; resolving it needs the shared resolver.
 rowIdentityHeader='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   genSelect = gen.lib.substrate.select;

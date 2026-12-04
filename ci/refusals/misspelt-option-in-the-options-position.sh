@@ -6,7 +6,7 @@
 # In the options position it is refused when `pathsBetween opts` is formed, before any record or
 # end ids, naming the door, the field and the accepted set. The unplanted arm is the same door
 # under `{ }`, over the same record and start, and asserts the answer, so a door that refused
-# everything cannot pass it. Every arm is bound in the prelude: a `}` inside a `${row113/BODY/...}`
+# everything cannot pass it. Every arm is bound in the prelude: a `}` inside a `${row_misspelt_option_in_the_options_position/BODY/...}`
 # replacement would end the expansion early.
 row_misspelt_option_in_the_options_position='let
   genGraph = (builtins.getFlake (toString ./.)).inputs.gen.lib.substrate.graph;

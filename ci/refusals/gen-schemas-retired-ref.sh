@@ -5,7 +5,7 @@
 # tombstone so a caller meets a refusal that names the new constructor instead of a missing
 # attribute. The unplanted arm builds the same field through `declarationOf` and asserts a STDOUT
 # VALUE, its type name, so a schema that refused everything cannot pass it. Every addressing is
-# bound in the prelude: a `}` inside a `${row101/BODY/...}` replacement would end the expansion early.
+# bound in the prelude: a `}` inside a `${row_gen_schemas_retired_ref/BODY/...}` replacement would end the expansion early.
 row_gen_schemas_retired_ref='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   schema = gen.lib.substrate.schema;

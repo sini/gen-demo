@@ -5,7 +5,7 @@
 # named demand `getRepresentative`, tagged; the raw `get` refuses by name before evaluating. The
 # unplanted arm reads the same instance through `getRepresentative` and asserts a STDOUT VALUE, so an
 # evaluator refusing every demand cannot pass it. Every addressing is bound in the prelude: a `}`
-# inside a `${row103/BODY/...}` replacement would end the expansion early.
+# inside a `${row_raw_get_on_a_quotient_converged_instance/BODY/...}` replacement would end the expansion early.
 row_raw_get_on_a_quotient_converged_instance='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   S = gen.lib.substrate.scope;

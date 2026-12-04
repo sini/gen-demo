@@ -31,7 +31,7 @@ check "T5 attrs-as-a-nullary-container-strategy planted   (two files, the SAME k
   "$tmpdir/attrs-as-a-nullary-container-strategy-red.err"
 
 # Row 26's third and fourth arms are a CONTROL and its `catchable` twin, not unplanted counterparts,
-# so they are labelled with distinct words and stay outside the pairing population the way row24's
+# so they are labelled with distinct words and stay outside the pairing population the way `spawned-key-colliding-with-an-already-registered-nodes-id`'s
 # `catchable` does. `attrsOf int` over the SAME rejected definition used to abort uncatchably, which
 # is what this control once pinned as the partition keeping `attrs` apart. gen-merge 5npwi fixed that
 # abort: `attrs` and `attrsOf` now both check their domain through one `refusingOutside` binding, so

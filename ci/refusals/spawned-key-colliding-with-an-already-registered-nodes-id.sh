@@ -24,7 +24,7 @@ in builtins.toJSON (genScope.eval { } {
 row_spawned_key_colliding_with_an_already_registered_nodes_id="${row24Base//KEYNAME/warp}"
 row_spawned_key_colliding_with_an_already_registered_nodes_idplanted="${row24Base//KEYNAME/bobbin}"
 
-# Mirrors row17's own idiom exactly: a standalone literal wrapping the PLANTED construction's
+# Mirrors `forged-registry-refuses-catchably`'s own idiom exactly: a standalone literal wrapping the PLANTED construction's
 # `.allNodeIds` in `tryEval`+`deepSeq`, so `want_stdout CAUGHT` at exit 0 is the only arm that tells a
 # caught refusal apart from an uncatchable abort that happens to print similar words.
 row_spawned_key_colliding_with_an_already_registered_nodes_idcatch='let

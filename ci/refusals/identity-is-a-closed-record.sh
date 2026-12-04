@@ -7,7 +7,7 @@
 # would drop that key before `apply` saw it); a function definition is outside the leaf's domain.
 # The unplanted arm asserts a STDOUT VALUE -- duplicate keys dedup to the same identity -- so a
 # door that refused everything cannot pass it. Every addressing is bound in the prelude: a `}`
-# inside a `${row108/BODY/...}` replacement would end the expansion early.
+# inside a `${row_identity_is_a_closed_record/BODY/...}` replacement would end the expansion early.
 row_identity_is_a_closed_record='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   schema = gen.lib.substrate.schema;

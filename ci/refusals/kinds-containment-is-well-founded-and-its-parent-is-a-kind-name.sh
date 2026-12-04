@@ -7,7 +7,7 @@
 # catch. The unplanted arm is a real three-level hierarchy and asserts its roots and leaves, so a
 # topology that refused everything cannot pass it; the planted arms name the cycle's members, and
 # the kind with its parent's type. Every addressing is bound in the prelude: a `}` inside a
-# `${row99/BODY/...}` replacement would end the expansion early.
+# `${row_kinds_containment_is_well_founded_and_its_parent_is_a_kind_name/BODY/...}` replacement would end the expansion early.
 row_kinds_containment_is_well_founded_and_its_parent_is_a_kind_name='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   genSchema = gen.lib.substrate.schema;

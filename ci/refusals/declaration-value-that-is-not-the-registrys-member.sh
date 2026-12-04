@@ -6,7 +6,7 @@
 # `gilt // { finish = "tarnished"; }` keeps the stamp while the key moves, and was admitted and
 # served its own edit. The unplanted arm hands the member itself and asserts a STDOUT VALUE, so a
 # door that refused everything cannot pass it; the two arms differ by the `//` alone. Every
-# addressing is bound in the prelude: a `}` inside a `${row107/BODY/...}` replacement would end the
+# addressing is bound in the prelude: a `}` inside a `${row_declaration_value_that_is_not_the_registrys_member/BODY/...}` replacement would end the
 # expansion early.
 row_declaration_value_that_is_not_the_registrys_member='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;

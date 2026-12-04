@@ -197,19 +197,13 @@
             # same path, which git reports at the first merge. The index is rendered, never written:
             # `nix build .#construct-index`.
             #
-            # `legacy-ids.nix` keeps every citation that predates the names resolving. `constructs`
-            # and `rows` map each old `C<n>` / `row<n>` id to the name it became, frozen at the
-            # migration (frozen by convention: nothing here refuses a new key yet). `renamed` maps a
-            # retired name to its successor, so a rename keeps the old name, and through it the
-            # legacy id, resolving; a legacy value is never edited. Checked here: every legacy id and
-            # every `renamed` target resolves to an index entry, and no `renamed` key is still a live
-            # name (the old name must actually be retired, and a chain cannot form).
+            # A construct and a refusal row are cited by NAME only: no id table maps a number or a
+            # former name onto one, so `legacy-ids.nix` existing is a problem here.
             #
             # den-hoag-v4cpr — the comparing runs at EVAL time rather than in a `runCommand` shell
             # script: a script's `exit 1` is invisible to `nix flake check --no-build`. Only the
             # SUCCESS path builds a derivation, to keep the report.
             indexEntries = lib.mapAttrs (_: file: import file) (nixFilesIn ./index);
-            legacy = import ./legacy-ids.nix;
 
             constructIndex =
               let
@@ -217,67 +211,27 @@
                 noCell = [ "planted-refusals" ];
                 expected = sortUnique (lib.concatMap (c: c.construct) (builtins.attrValues cells) ++ noCell);
                 have = builtins.attrNames indexEntries;
-                renamed = legacy.renamed.constructs;
-                resolve = name: renamed.${name} or name;
-                aliasesOf =
-                  name:
-                  let
-                    formerNames = builtins.attrNames (lib.filterAttrs (_: n: n == name) renamed);
-                  in
-                  builtins.attrNames (
-                    lib.filterAttrs (_: n: n == name || builtins.elem n formerNames) legacy.constructs
-                  )
-                  ++ formerNames;
-                dangling = lib.filterAttrs (_: name: !(indexEntries ? ${resolve name})) legacy.constructs;
-                renamedDangling = lib.filterAttrs (_: new: !(indexEntries ? ${new})) renamed;
-                renamedLive = builtins.filter (old: indexEntries ? ${old}) (builtins.attrNames renamed);
                 unindexed = lib.subtractLists have expected;
                 uncited = lib.subtractLists expected have;
-                # A cell still citing an id the migration retired gets the name it should cite.
-                legacyHint =
-                  id:
-                  lib.optionalString (legacy.constructs ? ${id})
-                    " (${id} is a legacy id: cite '${resolve legacy.constructs.${id}}')";
                 badNames = builtins.filter (n: builtins.match "[a-z0-9-]+" n == null) have;
-                idKey = id: [
-                  (lib.toInt (builtins.head (builtins.match "[A-Za-z]*([0-9]+).*" id)))
-                  id
-                ];
-                legacyFirst = builtins.sort (a: b: idKey a < idKey b) (builtins.attrNames legacy.constructs);
-                ordered = lib.unique (
-                  builtins.filter (n: indexEntries ? ${n}) (map (id: resolve legacy.constructs.${id}) legacyFirst)
-                  ++ have
-                );
                 row =
                   name:
                   let
                     e = indexEntries.${name};
                   in
-                  "| ${name} | ${lib.concatStringsSep ", " (aliasesOf name)} | ${e.adr} | ${e.title}: ${e.what} |";
+                  "| ${name} | ${e.adr} | ${e.title}: ${e.what} |";
                 readmeTable = builtins.filter (l: builtins.match "\\| [A-Za-z0-9]+ -- .*" l != null) (
                   lib.splitString "\n" (builtins.readFile ./README.md)
                 );
                 problems =
                   lib.optional (unindexed != [ ])
-                    "a cell attributes a construct with no index entry: ${
-                      lib.concatMapStringsSep ", " (n: "${n}${legacyHint n}") unindexed
-                    }; a construct is `index/<name>.nix`, `{ title; adr; what; }`"
+                    "a cell attributes a construct with no index entry: ${lib.concatStringsSep ", " unindexed}; a construct is `index/<name>.nix`, `{ title; adr; what; }`"
                   ++
                     lib.optional (uncited != [ ])
                       "an index entry no cell attributes: ${
                         lib.concatMapStringsSep ", " (n: "index/${n}.nix") uncited
                       }; name it in a cell's `construct`, or remove the file"
-                  ++ lib.optional (
-                    dangling != { }
-                  ) "legacy-ids.nix names no construct: ${lib.concatStringsSep ", " (builtins.attrNames dangling)}"
-                  ++
-                    lib.optional (renamedDangling != { })
-                      "legacy-ids.nix renamed.constructs names no construct: ${
-                        lib.concatStringsSep ", " (lib.mapAttrsToList (old: new: "${old} -> ${new}") renamedDangling)
-                      }"
-                  ++
-                    lib.optional (renamedLive != [ ])
-                      "legacy-ids.nix renamed.constructs retires a name index/ still carries: ${lib.concatStringsSep ", " renamedLive}"
+                  ++ lib.optional (builtins.pathExists ./legacy-ids.nix) "legacy-ids.nix is an id table beside the names; a construct and a refusal row are cited by name only"
                   ++ lib.optional (
                     badNames != [ ]
                   ) "an index name is not [a-z0-9-]+: ${lib.concatStringsSep ", " badNames}"
@@ -290,14 +244,14 @@
                 inherit problems;
                 report = ''
                   cells/: ${toString (builtins.length (builtins.attrNames cells))} cells discovered
-                  index/: ${toString (builtins.length have)} constructs agree with ${toString (builtins.length expected)} expected; ${toString (builtins.length (builtins.attrNames legacy.constructs))} legacy ids and ${toString (builtins.length (builtins.attrNames renamed))} renamed names resolve
+                  index/: ${toString (builtins.length have)} constructs agree with ${toString (builtins.length expected)} expected
                 '';
                 markdown = lib.concatStringsSep "\n" (
                   [
-                    "| construct | legacy id, former name | ADR | what it is here |"
-                    "| --- | --- | --- | --- |"
+                    "| construct | ADR | what it is here |"
+                    "| --- | --- | --- |"
                   ]
-                  ++ map row ordered
+                  ++ map row have
                   ++ [ "" ]
                 );
               };

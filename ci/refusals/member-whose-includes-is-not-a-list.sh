@@ -5,7 +5,7 @@
 # `includes` as given; a string there aborted in a builtin past tryEval, in an error class the
 # evaluators did not agree on. The unplanted arm leaves `includes` out (the type's declared default)
 # and asserts a STDOUT VALUE, so a library refusing every member cannot pass it. The members are bound
-# in the prelude: a `}` inside a `${row128/EXTRA/...}` replacement would end the expansion early.
+# in the prelude: a `}` inside a `${row_member_whose_includes_is_not_a_list/EXTRA/...}` replacement would end the expansion early.
 row_member_whose_includes_is_not_a_list='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   genAspects = gen.lib.aspects.aspects;

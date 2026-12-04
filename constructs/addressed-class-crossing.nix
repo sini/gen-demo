@@ -4,7 +4,7 @@
 # all three classes, `ruche` in `quilting` only. A consumer adapter carries `picot`'s own `quilting`
 # content into `smocking`, and the crossing is ADDRESSED `smocking.picot` — the output's own
 # coordinate — so it lands at the smocking terminal and at no other class, and a crossing addressed
-# to a node where `smocking` does not realize is refused by name rather than dropped (T5 row94).
+# to a node where `smocking` does not realize is refused by name rather than dropped (T5 `class-crossing-addressed-where-the-class-does-not-realize`).
 { genDelivery }:
 let
   crossingProjected.nodes = {

@@ -5,7 +5,7 @@
 # was stripped, is served warm, equal to cold, where it aborted uncatchably. A nixpkgs
 # `deferredModuleWith` whose static modules declare `id_hash` holds a MODULE at its position, which
 # no declaration field says: the warm read refuses it, catchably, where it aborted. `tryEval` cannot
-# read which throw it caught, so T5 row122 reads both refusals by name, this cell's control included.
+# read which throw it caught, so T5 `warm-walks-two-refusals-over-a-nixpkgs-module-set` reads both refusals by name, this cell's control included.
 {
   asserts,
   genMerge,
@@ -81,10 +81,10 @@ in
     # a container whose nestedTypes was stripped states nothing but its forwarded module set
     && (plain (strip (t.listOf spool)) [ silk ] [ satin ]).served
     && (plain (strip (t.attrsOf spool)) { a = silk; } { a = satin; }).served
-    # a module at the position, not an instance: refused, catchably (by name: T5 row122)
+    # a module at the position, not an instance: refused, catchably (by name: T5 `warm-walks-two-refusals-over-a-nixpkgs-module-set`)
     && (counted (t.deferredModuleWith { staticModules = [ spoolMod ]; }) silk satin).refused
     # control: a nixpkgs submodule holds its instance AT its position, and the move is still
-    # refused (by gen-memo's name, not the walk's: T5 row122)
+    # refused (by gen-memo's name, not the walk's: T5 `warm-walks-two-refusals-over-a-nixpkgs-module-set`)
     && (plain spool silk satin).refused
   );
 }

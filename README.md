@@ -31,8 +31,7 @@ incremental plane's decision crossing.
 
 Every construct is a NAME with one file, `index/<name>.nix` (`{ title; adr; what; }`). The index of
 them is generated, never written here: `nix build .#construct-index` renders it (`result` is the
-Markdown table: name, legacy id and former names, ADR, what it is). A `C<n>` or `row<n>` id from
-before the names resolves through `legacy-ids.nix`, as does a renamed name.
+Markdown table: name, ADR, what it is). A construct and a refusal row are cited by name only.
 
 **Retired: C70, C71 and `refusals` row 93.** They drove gen-merge over a foreign leaf vocabulary
 (nixpkgs' `lib.types`, whole or in part) passed as its `types` formal. That mode is withdrawn:
@@ -87,9 +86,9 @@ The root checks are the acceptance criteria. **`cells/` is their index**: each f
 named after the file, and its header comment says what the cell asserts and why. The one check with
 no file is `construct-index`, declared in `flake.nix`: it reads the constructs every cell attributes
 itself to (the `construct` field) and requires them to equal the names in `index/`, plus
-`planted-refusals` (T5) — the one construct with no check cell. It also requires
-every `legacy-ids.nix` id and `renamed` entry to resolve, every name to be `[a-z0-9-]+`, and this
-README to carry no hand-written construct table. It reports how many constructs it compared against
+`planted-refusals` (T5) — the one construct with no check cell. It also requires every name to be
+`[a-z0-9-]+`, this README to carry no hand-written construct table, and no id table
+(`legacy-ids.nix`) beside the names. It reports how many constructs it compared against
 how many it expected, never a bare pass.
 
 ### Adding a construct, a cell or a refusal row
@@ -157,25 +156,8 @@ name, so a second unit choosing the same one adds the same path and git reports 
   and the `elif grep … leaked` chain): a row that adds a cross-match control edits it, and two such
   rows touch adjacent lines. That is a textual merge, not an id collision.
 
-- **Renaming** a construct or a row moves its files and adds `<old> = "<new>";` under
-  `legacy-ids.nix`'s `renamed.constructs` or `renamed.rows`; the frozen `constructs` / `rows` maps
-  are never edited, and the old name and its legacy id keep resolving. A `renamed` entry whose
-  target is not a live name, or whose old name is still live, reds `construct-index` (constructs) or
-  the pairing cell (rows). `legacy-ids.nix` gains no other key: frozen by convention, not yet by a
-  check.
-
-- **Rebasing a unit written against numbers** (a branch drawn before the names): rebase onto
-  this tree; then turn its README table row into `index/<name>.nix` (the row's three cells become
-  `title`, `adr`, `what`), write that name into its cells' `construct = [ … ]`, rename
-  `constructs/c<n>.nix` to `constructs/<name>.nix`, and move a `ci/refusals/row<n>.sh` to
-  `ci/refusals/<name>.sh` with its labels, errfiles and `row_<name>` variable renamed (and, if it
-  adds a cross-match control, the same names in `ci/refusals.sh`). A row that edits an EXISTING row
-  file finds it under its name: `legacy-ids.nix` maps `row133` to it. Its new ids get no number and
-  no `legacy-ids.nix` entry; prose citing its old number is left alone.
-  A plain `git rebase` of such a branch stops on `modify/delete` (the file was renamed, and the migration
-  rewrote too many tokens for git to follow it). Re-apply the edit instead: take the branch's diff,
-  rename `row<n>` in its ADDED lines to the name's four forms (the name in the path, the variable
-  `row_<name_>`, the label `T5 <name>`, the errfile `$tmpdir/<name>-`), and `git apply` it onto this tree.
+- **Renaming** a construct or a row moves its files and rewrites its citations to the new name; the
+  old name is not kept.
 
 T5's refusals are not among these cells: `builtins.tryEval` yields `success` and nothing
 else, so a refusal's message is unreadable to any `checks.default` cell. They run by

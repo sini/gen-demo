@@ -6,7 +6,7 @@
 # was not a string. The refusal now names the published door the caller invoked. The unplanted arm
 # runs the same graph with a string target and asserts a STDOUT VALUE, so a door that refused
 # everything cannot pass it. Every addressing is bound in the prelude: a `}` inside a
-# `${row104/BODY/...}` replacement would end the expansion early.
+# `${row_gen_graphs_keying_doors_refuse_a_non_string_node_identifier_by_name/BODY/...}` replacement would end the expansion early.
 row_gen_graphs_keying_doors_refuse_a_non_string_node_identifier_by_name='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   graph = gen.lib.substrate.graph;

@@ -4,7 +4,7 @@
 # The aspect type stamps a key on a term written at `includes`, so the include-site classifier took it
 # for inline CONTENT with no sites and the read vanished at rc 0. The unplanted arm names an aspect at the
 # same position and asserts a STDOUT VALUE, the local site, so a classifier that refused every include
-# cannot pass it. The element is bound in the prelude: a `}` inside a `${row147/EXTRA/...}` replacement
+# cannot pass it. The element is bound in the prelude: a `}` inside a `${row_context_read_at_a_static_aspects_include_position/EXTRA/...}` replacement
 # would end the expansion early.
 row_context_read_at_a_static_aspects_include_position='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;

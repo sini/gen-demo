@@ -5,7 +5,7 @@
 # the repo's "one let-prefixed base, `check`-call-per-arm" idiom and `nix eval --raw` harness
 # already live, and because `refusals.sh` is the devshell command CI schedules (this file's own
 # header). `shaft1`/`shaft2`/`heddle` are ADR-0035 weaving vocabulary, chosen distinct from
-# row17/18's own `selvage`/`bobbin`/`warp`/`thread`/`bolt` family to stay visibly independent of
+# `forged-registry-refuses-catchably`/`exporttypes-republished-functor`'s own `selvage`/`bobbin`/`warp`/`thread`/`bolt` family to stay visibly independent of
 # that row rather than implying a jointly-verified shared fixture. ──
 heddleBase='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
@@ -33,7 +33,7 @@ heddleBase='let
   nodes = built.nodes;
 in '
 
-# row22 -- O10's first three facts: both minted ids present, both `.parent` fields correct, and
+# `mintattachmentid-parseparent` -- O10's first three facts: both minted ids present, both `.parent` fields correct, and
 # `parseParent` round-trips both directions plus the bare-root null case (spec §2.4/O10).
 row_mintattachmentid_parseparent="$heddleBase"'builtins.toJSON {
   bothIdsPresent = builtins.elem "heddle@shaft1" (builtins.attrNames nodes) && builtins.elem "heddle@shaft2" (builtins.attrNames nodes);
@@ -48,7 +48,7 @@ check "mintattachmentid-parseparent multi-parent attachment (both ids minted, bo
   "$tmpdir/mintattachmentid-parseparent.err" \
   '{"bareParseIsNull":true,"bothIdsPresent":true,"parentField1":"shaft1","parentField2":"shaft2","parseRoundTrip1":"shaft1","parseRoundTrip2":"shaft2"}'
 
-# row23 -- the fourth oracle fact, its own arm: a single-element `parents` list leaves `bareId`
+# `single-parent-id-stability` -- the fourth oracle fact, its own arm: a single-element `parents` list leaves `bareId`
 # unchanged (the id-stability property, spec §2.2), a third root with exactly one parent.
 row_single_parent_id_stability="$heddleBase"'builtins.toJSON (genScope.mintAttachmentId "spindle" [ "shaft1" ] "shaft1")'
 check "single-parent-id-stability single-parent id stability (mintAttachmentId returns bareId unchanged when parents has exactly one member)" \

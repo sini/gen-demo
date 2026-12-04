@@ -7,7 +7,7 @@
 # (`attribute 'id_hash' missing`, which `tryEval` cannot contain) instead of reaching gen-product's
 # not-a-node refusal. The unplanted arm addresses a registry entry through the same product and
 # asserts a STDOUT VALUE, so a `cell` that refused everything cannot pass it. Both addressings are
-# bound in the prelude: a `}` inside a `${row90/BODY/...}` replacement would end the expansion early.
+# bound in the prelude: a `}` inside a `${row_non_node_coordinate_under_gen_products_default_codec/BODY/...}` replacement would end the expansion early.
 row_non_node_coordinate_under_gen_products_default_codec='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   genProduct = gen.lib.substrate.product;

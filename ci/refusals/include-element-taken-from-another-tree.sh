@@ -9,7 +9,7 @@
 # edges of `app` in declared order: each inline element is an anonymous declaration keyed by its own
 # definition's module (`a:2`, `a:3`; den-hoag-8hlo3), the member at 1 a reference, so a library
 # refusing every element, or keying both literals by one position, cannot pass it. Every
-# addressing is bound in the prelude: a `}` inside a `${row96/BODY/...}` replacement would end the
+# addressing is bound in the prelude: a `}` inside a `${row_include_element_taken_from_another_tree/BODY/...}` replacement would end the
 # expansion early.
 row_include_element_taken_from_another_tree='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
