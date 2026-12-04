@@ -48,11 +48,11 @@
         "import-tree": "import-tree"
       },
       "locked": {
-        "lastModified": 1796407363,
-        "narHash": "sha256-77Ap4byUgiCF/TMCKCnDNbhT2C08/cU0R8PPZfBiVcs=",
+        "lastModified": 1796420207,
+        "narHash": "sha256-Ib3WDzB6ibpCrdrjD/ktoNljdEuMCc3IZVo8sLDb9Hs=",
         "owner": "sini",
         "repo": "gen",
-        "rev": "5377a7aa1354c33384962b9142c02e9640edec73",
+        "rev": "e7e014f84ecf44a99b7e033f94100c58f3df8d6b",
         "type": "github"
       },
       "original": {

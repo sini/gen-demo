@@ -18,7 +18,7 @@ in
 {
   construct = [ "standalone-entry-agrees-with-the-flake-entry" ];
   check = asserts (
-    builtins.attrNames standalone == builtins.attrNames (flake.mkGenLibs { })
+    builtins.attrNames standalone == builtins.attrNames flake.roster
     && answer standalone.identity.hashIdentity == answer flake.substrate.identity.hashIdentity
   );
 }
