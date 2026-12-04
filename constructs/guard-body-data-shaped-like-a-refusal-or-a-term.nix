@@ -4,9 +4,12 @@
 # static one.
 {
   genAspects,
+  genAlgebra,
+  inputs,
   c141Place,
 }:
 let
+  t = (genAlgebra.term inputs.gen.lib.substrate.identity.hashIdentity).term;
   gv = genAspects.mkGuardVocab { };
   fired =
     b:
@@ -18,6 +21,9 @@ let
 in
 {
   s1ua7LeftData = fired { welt.l.left = 1; };
+  # The control for the two mint entries below: the same position, the same term instance, a term the
+  # formers built. It fires, so a `caught` there is the mint check and not the placement or the instance.
+  s1ua7RealLit1Fires = !(caught { x = t.lit 1; });
   s1ua7Refused = {
     refusalShape = caught {
       welt.l.left = {
@@ -29,6 +35,22 @@ in
       x = {
         __bodyTerm = "Lit";
         value = 1;
+      };
+    };
+    # A carried `__mint` that is not the mint of the record's own fields: a forged memo, and a `//`
+    # over a constructed term.
+    forgedMint = caught {
+      x = {
+        __bodyTerm = "Lit";
+        value = 1;
+        __mint = {
+          minted = "forged";
+        };
+      };
+    };
+    rewrittenTerm = caught {
+      x = t.lit 1 // {
+        value = 2;
       };
     };
   };
