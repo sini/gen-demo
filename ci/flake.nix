@@ -2,9 +2,8 @@
   inputs = {
     gen-harness.url = "github:sini/gen-harness";
     # nixpkgs is the CI runner's dependency (test harness + treefmt) and supplies the `lib` the
-    # one test module uses. It is deliberately NOT `follows`-ed onto the root flake's `gen/nixpkgs`:
-    # the corpus's nixpkgs moves with the hub under `check-hub-main`, and the instrument that
-    # measures the corpus must not move with the thing it measures.
+    # one test module uses. It is deliberately NOT `follows`-ed onto the root flake's `nixpkgs`: the
+    # instrument that measures the corpus must not move with the thing it measures.
     nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz";
   };
 

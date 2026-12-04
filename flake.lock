@@ -45,15 +45,14 @@
         "gen-settings": "gen-settings",
         "gen-types": "gen-types",
         "gen-view": "gen-view",
-        "import-tree": "import-tree",
-        "nixpkgs": "nixpkgs"
+        "import-tree": "import-tree"
       },
       "locked": {
-        "lastModified": 1796293865,
-        "narHash": "sha256-U5Ia7MqBvbvQxQu2F1L7jzUVH3biMu48Kpb8ogq3o7I=",
+        "lastModified": 1796403020,
+        "narHash": "sha256-kV5YpYzi+9m3R32iMG6RzmT50a079S+YXsrJPwMLqDE=",
         "owner": "sini",
         "repo": "gen",
-        "rev": "db75054ec1affa218349a1e6e53ad70942fed61d",
+        "rev": "3c1843c6cb4d0d17a5ee1450a9c2535b25d1c504",
         "type": "github"
       },
       "original": {
@@ -756,10 +755,7 @@
       "inputs": {
         "flake-parts": "flake-parts",
         "gen": "gen",
-        "nixpkgs": [
-          "gen",
-          "nixpkgs"
-        ]
+        "nixpkgs": "nixpkgs"
       }
     }
   },

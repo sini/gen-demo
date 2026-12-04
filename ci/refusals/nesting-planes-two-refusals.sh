@@ -9,7 +9,7 @@
 row_nesting_planes_two_refusals='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   merge = gen.lib.modules.merge;
-  t = gen.inputs.nixpkgs.lib.types;
+  t = (builtins.getFlake (toString ./.)).inputs.nixpkgs.lib.types;
   bobbin = merge.types.submodule { options.turns = merge.mkOption { type = merge.types.int; default = 0; }; };
   read = ty: v: (merge.evalModuleTree { } [ { options.skein = merge.mkOption { type = ty; }; } { config.skein = v; } ]).config.skein;
   topOnly = (builtins.removeAttrs (t.listOf bobbin) [ "nestedTypes" ]) // { elemType = bobbin; };

@@ -11,7 +11,7 @@
 row_warm_walks_two_refusals_over_a_nixpkgs_module_set='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   merge = gen.lib.modules.merge;
-  t = gen.inputs.nixpkgs.lib.types;
+  t = (builtins.getFlake (toString ./.)).inputs.nixpkgs.lib.types;
   spoolMod = { config, ... }: {
     options.id_hash = merge.mkOption { type = merge.types.str; };
     options.spool = merge.mkOption { type = merge.types.str; default = ""; };

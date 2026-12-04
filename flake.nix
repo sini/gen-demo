@@ -17,10 +17,9 @@
     # There is no longer any direct pin on a `gen-*` member here, which is the claim the first
     # comment above makes and the one this repository exists to keep true.
 
-    # The systems the one `nixos` target is built with are the hub's own nixpkgs, so
-    # `--override-input gen github:sini/gen` moves the target's nixpkgs with the hub rather than
-    # holding it fixed against a hub that has moved on.
-    nixpkgs.follows = "gen/nixpkgs";
+    # The nixpkgs the one `nixos` target is built with is the corpus's own: the hub declares no
+    # nixpkgs, so a consumer brings its own, and this corpus consumes the hub the way one does.
+    nixpkgs.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.xz";
 
     flake-parts.url = "github:hercules-ci/flake-parts";
     flake-parts.inputs.nixpkgs-lib.follows = "nixpkgs";
