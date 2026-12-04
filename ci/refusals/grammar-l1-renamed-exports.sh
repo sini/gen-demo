@@ -2,7 +2,8 @@
 # ── grammar-l1-renamed-exports -- the grammar's L1 renames are refused BY NAME, catchably, and each
 #    refusal names its successor (den-hoag-7gp66 L1: R10 rule 3 and R8) ──
 # gen-types' checkers are `checkedListOf`/`checkedAttrsOf`/`checkedOption` (gen-merge keeps
-# `listOf`/`attrsOf`/`option` for its option types), gen-select's disjunction is `anyOf` (gen-prelude
+# `listOf`/`attrsOf` for its option types; `option` is published by neither library, so it has no
+# tombstone and no arm here), gen-select's disjunction is `anyOf` (gen-prelude
 # keeps `any`), gen-product's addressing doors are `nodeAt`/`nodeCoordinates` and its display helper is
 # `show.node`, a nested export (den-hoag-o6b81). Each old name stays
 # published as a tombstone. The unplanted arm builds through every successor and asserts a STDOUT
@@ -28,13 +29,12 @@ row_grammar_l1_renamed_exports='let
   sharpAt = product.nodeAt { needle = reg.sharp; } space;
   plantedListOf = types.listOf types.int;
   plantedAttrsOf = types.attrsOf types.int;
-  plantedOption = types.option types.int;
   plantedAny = select.any [ select.star ];
   plantedCell = product.cell { needle = reg.sharp; } space;
   plantedCells = product.cells space;
   plantedShowCell = product.show.cell sharpCoords space;
   caught = builtins.toJSON (map (v: if (builtins.tryEval (builtins.typeOf v)).success then "ADMITTED" else "CAUGHT") [
-    types.listOf types.attrsOf types.option select.any product.cell product.cells product.show.cell
+    types.listOf types.attrsOf select.any product.cell product.cells product.show.cell
   ]);
 in BODY'
 check "T5 grammar-l1-renamed-exports unplanted (every successor answers)" \
@@ -46,9 +46,6 @@ check "T5 grammar-l1-renamed-exports planted   (gen-types' listOf is refused and
 check "T5 grammar-l1-renamed-exports planted   (gen-types' attrsOf is refused and names checkedAttrsOf)" \
   "${row_grammar_l1_renamed_exports/BODY/plantedAttrsOf}" 1 \
   'gen-types: `attrsOf` is renamed `checkedAttrsOf`.' "$tmpdir/grammar-l1-renamed-exports-attrsOf-red.err"
-check "T5 grammar-l1-renamed-exports planted   (gen-types' option is refused and names checkedOption)" \
-  "${row_grammar_l1_renamed_exports/BODY/plantedOption}" 1 \
-  'gen-types: `option` is renamed `checkedOption`.' "$tmpdir/grammar-l1-renamed-exports-option-red.err"
 check "T5 grammar-l1-renamed-exports planted   (gen-select's any is refused and names anyOf)" \
   "${row_grammar_l1_renamed_exports/BODY/plantedAny}" 1 \
   'gen-select: `any` is renamed `anyOf`.' "$tmpdir/grammar-l1-renamed-exports-any-red.err"
@@ -63,4 +60,4 @@ check "T5 grammar-l1-renamed-exports planted   (gen-product's show.cell is refus
   'gen-product: `show.cell` is renamed `show.node`.' "$tmpdir/grammar-l1-renamed-exports-show-cell-red.err"
 check "T5 grammar-l1-renamed-exports catchable  (each refusal is caught by tryEval, not an abort)" \
   "${row_grammar_l1_renamed_exports/BODY/caught}" 0 "" "$tmpdir/grammar-l1-renamed-exports-catch.err" \
-  '["CAUGHT","CAUGHT","CAUGHT","CAUGHT","CAUGHT","CAUGHT","CAUGHT"]'
+  '["CAUGHT","CAUGHT","CAUGHT","CAUGHT","CAUGHT","CAUGHT"]'
