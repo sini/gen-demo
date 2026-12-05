@@ -1,4 +1,4 @@
-# `dunder-contracts` — C85, den-hoag-4kh.53.53 (G4). Five records that cross from one gen library into
+# `dunder-contracts` — C85, den-hoag-4kh.53.53 (G4). Six records that cross from one gen library into
 # another carry exactly the `__` keys their owners state as R12 contracts (each owner's AGENTS.md):
 # gen-aspects' node data projected by gen-select's registry adapter carries gen-select's `__identity`;
 # gen-aspects' `keyRef` (read by gen-link) carries `__keyRef`; a gen-schema kind value (read by
@@ -9,10 +9,13 @@
 # with its first path; den-hoag-f1iza), `__kindSelf` (its completion stamp, den-hoag-1a4f6) with `__witness` (the stamp's declaration gen-algebra's
 # `conservativeEq` reads) and gen-types' `__okAt` (the type-identity index the kind steps, den-hoag-dwln8)
 # beside Nix's own `__functor`;
-# a gen-select selector (read by gen-dispatch) carries `__sel`; and a door gen-prelude's `door` built for
+# a gen-select selector (read by gen-dispatch) carries `__sel`; a door gen-prelude's `door` built for
 # gen-merge (`evalModuleTree`, read as data by the options-first cells) carries gen-prelude's `__contract`
-# beside Nix's `__functionArgs` and `__functor` (den-hoag-7gp66 P4 L0). Red when any of them grows ANY new `__`
-# key, declared or not, or loses one. This is the corpus declaration of those crossings; whether each
+# beside Nix's `__functionArgs` and `__functor` (den-hoag-7gp66 P4 L0); and a composite type gen-merge
+# completes over gen-types' checker record (`types.listOf types.int`) carries gen-types' `__okAt`, `__payload`,
+# `__typeSelf` (the completion stamp) and `__stampReads` (the fields gen-merge's completion states), with
+# gen-algebra's `__mint`, `__sealed` and `__witness` and gen-merge's `__phraseWithin` (den-hoag-7gp66 P4 L1).
+# Red when any of them grows ANY new `__` key, declared or not, or loses one. This is the corpus declaration of those crossings; whether each
 # key has its contract line is the census's to say, not this cell's.
 {
   asserts,
@@ -59,6 +62,17 @@ in
         "__contract"
         "__functionArgs"
         "__functor"
+      ]
+    &&
+      dunder (genMerge.types.listOf genMerge.types.int) == [
+        "__mint"
+        "__okAt"
+        "__payload"
+        "__phraseWithin"
+        "__sealed"
+        "__stampReads"
+        "__typeSelf"
+        "__witness"
       ]
   );
 }
