@@ -32,10 +32,10 @@
             shade = self: id: (self.node id).decls.shade or null;
           }
           (
-            genScope.buildRoots {
+            genScope.mkRoots {
               inherit kinds;
               parentGraph = genScope.overlay (genScope.vertex "lace") (genScope.vertex "fringe");
-              types = {
+              kindById = {
                 lace = "selvage";
                 fringe = "selvage";
               };
@@ -66,7 +66,7 @@
       let
         n = ev.node k;
       in
-      n.id == k && n.type == "picot" && n.parent == "lace"
+      n.id == k && n.kind == "picot" && n.parent == "lace"
     ) grown
     && ev.get "picot:tatting@lace" "shade" == "tatting-madder"
   );

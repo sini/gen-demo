@@ -60,7 +60,7 @@ let
         marks = _self: _id: [ ];
       }
       (
-        genScope.buildRoots {
+        genScope.mkRoots {
           importGraph = genScope.overlays (
             map (
               e:

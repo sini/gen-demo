@@ -22,12 +22,12 @@ let
   layers = [
     {
       name = "warp";
-      vertices = [ "selvage" ];
+      nodes = [ "selvage" ];
       decls.selvage.bobbins = [ "damask" ];
     }
     {
       name = "weft";
-      vertices = [ "selvage" ];
+      nodes = [ "selvage" ];
       decls.selvage.bobbins = [ "faille" ];
     }
   ];

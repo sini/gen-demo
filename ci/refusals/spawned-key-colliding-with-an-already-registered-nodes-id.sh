@@ -15,9 +15,9 @@ row24Base='let
   ];
 in builtins.toJSON (genScope.eval { } {
   children = _self: _id: { };
-} (genScope.buildRoots {
+} (genScope.mkRoots {
     parentGraph = genScope.overlay (genScope.vertex "selvage") (genScope.vertex "bobbin");
-    types.selvage = "bolt"; types.bobbin = "thread";
+    kindById.selvage = "bolt"; kindById.bobbin = "thread";
     decls.selvage = { }; decls.bobbin = { };
     kinds = kinds;
   })).allNodeIds'
@@ -40,9 +40,9 @@ row_spawned_key_colliding_with_an_already_registered_nodes_idcatch='let
   ];
 in if (builtins.tryEval (builtins.deepSeq (genScope.eval { } {
   children = _self: _id: { };
-} (genScope.buildRoots {
+} (genScope.mkRoots {
     parentGraph = genScope.overlay (genScope.vertex "selvage") (genScope.vertex "bobbin");
-    types.selvage = "bolt"; types.bobbin = "thread";
+    kindById.selvage = "bolt"; kindById.bobbin = "thread";
     decls.selvage = { }; decls.bobbin = { };
     kinds = kinds;
   })).allNodeIds "ADMITTED")).success then "ADMITTED" else "CAUGHT"'

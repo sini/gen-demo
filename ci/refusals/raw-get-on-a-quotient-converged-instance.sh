@@ -13,7 +13,7 @@ row_raw_get_on_a_quotient_converged_instance='let
       children = _: _: { };
       imports = _: _: [ ];
       weave = S.circular { carrier = { bottom = { }; leq = a: b: builtins.all (k: b ? ${k}) (builtins.attrNames a); height = 1; quotient = true; }; } (_: _: _: { warp0 = 0; });
-    } (S.buildRoots { parentGraph = S.vertex "loom"; importGraph = S.empty; decls.loom = { }; types = { }; });
+    } (S.mkRoots { parentGraph = S.vertex "loom"; importGraph = S.empty; decls.loom = { }; kindById = { }; });
   green = builtins.toJSON (r.getRepresentative "loom" "weave");
   red = builtins.toJSON (r.get "loom" "weave");
   caught = if (builtins.tryEval (builtins.deepSeq (r.get "loom" "weave") true)).success then "ADMITTED" else "CAUGHT";

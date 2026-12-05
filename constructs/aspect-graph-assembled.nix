@@ -49,7 +49,7 @@ let
 
   c16AspectGraph = {
     name = "aspect-graph";
-    vertices = c16Facts.nodes; # DECLARED membership; the only key that says a node exists
+    nodes = c16Facts.nodes; # DECLARED membership; the only key that says a node exists
     parentGraph = c16ParentGraph;
     edgeGraphs = [
       {
@@ -61,7 +61,7 @@ let
     # otherwise enter the assembly twice, once as shape and once as content, and `id_hash` is
     # internal addressing only (ADR-0016 ruling 5), read through the selector context below.
     #
-    # ★ TOTAL OVER `vertices`, AND THE HETEROGENEITY IT ABSORBS IS THE LIBRARY'S OWN RULING.
+    # ★ TOTAL OVER `nodes`, AND THE HETEROGENEITY IT ABSORBS IS THE LIBRARY'S OWN RULING.
     # gen-aspects' membership predicate admits a GUARD LEAF as a node — `walk.nix`, verbatim:
     # "a nested aspect or a guard leaf is a node, class content is not" — and a guard record
     # carries neither `key` nor `description`, only `{ __guard; fragments; meta; name; }`. So
@@ -84,7 +84,7 @@ let
   c16RegNodes = genValues.thimbles // genValues.bobbins;
   c16Registry = {
     name = "node-registry";
-    vertices = builtins.attrNames c16RegNodes;
+    nodes = builtins.attrNames c16RegNodes;
     edgeGraphs = [
       {
         label = "members";

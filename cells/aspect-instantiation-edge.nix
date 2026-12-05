@@ -112,7 +112,7 @@ let
         edges-includes = _: id: facts.includesOf.${id} or [ ];
       }
       (
-        genScope.buildRoots {
+        genScope.mkRoots {
           parentGraph = genScope.vertices (builtins.attrNames r.vertices ++ facts.nodes);
         }
       );
