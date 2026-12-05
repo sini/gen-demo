@@ -49,11 +49,11 @@ let
       { spelled = store.reel ? __outPath; };
   hashOf = v: builtins.hashString "sha256" (builtins.toJSON v);
 
-  warm = genMemo.propagateEager engine (genMemo.build { } engine {
+  warm = genMemo.propagateEager engine (genMemo.evaluate { } engine {
     inherit accessor hashOf recompute;
   }) { reel.key = "__outPath"; };
   cold =
-    (genMemo.build { } engine {
+    (genMemo.evaluate { } engine {
       accessor = accessor // {
         nodeData = id: if id == "reel" then { key = "__outPath"; } else accessor.nodeData id;
       };
