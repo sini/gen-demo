@@ -1,12 +1,12 @@
 # shellcheck shell=bash
-# ── grammar-l1-renamed-exports -- the grammar's L1 renames are refused BY NAME, catchably, and each
-#    refusal names its successor (den-hoag-7gp66 L1: R10 rule 3 and R8) ──
+# ── grammar-l1-renamed-exports -- the grammar's L1 renames serve under their successors
+#    (den-hoag-7gp66 L1: R10 rule 3 and R8) ──
 # gen-types' checkers are `checkedListOf`/`checkedAttrsOf`/`checkedOption` (gen-merge keeps
-# `listOf`/`attrsOf` for its option types; `option` is published by neither library, so it has no
-# tombstone and no arm here), gen-select's disjunction is `anyOf` (gen-prelude
+# `listOf`/`attrsOf` for its option types), gen-select's disjunction is `anyOf` (gen-prelude
 # keeps `any`), gen-product's addressing doors are `nodeAt`/`nodeCoordinates` and its display helper is
-# `show.node`, a nested export (den-hoag-o6b81). Each old name stays
-# published as a tombstone. The unplanted arm builds through every successor and asserts a STDOUT
+# `show.node`, a nested export (den-hoag-o6b81). The old names are no
+# published names (den-hoag-ufv7b): each planted arm reaches one and meets the evaluator's
+# missing-attribute error, not a library refusal. The unplanted arm builds through every successor and asserts a STDOUT
 # VALUE (each arm's value is a string, as `nix eval --raw` coerces it), so a library that refused
 # everything cannot pass it. Every addressing is bound in the prelude: a `}` inside a
 # `${row/BODY/...}` replacement would end the expansion early.
@@ -29,35 +29,33 @@ row_grammar_l1_renamed_exports='let
   sharpAt = product.nodeAt { needle = reg.sharp; } space;
   plantedListOf = types.listOf types.int;
   plantedAttrsOf = types.attrsOf types.int;
+  plantedAttrs = types.attrs;
   plantedAny = select.any [ select.star ];
   plantedCell = product.cell { needle = reg.sharp; } space;
   plantedCells = product.cells space;
   plantedShowCell = product.show.cell sharpCoords space;
-  caught = builtins.toJSON (map (v: if (builtins.tryEval (builtins.typeOf v)).success then "ADMITTED" else "CAUGHT") [
-    types.listOf types.attrsOf select.any product.cell product.cells product.show.cell
-  ]);
 in BODY'
 check "T5 grammar-l1-renamed-exports unplanted (every successor answers)" \
   "${row_grammar_l1_renamed_exports/BODY/green}" 0 "" "$tmpdir/grammar-l1-renamed-exports-green.err" \
   '[true,true,true,"any","sharp",["sharp"],"needle=sharp"]'
-check "T5 grammar-l1-renamed-exports planted   (gen-types' listOf is refused and names checkedListOf)" \
+check "T5 grammar-l1-renamed-exports planted   (gen-types' listOf is no published name: the evaluator names the missing attribute)" \
   "${row_grammar_l1_renamed_exports/BODY/plantedListOf}" 1 \
-  'gen-types: `listOf` is renamed `checkedListOf`.' "$tmpdir/grammar-l1-renamed-exports-listOf-red.err"
-check "T5 grammar-l1-renamed-exports planted   (gen-types' attrsOf is refused and names checkedAttrsOf)" \
+  "attribute 'listOf' missing" "$tmpdir/grammar-l1-renamed-exports-plantedListOf-red.err"
+check "T5 grammar-l1-renamed-exports planted   (gen-types' attrsOf is no published name: the evaluator names the missing attribute)" \
   "${row_grammar_l1_renamed_exports/BODY/plantedAttrsOf}" 1 \
-  'gen-types: `attrsOf` is renamed `checkedAttrsOf`.' "$tmpdir/grammar-l1-renamed-exports-attrsOf-red.err"
-check "T5 grammar-l1-renamed-exports planted   (gen-select's any is refused and names anyOf)" \
+  "attribute 'attrsOf' missing" "$tmpdir/grammar-l1-renamed-exports-plantedAttrsOf-red.err"
+check "T5 grammar-l1-renamed-exports planted   (gen-types' attrs is no published name: the evaluator names the missing attribute)" \
+  "${row_grammar_l1_renamed_exports/BODY/plantedAttrs}" 1 \
+  "attribute 'attrs' missing" "$tmpdir/grammar-l1-renamed-exports-plantedAttrs-red.err"
+check "T5 grammar-l1-renamed-exports planted   (gen-select's any is no published name: the evaluator names the missing attribute)" \
   "${row_grammar_l1_renamed_exports/BODY/plantedAny}" 1 \
-  'gen-select: `any` is renamed `anyOf`.' "$tmpdir/grammar-l1-renamed-exports-any-red.err"
-check "T5 grammar-l1-renamed-exports planted   (gen-product's cell is refused and names nodeAt)" \
+  "attribute 'any' missing" "$tmpdir/grammar-l1-renamed-exports-plantedAny-red.err"
+check "T5 grammar-l1-renamed-exports planted   (gen-product's cell is no published name: the evaluator names the missing attribute)" \
   "${row_grammar_l1_renamed_exports/BODY/plantedCell}" 1 \
-  'gen-product: `cell` is renamed `nodeAt`.' "$tmpdir/grammar-l1-renamed-exports-cell-red.err"
-check "T5 grammar-l1-renamed-exports planted   (gen-product's cells is refused and names nodeCoordinates)" \
+  "attribute 'cell' missing" "$tmpdir/grammar-l1-renamed-exports-plantedCell-red.err"
+check "T5 grammar-l1-renamed-exports planted   (gen-product's cells is no published name: the evaluator names the missing attribute)" \
   "${row_grammar_l1_renamed_exports/BODY/plantedCells}" 1 \
-  'gen-product: `cells` is renamed `nodeCoordinates`.' "$tmpdir/grammar-l1-renamed-exports-cells-red.err"
-check "T5 grammar-l1-renamed-exports planted   (gen-product's show.cell is refused and names show.node)" \
+  "attribute 'cells' missing" "$tmpdir/grammar-l1-renamed-exports-plantedCells-red.err"
+check "T5 grammar-l1-renamed-exports planted   (gen-product's show.cell is no published name: the evaluator names the missing attribute)" \
   "${row_grammar_l1_renamed_exports/BODY/plantedShowCell}" 1 \
-  'gen-product: `show.cell` is renamed `show.node`.' "$tmpdir/grammar-l1-renamed-exports-show-cell-red.err"
-check "T5 grammar-l1-renamed-exports catchable  (each refusal is caught by tryEval, not an abort)" \
-  "${row_grammar_l1_renamed_exports/BODY/caught}" 0 "" "$tmpdir/grammar-l1-renamed-exports-catch.err" \
-  '["CAUGHT","CAUGHT","CAUGHT","CAUGHT","CAUGHT","CAUGHT"]'
+  "attribute 'cell' missing" "$tmpdir/grammar-l1-renamed-exports-plantedShowCell-red.err"
