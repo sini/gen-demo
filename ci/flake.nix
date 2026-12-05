@@ -142,6 +142,92 @@
               ];
             };
         }
+
+        # ★ THE COMMIT HOOK JUDGES THE CELLS A COMMIT TOUCHES IN THE ROOT PLANE (den-hoag-6p8v8).
+        # The harness's `ci` hook collects `./ci`'s plane only, so a cell that aborts the root
+        # `nix flake check` committed green. This hook evaluates, in one nix process, the root
+        # `checks.<system>` of every added or modified `cells/<n>.nix` plus `construct-index` (which
+        # any touched cell or `index/` entry, a deletion included, can move), forcing each `drvPath`:
+        # the `--no-build` root plane restricted to those NAMES. It runs in the harness's staged-tree
+        # export (cwd its root, HEAD the parent, index the staged tree), so the verdict is on the
+        # bytes the commit records; a red cell is refused whether or not it was red at HEAD.
+        #
+        # `always_run`, because prek invokes no hook on a deletion-only commit, and a deleted cell or
+        # index entry reds `construct-index`. The entry's own `git diff` is the filter: a commit that
+        # touches neither directory runs one diff and no evaluation. `always_run` also puts the hook
+        # in the harness's `wholeTree`, so the export is full: the cells read `flake.nix`,
+        # `flake.lock`, `constructs/`, `fixtures/` and `aspect-cnf.nix`.
+        #
+        # NOT CAUGHT HERE, by direction (narrow, never a blanket root-plane run): an edit that reds a
+        # cell without touching `cells/` or `index/` (`constructs/`, `fixtures/`, `gen-modules/`,
+        # `aspect-cnf.nix`, `legacy-ids.nix`, `README.md`, which `construct-index` reads as its
+        # table, or `flake.lock`). CI ARM 1 and `check-lock` stay their gate. The restriction is to
+        # check names, not to files read: `construct-index` imports every cell.
+        #
+        # The evaluator is the committer's `nix` on PATH, as the root plane's own CI arm and
+        # `check-lock` use; the memory cap is the harness's published one, the cap its own runners
+        # exec. The cell-name rule `^[a-z0-9-]+$` is this hook's, not the corpus's (`nixFilesIn`
+        # takes any stem): a name outside it is spliced into a Nix expression, so it is refused.
+        {
+          perSystem =
+            { pkgs, system, ... }:
+            let
+              memoryCap = gen-harness.lib.memoryCap {
+                inherit pkgs;
+                name = "gen-demo";
+              };
+              cellsRoot = pkgs.writeShellApplication {
+                name = "gen-demo-cells-root";
+                text = ''
+                  # An assignment, not a `< <(…)` loop, so a failing `git diff` exits non-zero
+                  # (errexit) instead of reading as "nothing touched". A path git must quote fails
+                  # the name rule below.
+                  paths=$(git diff --cached --name-only --no-renames HEAD -- cells index)
+                  if [ -z "$paths" ]; then
+                    echo "cells-root: no cells/ or index/ file touched; no eval"
+                    exit 0
+                  fi
+                  names=()
+                  while IFS= read -r f; do
+                    case $f in
+                      \"*)
+                        echo "cells-root: refused: git quotes the path $f; rename it" >&2
+                        exit 1
+                        ;;
+                      cells/*/*) ;;
+                      cells/*.nix)
+                        [ -e "$f" ] || continue
+                        n=''${f#cells/}
+                        n=''${n%.nix}
+                        [[ $n =~ ^[a-z0-9-]+$ ]] || {
+                          echo "cells-root: refused: cell '$n' is outside this hook's name rule ^[a-z0-9-]+$ (the corpus takes any stem; rename the file)" >&2
+                          exit 1
+                        }
+                        names+=("\"$n\"")
+                        ;;
+                    esac
+                  done <<<"$paths"
+                  names+=('"construct-index"')
+                  echo "cells-root: evaluating ''${names[*]}"
+                  exec "${memoryCap}" nix eval --no-update-lock-file --json ".#checks.${system}" \
+                    --apply "cs: map (n: cs.\''${n}.drvPath) [ ''${names[*]} ]"
+                '';
+              };
+            in
+            {
+              pre-commit.settings.hooks.cells-root = {
+                enable = true;
+                name = "cells-root";
+                description = "Evaluate the root-plane checks of the cells/ and index/ files this commit touches";
+                entry = "${cellsRoot}/bin/gen-demo-cells-root";
+                always_run = true;
+                pass_filenames = false;
+                # prek prints a passing hook's output only when verbose: the evaluated names, or
+                # the no-eval line, are the hook's account of what it judged.
+                verbose = true;
+              };
+            };
+        }
       ];
     };
 }
