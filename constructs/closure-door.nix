@@ -21,7 +21,7 @@ let
     "bobbin"
   ];
   cnf = {
-    entityKinds = D;
+    nodeKinds = D;
     keySemantics.nixos.category = "class";
     aspectModules = [ (genRules.lambdasMount "lambdas") ];
     moduleArgs = {

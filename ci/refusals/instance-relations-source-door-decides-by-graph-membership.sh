@@ -12,7 +12,7 @@ row_instance_relations_source_door_decides_by_graph_membership='let
   genAspects = gen.lib.aspects.aspects;
   genMerge = gen.lib.modules.merge;
   hashIdentity = gen.lib.substrate.identity.hashIdentity;
-  cnf = import ./aspect-cnf.nix // { entityKinds = { loom = true; }; };
+  cnf = import ./aspect-cnf.nix // { nodeKinds = { loom = true; }; };
   t = (gen.lib.substrate.algebra.term hashIdentity).term;
   inherit (genAspects) guard pred;
   aspects = (genMerge.evalModuleTree { } [
