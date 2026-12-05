@@ -18,7 +18,7 @@
       evWith =
         form:
         let
-          scope = genScope.buildRoots {
+          scope = genScope.mkRoots {
             kinds = genScope.mkKinds [
               (genScope.mkKind { } "hem")
               (genScope.mkKind { } "picot")
@@ -57,7 +57,7 @@
               lace = { };
               "hem:lace" = { };
             };
-            types = {
+            kindById = {
               lace = "selvage";
               "hem:lace" = "hem";
             };
@@ -82,7 +82,7 @@
       ev = evWith (xs: xs);
       ctx = ctxOf ev;
       evNames = evWith builtins.listToAttrs;
-      has = t: genSelect.matches (genSelect.has (genSelect.attrs { type = t; })) "lace" ctx;
+      has = t: genSelect.matches (genSelect.has (genSelect.attrs { kind = t; })) "lace" ctx;
     in
     ctx.children "lace" == [
       "hem:lace"

@@ -14,7 +14,7 @@ heddleBase='let
     (genScope.mkKind { } "shaft")
     (genScope.mkKind { } "heddle")
   ];
-  built = genScope.buildRoots {
+  built = genScope.mkRoots {
     parentGraph = genScope.overlay
       (genScope.edge {
         from = (genScope.mintAttachmentId "heddle" [ "shaft1" "shaft2" ] "shaft1");
@@ -24,8 +24,8 @@ heddleBase='let
         from = (genScope.mintAttachmentId "heddle" [ "shaft1" "shaft2" ] "shaft2");
         to = "shaft2";
       });
-    types.shaft1 = "shaft"; types.shaft2 = "shaft";
-    types."heddle@shaft1" = "heddle"; types."heddle@shaft2" = "heddle";
+    kindById.shaft1 = "shaft"; kindById.shaft2 = "shaft";
+    kindById."heddle@shaft1" = "heddle"; kindById."heddle@shaft2" = "heddle";
     decls.shaft1 = { }; decls.shaft2 = { };
     decls."heddle@shaft1" = { }; decls."heddle@shaft2" = { };
     kinds = kinds;

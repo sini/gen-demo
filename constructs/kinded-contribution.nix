@@ -1,6 +1,6 @@
 # ── C18 — A KINDED NODE SET, ASSEMBLED THROUGH THE CONTRIBUTION PROTOCOL ──
 #
-# C1 calls `genScope.buildRoots` DIRECTLY, and until now it had to: `assemble` supplied no
+# C1 calls `genScope.mkRoots` DIRECTLY, and until now it had to: `assemble` supplied no
 # `kinds`, so a contribution carrying `types` was accepted at the protocol boundary and
 # refused one layer down by the substrate's registry check. A framework wanting kinded nodes
 # had to abandon the toolkit and write the constructor call itself — which is the exact
@@ -22,9 +22,9 @@
   scope,
 }:
 let
-  c18Types = builtins.mapAttrs (_: n: n.type) scope.nodes;
+  c18Types = builtins.mapAttrs (_: n: n.kind) scope.nodes;
   c18ThroughTheProtocol =
-    types:
+    kindById:
     genAssemble.assemble
       {
         kinds = genScope.mkKinds (
@@ -38,9 +38,9 @@ let
       [
         {
           name = "corpus";
-          vertices = builtins.attrNames nodes;
+          nodes = builtins.attrNames nodes;
           decls = nodes;
-          inherit types;
+          inherit kindById;
         }
       ];
 in

@@ -53,14 +53,14 @@ let
   ];
   scopeAt =
     edit:
-    genScope.buildRoots {
+    genScope.mkRoots {
       inherit kinds;
       decls = {
         loom.defs = [ { warp = 1; } ];
         wheel.defs = [ 1 ];
       }
       // edit;
-      types = {
+      kindById = {
         loom = "loom";
         wheel = "wheel";
       };

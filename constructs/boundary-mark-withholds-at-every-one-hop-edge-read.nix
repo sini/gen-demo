@@ -13,31 +13,31 @@ let
   oneHopNodes = {
     shed = {
       id = "shed";
-      type = "fabric";
+      kind = "fabric";
       parent = null;
       decls = { };
     };
     batten = {
       id = "batten";
-      type = "fabric";
+      kind = "fabric";
       parent = null;
       decls = { };
     };
     reed = {
       id = "reed";
-      type = "fabric";
+      kind = "fabric";
       parent = null;
       decls = { };
     };
     heddle = {
       id = "heddle";
-      type = "fabric";
+      kind = "fabric";
       parent = null;
       decls.nap = "combed";
     };
     pick = {
       id = "pick";
-      type = "fabric";
+      kind = "fabric";
       parent = null;
       decls.nap = "plain";
     };

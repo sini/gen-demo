@@ -11,19 +11,19 @@ let
   napNodes = {
     bolt = {
       id = "bolt";
-      type = "fabric";
+      kind = "fabric";
       parent = null;
       decls.nap = throw "c178: bolt's default nap was forced; a nearer declaration must shadow it";
     };
     selvage = {
       id = "selvage";
-      type = "fabric";
+      kind = "fabric";
       parent = "bolt";
       decls.nap = "brushed";
     };
     weft = {
       id = "weft";
-      type = "fabric";
+      kind = "fabric";
       parent = "bolt";
       decls = { };
     };
