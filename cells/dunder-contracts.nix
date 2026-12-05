@@ -1,4 +1,4 @@
-# `dunder-contracts` — C85, den-hoag-4kh.53.53 (G4). Seven records that cross from one gen library into
+# `dunder-contracts` — C85, den-hoag-4kh.53.53 (G4). Eight records that cross from one gen library into
 # another carry exactly the `__` keys their owners state as R12 contracts (each owner's AGENTS.md):
 # gen-aspects' node data projected by gen-select's registry adapter carries gen-select's `__identity`;
 # gen-aspects' `keyRef` (read by gen-link) carries `__keyRef`; a gen-schema kind value (read by
@@ -17,7 +17,8 @@
 # gen-algebra's `__mint`, `__sealed` and `__witness` and gen-merge's `__phraseWithin` (den-hoag-7gp66 P4 L1);
 # and gen-bind's contract record (`contract.nonEmpty`) carries none: its `__contract = true` marker had no
 # reader and spelt gen-prelude's door-contract key with another meaning, so it was removed, and `? __contract`
-# now tells a door alone (den-hoag-7gp66 P4 L2).
+# now tells a door alone (den-hoag-7gp66 P4 L2); and gen-merge's `pureModule` wrapper (read by gen-bind's `bind`,
+# which drops it) carries gen-merge's `__pureModule` beside Nix's `__functor` (den-hoag-7gp66 P4 L3).
 # Red when any of them grows ANY new `__` key, declared or not, or loses one. This is the corpus declaration of those crossings; whether each
 # key has its contract line is the census's to say, not this cell's.
 {
@@ -79,5 +80,10 @@ in
         "__witness"
       ]
     && dunder genBind.contract.nonEmpty == [ ]
+    &&
+      dunder (genMerge.pureModule (_: { })) == [
+        "__functor"
+        "__pureModule"
+      ]
   );
 }
