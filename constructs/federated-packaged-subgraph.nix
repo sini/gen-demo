@@ -1,5 +1,5 @@
 # ── C11 — a packaged subgraph, federated (ADR-0011 §4, ADR-0027). gen-link ships no
-# adapter/lens surface (measured, OPEN 2) — `link { wire; } sources` with a per-origin
+# adapter/lens surface (measured, OPEN 2) — `link { edges; } sources` with a per-origin
 # `keySemantics` is what it ships, and that is what this declares.
 {
   genAspects,
@@ -58,7 +58,7 @@ let
   federated =
     genLink.link
       {
-        wire = {
+        edges = {
           "loom/braid".selvageReq = "mill/stitch";
         };
       }

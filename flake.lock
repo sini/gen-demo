@@ -355,11 +355,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796472021,
-        "narHash": "sha256-N3l7BsBfCTdQCLrrxwp1tuWbwAValn9rHZqRGuF6sTA=",
+        "lastModified": 1796488056,
+        "narHash": "sha256-/mlJF4BQcFkR3ugsrrttXTA5Yr4xcffqbZw6IhMIy+k=",
         "owner": "sini",
         "repo": "gen-link",
-        "rev": "16f8ceeebb018548c7e7365c3f83eb2cabfccec8",
+        "rev": "358f10ba49851f2ec3b18e57d2bd6a9498c12490",
         "type": "github"
       },
       "original": {
