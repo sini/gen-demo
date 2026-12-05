@@ -2,7 +2,7 @@
 # An instance of a parametric aspect points at its declaration by an `instantiates` edge (vA's `I`
 # edge), the declaration's members stay reachable through it without firing it, and the substitution
 # is applied to each field where the field is read. Declared in the corpus's grammar under
-# `entityKinds = { loom = true; shuttle = true; }`, read through gen-aspects' `instancesFor`, every
+# `nodeKinds = { loom = true; shuttle = true; }`, read through gen-aspects' `instancesFor`, every
 # context derived from a literal `suppliers` map.
 #
 # Each limb names the spec's §3a cell it carries:
@@ -26,7 +26,7 @@
 }:
 let
   cnf = import ../aspect-cnf.nix // {
-    entityKinds = {
+    nodeKinds = {
       loom = true;
       shuttle = true;
     };

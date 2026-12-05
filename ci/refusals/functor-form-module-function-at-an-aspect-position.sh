@@ -12,7 +12,7 @@ row_functor_form_module_function_at_an_aspect_position='let
   genAspects = gen.lib.aspects.aspects;
   genMerge = gen.lib.modules.merge;
   cnf = {
-    entityKinds = null;
+    nodeKinds = null;
     keySemantics.nixos.category = "class";
     moduleArgs = { config = true; pkgs = true; };
   };

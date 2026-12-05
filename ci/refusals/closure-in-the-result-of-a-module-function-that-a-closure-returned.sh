@@ -12,7 +12,7 @@ row_closure_in_the_result_of_a_module_function_that_a_closure_returned='let
   genMerge = gen.lib.modules.merge;
   D = [ "thimble" "bobbin" ];
   cnf = {
-    entityKinds = D;
+    nodeKinds = D;
     keySemantics.nixos.category = "class";
     moduleArgs = { config = true; pkgs = true; };
     aspectModules = [ (genRules.lambdasMount "lambdas") ];

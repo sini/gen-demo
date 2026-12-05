@@ -47,7 +47,7 @@
 let
   cnf = import ../aspect-cnf.nix // {
     # the declared coordinates (design Q5): two entity kinds and two argument coordinates
-    entityKinds = {
+    nodeKinds = {
       loom = true;
       shuttle = true;
       tension = false;

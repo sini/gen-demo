@@ -21,7 +21,7 @@ let
     "bobbin"
   ];
   cnf = {
-    entityKinds = D;
+    nodeKinds = D;
     keySemantics.nixos.category = "class";
     # read raw by gen-rules' walk at a class key, so it is declared here
     moduleArgs = {
