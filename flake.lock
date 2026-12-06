@@ -355,12 +355,13 @@
         ]
       },
       "locked": {
-        "lastModified": 1796483724,
-        "narHash": "sha256-RWwLhaKGeZ+KRmiZVruNDgZgD+gAl/2fb+nFDJD+558=",
-        "owner": "sini",
-        "repo": "gen-link",
-        "rev": "dd074a288b02b1e15691cd693a94a39148093dc9",
-        "type": "github"
+        "lastModified": 1796551080,
+        "ref": "refs/heads/main",
+        "rev": "6fcf5a4723f3dc0949d374d1cb9381f87c75f83a",
+        "revCount": 299,
+        "type": "git",
+        "url": "file:///home/sini/Documents/repos/sini/gen-link",
+        "narHash": "sha256-Fp6f0/TF2QLqzAr9KVk/LrChtWgHsufDOFAcEJlCE3s="
       },
       "original": {
         "owner": "sini",
@@ -519,12 +520,13 @@
         ]
       },
       "locked": {
-        "lastModified": 1796292513,
-        "narHash": "sha256-5amDZFCc0BhW8zNTnmIg4PWtAo293jlkyJveQdmTYIc=",
-        "owner": "sini",
-        "repo": "gen-rules",
-        "rev": "d6a5f3333d2d9d74d7b7e6efb1c16b451fdfba3a",
-        "type": "github"
+        "lastModified": 1796551052,
+        "ref": "refs/heads/main",
+        "rev": "09d248577294e836d3bd4356957c7117e64523c3",
+        "revCount": 129,
+        "type": "git",
+        "url": "file:///home/sini/Documents/repos/sini/gen-rules",
+        "narHash": "sha256-cL5IUlVcv/4N+DMtCa+YVzxFpwqYP0ZWgyufZphlWMM="
       },
       "original": {
         "owner": "sini",
