@@ -19,6 +19,8 @@
 # reader and spelt gen-prelude's door-contract key with another meaning, so it was removed, and `? __contract`
 # now tells a door alone (den-hoag-7gp66 P4 L2); and gen-merge's `pureModule` wrapper (read by gen-bind's `bind`,
 # which drops it) carries gen-merge's `__pureModule` beside Nix's `__functor` (den-hoag-7gp66 P4 L3).
+# It also holds the negative-presence cells for a retired key: gen-schema's surface no longer publishes
+# `_internal` (den-hoag-7gp66 P4 L4, A2), so the hub's `substrate.schema` answers `false` to `? _internal`.
 # Red when any of them grows ANY new `__` key, declared or not, or loses one. This is the corpus declaration of those crossings; whether each
 # key has its contract line is the census's to say, not this cell's.
 {
@@ -85,5 +87,6 @@ in
         "__functor"
         "__pureModule"
       ]
+    && (schema ? _internal) == false
   );
 }
