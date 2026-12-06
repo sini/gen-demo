@@ -556,12 +556,13 @@
         ]
       },
       "locked": {
-        "lastModified": 1796428066,
-        "narHash": "sha256-N7NRDlf7dzQ9Ivz0VZ24N2dgAwLH65JbSzhosDo7DUA=",
-        "owner": "sini",
-        "repo": "gen-schema",
-        "rev": "faba14b5bb6efb92e6d1bbdfd40e34431f08f151",
-        "type": "github"
+        "lastModified": 1796548961,
+        "narHash": "sha256-Ac7LkNQ7Mzp3cwr9L3UUcD6x0d215rtV5kd0GkUk3gA=",
+        "ref": "refs/heads/main",
+        "rev": "98027b17760531ef373577fca75f1bcf1f68d641",
+        "revCount": 764,
+        "type": "git",
+        "url": "file:///home/sini/Documents/repos/sini/gen-schema"
       },
       "original": {
         "owner": "sini",
