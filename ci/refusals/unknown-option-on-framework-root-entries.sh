@@ -61,10 +61,10 @@ check "T5 unknown-option-on-framework-root-entries-gen-inspect planted   (an unk
 check "T5 unknown-option-on-framework-root-entries-gen-inspect catchable  (the refusal is caught by tryEval, not an uncatchable formal-mismatch abort)" \
   "${row_unknown_option_on_framework_root_entries/BODY/caught \"gen-inspect\" programStub}" 0 "" "$tmpdir/unknown-option-on-framework-root-entries-gen-inspect-catch.err" 'CAUGHT'
 check "T5 unknown-option-on-framework-root-entries-gen-delivery unplanted (the root given only its declared arguments wires its dependencies)" \
-  "${row_unknown_option_on_framework_root_entries/BODY/green \"gen-delivery\" noStub}" 0 "" "$tmpdir/unknown-option-on-framework-root-entries-gen-delivery-green.err" '["algebra","aspects","graph","prelude","scope"]'
+  "${row_unknown_option_on_framework_root_entries/BODY/green \"gen-delivery\" noStub}" 0 "" "$tmpdir/unknown-option-on-framework-root-entries-gen-delivery-green.err" '["algebra","aspects","graph","identity","prelude","scope"]'
 check "T5 unknown-option-on-framework-root-entries-gen-delivery planted   (an unknown argument at the gen-delivery root is refused BY NAME, before any fetch)" \
   "${row_unknown_option_on_framework_root_entries/BODY/red \"gen-delivery\" noStub}" 1 \
-  "gen-delivery: 'bogus' is not an option of this door; the options are closed (accepted: 'algebra', 'aspects', 'dep', 'graph', 'inputs', 'prelude', 'scope', 'src', 'wire') (in prelude.checkOptions)" \
+  "gen-delivery: 'bogus' is not an option of this door; the options are closed (accepted: 'algebra', 'aspects', 'dep', 'graph', 'identity', 'inputs', 'prelude', 'scope', 'src', 'wire') (in prelude.checkOptions)" \
   "$tmpdir/unknown-option-on-framework-root-entries-gen-delivery-red.err"
 check "T5 unknown-option-on-framework-root-entries-gen-delivery catchable  (the refusal is caught by tryEval, not an uncatchable formal-mismatch abort)" \
   "${row_unknown_option_on_framework_root_entries/BODY/caught \"gen-delivery\" noStub}" 0 "" "$tmpdir/unknown-option-on-framework-root-entries-gen-delivery-catch.err" 'CAUGHT'
