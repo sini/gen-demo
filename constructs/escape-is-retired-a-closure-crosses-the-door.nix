@@ -30,7 +30,7 @@ let
     fn = tack;
   };
   cnf = {
-    entityKinds = D;
+    nodeKinds = D;
     moduleArgs = { };
   };
   load = genRules.defunctionalize {

@@ -41,7 +41,7 @@ in
   # The declared set (`thimble`, an entity kind) and the stub door, which answers the one
   # registration with an output keyed on the context it is handed.
   c141Cnf = {
-    entityKinds.thimble = true;
+    nodeKinds.thimble = true;
     ref =
       {
         id,

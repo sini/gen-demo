@@ -38,7 +38,7 @@ let
     // (
       if declared then
         {
-          entityKinds = {
+          nodeKinds = {
             loom = true;
             tassel = true;
             fringe = true;

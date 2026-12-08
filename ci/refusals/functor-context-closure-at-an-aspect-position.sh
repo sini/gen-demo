@@ -16,7 +16,7 @@ row_functor_context_closure_at_an_aspect_position='let
   inherit (gen.lib.substrate.identity) hashIdentity;
   D = [ "thimble" "bobbin" ];
   cnf = {
-    entityKinds = D;
+    nodeKinds = D;
     keySemantics.nixos.category = "class";
     moduleArgs = { config = true; pkgs = true; };
     aspectModules = [ (genRules.lambdasMount "lambdas") ];

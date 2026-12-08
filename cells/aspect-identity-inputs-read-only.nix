@@ -23,7 +23,7 @@ let
   # `closedKeys` off: `hem.selvage` is a nested aspect, which the corpus's closed vocabulary (C111) refuses
   cnf = import ../aspect-cnf.nix // {
     closedKeys = false;
-    entityKinds = {
+    nodeKinds = {
       loom = true;
     };
   };
