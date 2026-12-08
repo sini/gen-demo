@@ -4,9 +4,9 @@ row_edge_decls_id_not_a_declared_member='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   genScope = gen.lib.substrate.scope;
   genAssemble = gen.lib.framework.assemble;
-  thimbles = { name = "thimbles"; vertices = [ "pewter" "damask" ];
+  thimbles = { name = "thimbles"; nodes = [ "pewter" "damask" ];
     decls = { pewter = { spool = "linen"; aspects = [ "stitch" ]; }; damask = { spool = "sateen"; aspects = [ ]; }; }; };
-  mkBobbins = bobbinVertices: { name = "bobbins"; vertices = bobbinVertices;
+  mkBobbins = bobbinVertices: { name = "bobbins"; nodes = bobbinVertices;
     edgeGraphs = [ { label = "tacks"; graph = genScope.edge {
       from = "pewter";
       to = "grosgrain";

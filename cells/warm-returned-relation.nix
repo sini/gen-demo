@@ -33,7 +33,7 @@ let
   ];
   scopeAt =
     edit:
-    genScope.buildRoots {
+    genScope.mkRoots {
       inherit kinds;
       decls = {
         wheel.kids = [ "a" ];
@@ -42,7 +42,7 @@ let
         peg2 = { };
       }
       // edit;
-      types = {
+      kindById = {
         wheel = "wheel";
         rack = "peg";
         peg1 = "peg";

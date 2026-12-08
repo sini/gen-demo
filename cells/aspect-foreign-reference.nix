@@ -2,7 +2,7 @@
 # "mill/stitch"`, a third position on `aspects.bartack.includes` — and the cell asserts it is
 # published as a REFERENCE and never as an edge: present in `c16Facts.foreignIncludesOf` in the
 # declaration's own `{ origin; path; key; }` shape, absent from `c16Facts.includesOf`, and every
-# `declares` edge in the assembled contribution naming a member of its `vertices`. `aspect-cnf.nix`
+# `declares` edge in the assembled contribution naming a member of its `nodes`. `aspect-cnf.nix`
 # sets no `providerPrefix`, so this corpus's origin is `[ ]` and the sugar's first segment `mill`
 # makes the reference foreign by construction. The population is stated because it IS one: four
 # declared positions accounted for exactly once each across the three relations — TWO checked
@@ -82,13 +82,13 @@
     # the widening `danglingIncludeRefusal` names and `requireDeclaredMembership`
     # catches, asserted here at the contribution gen-demo actually builds.
     && builtins.all (
-      e: builtins.elem e.from c16AspectGraph.vertices && builtins.elem e.to c16AspectGraph.vertices
+      e: builtins.elem e.from c16AspectGraph.nodes && builtins.elem e.to c16AspectGraph.nodes
     ) (builtins.head c16AspectGraph.edgeGraphs).graph.edges
     # CARDINALITY, all four figures from this corpus's own evaluation. `bartack`'s four
     # declared positions are accounted for EXACTLY ONCE across the three relations, so
     # neither clause above can pass by a position having been dropped.
     && builtins.length (builtins.head c16AspectGraph.edgeGraphs).graph.edges == 4
-    && builtins.length c16AspectGraph.vertices == 10
+    && builtins.length c16AspectGraph.nodes == 10
     # den-hoag-8hlo3: the fourth edge is `interfacing`'s to its own inline content, now a node
     && builtins.any (
       e: e.from == "interfacing" && builtins.match "interfacing/includes/.*" e.to != null

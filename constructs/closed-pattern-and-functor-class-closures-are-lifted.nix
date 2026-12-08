@@ -17,7 +17,7 @@ let
     "bobbin"
   ];
   cnf = {
-    entityKinds = D;
+    nodeKinds = D;
     keySemantics.nixos.category = "class";
     moduleArgs = {
       config = true;

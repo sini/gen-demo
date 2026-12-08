@@ -416,6 +416,18 @@ else
   echo "ok   control (binding-relatum-minted-in-the-same-pass/policy-relatum-not-in-frozen, c7s-planted-cycle/c7s-door, gen-aspectcnf-absent/node-declared-in-both-registries, den-hoag-i546ns-thunk-authorization-guards/thunkbindings-is-null, attrs-as-a-nullary-container-strategy/attrset-definition-the-fold-consumes, kind-declaration-key-no-reader-consumes/collection-name-colliding-with-gen-schemas-own-vocabulary, declaration-only-read-of-a-module-with-a-surplus-key/foreign-types-check-before-gen-merges-fold, hand-written-attrset-where-a-gen-schema-kind-value-belongs/same-minted-kind-builds-a-context-that-answers, same-minted-kind-builds-a-context-that-answers/kindfor-returning-the-kind-value-answers, kind-is-keyed-by-its-minted-identity/kindfor-returning-the-kind-value-answers, sealed-only-kind-collision/entity-of-a-sealed-only-kind-collision and entity-of-a-sealed-only-kind-collision/product-coordinate-of-a-sealed-only-kind-collision refusals do not cross-match)"
 fi
 
+# ── control: grammar-l5-renamed-node-kinds' cnf refusal is the door's PLAIN unknown-option text. The row's
+# required substring holds the text; this holds that it does not say "retired" (no retired-key entry, den-hoag-ufv7b).
+if [ ! -f "$tmpdir/grammar-l5-renamed-node-kinds-red.err" ]; then
+  echo "FAIL control: grammar-l5-renamed-node-kinds's planted stderr was never written -- the row did not run"
+  fail=1
+elif grep -qiF 'retired' "$tmpdir/grammar-l5-renamed-node-kinds-red.err"; then
+  echo "FAIL control: grammar-l5-renamed-node-kinds's cnf refusal says 'retired': the old field is a plain unknown option, never a tombstone"
+  fail=1
+else
+  echo "ok   control (grammar-l5-renamed-node-kinds' cnf refusal does not say 'retired')"
+fi
+
 # ── opt-in timings (REFUSALS_TIMINGS=<file>): one bounded row per process arm and one `i=all ph=nej` row for the
 # whole nix-eval-jobs run, appended after every verdict and the control, so no comparison above reads them:
 #   v2 i=<index> ph=<process|nej> t0=<ms from the run's start> ms=<elapsed> rc=<exit>

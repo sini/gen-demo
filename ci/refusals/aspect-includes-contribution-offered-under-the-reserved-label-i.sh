@@ -21,7 +21,7 @@ row_aspect_includes_contribution_offered_under_the_reserved_label_i='let
       from = id;
       to = p;
     }) facts.nodes);
-  aspectGraph = { name = "aspect-graph"; vertices = facts.nodes; inherit parentGraph;
+  aspectGraph = { name = "aspect-graph"; nodes = facts.nodes; inherit parentGraph;
     edgeGraphs = [ { label = LABEL; graph = genScope.edge {
       from = "hemline/facing";
       to = "hemline/placket";

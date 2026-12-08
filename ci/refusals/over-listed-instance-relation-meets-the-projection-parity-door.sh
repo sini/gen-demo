@@ -12,7 +12,7 @@ row_over_listed_instance_relation_meets_the_projection_parity_door='let
   genDelivery = gen.lib.framework.delivery;
   genMerge = gen.lib.modules.merge;
   hashIdentity = gen.lib.substrate.identity.hashIdentity;
-  cnf = import ./aspect-cnf.nix // { entityKinds = { loom = true; shuttle = true; }; };
+  cnf = import ./aspect-cnf.nix // { nodeKinds = { loom = true; shuttle = true; }; };
   t = (gen.lib.substrate.algebra.term hashIdentity).term;
   inherit (genAspects) guard pred;
   aspects = (genMerge.evalModuleTree { } [

@@ -1,6 +1,6 @@
 # `options-first-composes-link-delivery` — C91, den-hoag-7gp66 P2 L6. The same law as
 # `options-first-composes`, at gen-link and gen-delivery. `federate` is gen-link's `link` with its
-# `wire` option stated once, then applied to C11's mill and loom sources in both orders, the
+# `edges` option stated once, then applied to C11's mill and loom sources in both orders, the
 # subject, last: each binds `loom/braid`, where the same door under `{ }` refuses the unwired hole.
 # `stampAt` is `originStamp { } [ "bolt" ]` mapped over the two normalized registries: every node it
 # stamps is named under `bolt`. `row` is `entry { via; }`, its record step applied to two edges.
@@ -29,7 +29,7 @@ let
   millSrc = src [ "mill" ] mill;
   loomSrc = src [ "loom" ] loom;
 
-  federate = genLink.link { wire."loom/braid".selvageReq = "mill/stitch"; };
+  federate = genLink.link { edges."loom/braid".selvageReq = "mill/stitch"; };
   boundIn = sources: map (b: b.identifier) (federate sources).bound;
 
   stampAt = genLink.originStamp { } [ "bolt" ];
@@ -106,7 +106,7 @@ in
     && (projectBobbins genValues).nodes != { }
     # control: under `{ }` there is no node selector, and reading the nodes refuses by name
     && !answers (genDelivery.project { } cnf genValues).nodes
-    && genLink.link.__contract.optional == [ "wire" ]
+    && genLink.link.__contract.optional == [ "edges" ]
     &&
       genLink.entry.__contract.next.required == [
         "kind"

@@ -26,7 +26,7 @@
 }:
 let
   cnf = import ../aspect-cnf.nix // {
-    entityKinds = {
+    nodeKinds = {
       loom = true;
       shuttle = true;
     };

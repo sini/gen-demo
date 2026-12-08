@@ -18,7 +18,7 @@ let
       marks = _: _: [ ];
       edges-a = _: id: ea.${id} or [ ];
       edges-b = _: id: eb.${id} or [ ];
-    } (genScope.buildRoots { parentGraph = genScope.vertices ids; });
+    } (genScope.mkRoots { parentGraph = genScope.vertices ids; });
   walk =
     expression: g: from:
     map (a: a.node)

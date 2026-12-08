@@ -52,7 +52,7 @@ let
   fold =
     decls:
     let
-      scope = genScope.buildRoots {
+      scope = genScope.mkRoots {
         kinds = genScope.mkKinds [ (genScope.mkKind { } "host") ];
         decls = {
           loom.ply = 2;
@@ -60,7 +60,7 @@ let
           spool.ply = 1;
         }
         // decls;
-        types = {
+        kindById = {
           loom = "host";
           frame = "host";
           spool = "host";

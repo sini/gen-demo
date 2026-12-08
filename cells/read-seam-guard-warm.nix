@@ -20,13 +20,13 @@ let
   engine = { inherit (genScope) foldEquations; };
   scopeAt =
     clay:
-    genScope.buildRoots {
+    genScope.mkRoots {
       kinds = genScope.mkKinds [ (genScope.mkKind { } "host") ];
       decls = {
         quarry = { inherit clay; };
         kiln = { };
       };
-      types = {
+      kindById = {
         quarry = "host";
         kiln = "host";
       };

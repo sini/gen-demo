@@ -117,7 +117,7 @@ name, so a second unit choosing the same one adds the same path and git reports 
   ```nix
   { genScope, nodes }:
   let
-    hemGraph = genScope.eval { … } { … } (genScope.buildRoots { … });
+    hemGraph = genScope.eval { … } { … } (genScope.mkRoots { … });
   in
   {
     inherit hemGraph;
@@ -251,7 +251,7 @@ publishes `gen.composed.nodes`.
 
 **3. Two stale docs, met while building, still stale at the v1 pin.** gen-scope's README documents
 `eval { roots = …; }`; the formal argument is `scope`, and `buildNodes` is a tombstone that refuses
-its own name — `buildRoots` is the live constructor. gen-aspects' `mkAspectModule` comment says it
+its own name — `mkRoots` is the live constructor. gen-aspects' `mkAspectModule` comment says it
 declares `options.aspects` and `options.schema` together; it declares only `options.aspects` —
 `gen-modules/corpus.nix` declares `options.schema` itself, from the same `aspectSchema` value, for
 exactly this reason.
@@ -266,14 +266,14 @@ so the substrate read it as a declared kind.
 contribution it is refused by name against the same seven, which C18 asserts. What changed is where
 it is offered: the repair is `gen-assemble` `d08cebf`, relocked here, which routes `kinds` as a
 parameter of the `assemble` CALL, beside `strategies` and `strict`. The split is fact against
-vocabulary — a `types` entry is what one layer says about one node, so it folds by position; a kind
+vocabulary — a `kindById` entry is what one layer says about one node, so it folds by position; a kind
 registry carries the `below` relation every kind is ranked in, so it is one per assembly. The same
 landing stops the fold minting `{ }` from an absence, for both content families. C18 declares the
-same facts by both paths — the direct `buildRoots` call C1 already makes, and `assemble` with a
+same facts by both paths — the direct `mkRoots` call C1 already makes, and `assemble` with a
 `kinds` registry — and asserts the records are IDENTICAL, with a negative control that changes one
 node's kind and reads false on the same comparator. The design question this finding reported is
 answered and specified in
-`specs/2026-09-11-gen-assemble-types-protocol-gap-spec.md`. C16 still declares no `types` and carries
+`specs/2026-09-11-gen-assemble-types-protocol-gap-spec.md`. C16 still declares no `kindById` and carries
 its per-node data through `decls` alone; it no longer has to.
 
 **5. RESOLVED, and C17 now carries the arm whose absence was the finding.** v1.3 recorded that

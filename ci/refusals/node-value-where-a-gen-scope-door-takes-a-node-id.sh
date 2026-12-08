@@ -8,7 +8,7 @@
 # unplanted arm is the live control: member ids answer.
 row_node_value_where_a_gen_scope_door_takes_a_node_id='let
   S = (builtins.getFlake (toString ./.)).inputs.gen.lib.substrate.scope;
-  roots = S.buildRoots { parentGraph = S.edge {
+  roots = S.mkRoots { parentGraph = S.edge {
     from = "grosgrain";
     to = "pewter";
   }; };

@@ -45,11 +45,11 @@ let
             );
       }
       (
-        genScope.buildRoots {
+        genScope.mkRoots {
           parentGraph = genScope.vertex "loom";
           importGraph = genScope.empty;
           decls.loom.ply = 3;
-          types = { };
+          kindById = { };
         }
       );
 in

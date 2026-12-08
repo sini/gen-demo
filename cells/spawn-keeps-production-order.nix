@@ -17,7 +17,7 @@
             children = _: _: { };
           }
           (
-            genScope.buildRoots {
+            genScope.mkRoots {
               kinds = genScope.mkKinds [
                 (genScope.mkKind { } "picot")
                 (genScope.mkKind {
@@ -33,7 +33,7 @@
                 } "selvage")
               ];
               parentGraph = genScope.overlay (genScope.vertex "lace") (genScope.vertex "fringe");
-              types = {
+              kindById = {
                 lace = "selvage";
                 fringe = "selvage";
               };
