@@ -10,9 +10,9 @@ row_two_spawns_on_one_host_producing_the_same_key='let
   spawnOf = key: _self: id: builtins.listToAttrs [ { name = key; value = { id = key; parent = id; decls = { }; }; } ];
   ids = (genScope.eval { } {
     children = _self: _id: { };
-  } (genScope.buildRoots {
+  } (genScope.mkRoots {
     parentGraph = genScope.vertex "a";
-    types.a = "host";
+    kindById.a = "host";
     decls.a = { };
     kinds = genScope.mkKinds [
       (genScope.mkKind { } "leafOne")

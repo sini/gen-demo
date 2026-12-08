@@ -23,7 +23,7 @@
 #
 # The marker arm (the armed-reader marker): the body that reads `self.allNodeIds` also reads
 # `self ? reader`, `true` on its armed reader and `false` on an unarmed twin of the same scope
-# evaluated through `genScope.eval` with no relation. gen-scope's `children` and `nodesByType` branch
+# evaluated through `genScope.eval` with no relation. gen-scope's `children` and `nodesByKind` branch
 # on that marker: armed, `kiln`'s children and the `kiln`-kind nodes answer through the guarded
 # `node` reads, each a declared read, and under the empty relation they are refused; unarmed, the
 # same helpers answer the same ids through the substrate walk.
@@ -67,7 +67,7 @@ let
     nodes = {
       kiln = {
         id = "kiln";
-        type = "kiln";
+        kind = "kiln";
         parent = null;
         decls = {
           inherit heat;
@@ -76,7 +76,7 @@ let
       };
       quarry = {
         id = "quarry";
-        type = "host";
+        kind = "host";
         parent = null;
         decls = { };
       };
@@ -167,13 +167,13 @@ let
   ];
   handScopeAt =
     clay:
-    genScope.buildRoots {
+    genScope.mkRoots {
       kinds = genScope.mkKinds [ (genScope.mkKind { } "host") ];
       decls = lib.genAttrs hosts (_: { }) // {
         quarry = { inherit clay; };
         pit.clay = 5;
       };
-      types = lib.genAttrs hosts (_: "host");
+      kindById = lib.genAttrs hosts (_: "host");
     };
   # `mould` holds the producer's reader directly, `cast` through the forwarder
   held =
@@ -241,7 +241,7 @@ let
       self: id: if id == "quarry" then builtins.attrNames (genScope.children self "kiln") else [ ]
     );
     kin = equation "kin" "resolution" "synthesized" (
-      self: id: if id == "quarry" then builtins.attrNames (genScope.nodesByType self "kiln") else [ ]
+      self: id: if id == "quarry" then builtins.attrNames (genScope.nodesByKind self "kiln") else [ ]
     );
   };
   markFold =

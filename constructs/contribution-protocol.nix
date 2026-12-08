@@ -4,7 +4,7 @@
 let
   c8Thimbles = {
     name = "thimbles";
-    vertices = [
+    nodes = [
       "pewter"
       "damask"
     ];
@@ -21,7 +21,7 @@ let
   };
   c8Bobbins = {
     name = "bobbins";
-    vertices = [
+    nodes = [
       "grosgrain"
       "faille"
     ];
@@ -45,7 +45,7 @@ let
   };
   c8Overlay = {
     name = "overlay"; # a later layer, no members of its own
-    vertices = [ ];
+    nodes = [ ];
     decls.pewter = {
       spool = "gros-de-tours";
       tacked = true;

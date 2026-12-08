@@ -1,14 +1,14 @@
 # `kinded-contribution` — C18. The same facts assembled by BOTH paths: C1's direct
-# `genScope.buildRoots` call, and `genAssemble.assemble` with that same three-kind registry routed
+# `genScope.mkRoots` call, and `genAssemble.assemble` with that same three-kind registry routed
 # as `kinds`. The cell asserts the two records are IDENTICAL — `nodes`, `nodeOrder` and the registry
 # all have to agree — with a negative control on the same comparator that changes one node's kind
-# and reads false, and it reads the kinds back through the same `nodesOfType` door C1's own queries
+# and reads false, and it reads the kinds back through the same `nodesOfKind` door C1's own queries
 # use, so the equality is not two sides equally empty. It also asserts `kinds` is still NOT an
 # eighth contribution key: offered on a contribution it is refused by name. C1 could not be written
 # through the protocol before `gen-assemble` `d08cebf`, which is what Finding 4 recorded.
 #
 # C18 — A KINDED NODE SET REACHES THE ASSEMBLY THROUGH THE PROTOCOL.
-# C1 calls `genScope.buildRoots` directly because it had to: `assemble` supplied no
+# C1 calls `genScope.mkRoots` directly because it had to: `assemble` supplied no
 # `kinds`, so `types` — a key the contribution record declares itself TOTAL over — was
 # accepted at the boundary and refused one layer down. The claim is that the toolkit
 # path and the direct path now answer the SAME RECORD over the SAME FACTS, which is
@@ -42,7 +42,7 @@
       builtins.attrNames (
         (genScope.eval { } {
           children = _: _: { };
-        } (c18ThroughTheProtocol c18Types)).nodesOfType
+        } (c18ThroughTheProtocol c18Types)).nodesOfKind
           "thimble"
       ) == thimbles
     # CARDINALITY, read off this corpus rather than assumed: three kinds are declared,
@@ -62,7 +62,7 @@
       builtins.deepSeq (genAssemble.union { } [
         {
           name = "corpus";
-          vertices = builtins.attrNames nodes;
+          nodes = builtins.attrNames nodes;
           kinds = genScope.mkKinds [ (genScope.mkKind { } "thimble") ];
         }
       ]) 1

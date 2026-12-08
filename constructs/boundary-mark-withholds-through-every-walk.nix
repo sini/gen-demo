@@ -12,25 +12,25 @@ let
   boundaryNodes = {
     bolt = {
       id = "bolt";
-      type = "fabric";
+      kind = "fabric";
       parent = null;
       decls.nap = "napped";
     };
     selvage = {
       id = "selvage";
-      type = "fabric";
+      kind = "fabric";
       parent = "bolt";
       decls = { };
     };
     weft = {
       id = "weft";
-      type = "fabric";
+      kind = "fabric";
       parent = "bolt";
       decls = { };
     };
     warp = {
       id = "warp";
-      type = "fabric";
+      kind = "fabric";
       parent = null;
       decls.nap = "combed";
     };

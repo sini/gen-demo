@@ -36,7 +36,7 @@ let
         edges-gathers = _: id: gathers.${id} or [ ];
       }
       (
-        genScope.buildRoots {
+        genScope.mkRoots {
           parentGraph = genScope.vertices [
             "hem"
             "pewter"

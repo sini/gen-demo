@@ -21,7 +21,7 @@ let
     edges-tacks = _: byLabel "tacks";
     edges-gathers = _: byLabel "gathers";
     edges-piping = _: byLabel "piping";
-  } (genScope.buildRoots { parentGraph = genScope.vertices (builtins.attrNames nodes); });
+  } (genScope.mkRoots { parentGraph = genScope.vertices (builtins.attrNames nodes); });
   follow =
     expression:
     builtins.sort builtins.lessThan (

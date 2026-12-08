@@ -40,7 +40,7 @@ row102Registry='let
   ];
   merged = minted // { kinds = minted.kinds // { inherit (upside.kinds) thread; }; };
   coherent = minted // { kinds = minted.kinds // spool.kinds; };
-  scopeWith = kinds: genScope.buildRoots { parentGraph = genScope.vertex "selvage"; types.selvage = "bolt"; decls.selvage = { }; inherit kinds; };
+  scopeWith = kinds: genScope.mkRoots { parentGraph = genScope.vertex "selvage"; kindById.selvage = "bolt"; decls.selvage = { }; inherit kinds; };
 in '
 row_two_minted_registries_merged="$row102Registry"'builtins.toJSON (genScope.eval { } {
   children = _self: _id: { };

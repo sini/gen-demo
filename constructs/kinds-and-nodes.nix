@@ -14,7 +14,7 @@ let
   registered = genValues.thimbles // genValues.bobbins;
   nodes = registered // seamPromotion.nodes;
 
-  scope = genScope.buildRoots {
+  scope = genScope.mkRoots {
     kinds = genScope.mkKinds (
       map (n: genScope.mkKind { } n) [
         "thimble"
@@ -24,7 +24,7 @@ let
     );
     parentGraph = genScope.vertices (builtins.attrNames nodes);
     decls = nodes;
-    types = builtins.mapAttrs (
+    kindById = builtins.mapAttrs (
       n: _:
       if genValues.thimbles ? ${n} then
         "thimble"
@@ -40,9 +40,9 @@ let
     children = _: _: { };
   } scope;
 
-  thimbles = builtins.attrNames (ev.nodesOfType "thimble");
-  bobbinNodes = builtins.attrNames (ev.nodesOfType "bobbin");
-  seamNodes = builtins.attrNames (ev.nodesOfType "seam");
+  thimbles = builtins.attrNames (ev.nodesOfKind "thimble");
+  bobbinNodes = builtins.attrNames (ev.nodesOfKind "bobbin");
+  seamNodes = builtins.attrNames (ev.nodesOfKind "seam");
 in
 {
   inherit

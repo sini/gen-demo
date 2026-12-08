@@ -69,7 +69,7 @@
           {
             nodes.hank = {
               id = "hank";
-              type = "skein";
+              kind = "skein";
               parent = null;
               decls = {
                 inherit picked;
@@ -104,7 +104,7 @@
       "warp"
       "weft"
     ]
-    && builtins.all (i: (both.node i).type == "skein") both.allNodeIds
+    && builtins.all (i: (both.node i).kind == "skein") both.allNodeIds
     && builtins.length both.allNodeIds == 4
     && grown (run [ "weft" ]) == [ "weft" ]
   );

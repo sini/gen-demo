@@ -14,7 +14,7 @@
   genGraph,
 }:
 let
-  scope = genScope.buildRoots {
+  scope = genScope.mkRoots {
     parentGraph = genScope.overlays [
       (genScope.edge {
         from = "damask";
@@ -30,7 +30,7 @@ let
       damask.ply = 1;
       faille.ply = 2;
     };
-    types = { };
+    kindById = { };
   };
   peerOf = id: if id == "damask" then "faille" else "damask";
   contracted =
