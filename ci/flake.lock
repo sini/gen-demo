@@ -206,11 +206,11 @@
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
-        "lastModified": 1796449641,
-        "narHash": "sha256-PE8vcjl1RL6kpkSIqWN+mr1v1ZSdpwQ7fDNwSyJ+0uM=",
+        "lastModified": 1796757180,
+        "narHash": "sha256-Bl2fheAseSjZngEl2CuduxannkVA+4APJY5RICbmiwk=",
         "owner": "sini",
         "repo": "gen-harness",
-        "rev": "af557908a0a78c103efe2e7f0d9cacd6179e44cb",
+        "rev": "067ae649d8b0d9b36d374cc139205c4cd836f779",
         "type": "github"
       },
       "original": {
@@ -714,11 +714,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796276933,
-        "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
+        "lastModified": 1796678579,
+        "narHash": "sha256-2Q/NnIZQfZPvRPTXRUA0+3CCPJ8MvgqtYmSM3Q+wz0s=",
         "owner": "numtide",
         "repo": "treefmt-nix",
-        "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
+        "rev": "a6b1779a5e91ce6f4533c1dba3317c5f2d71510a",
         "type": "github"
       },
       "original": {
