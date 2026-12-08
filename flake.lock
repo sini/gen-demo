@@ -213,14 +213,18 @@
         "gen-scope": [
           "gen",
           "gen-scope"
+        ],
+        "gen-identity": [
+          "gen",
+          "gen-identity"
         ]
       },
       "locked": {
-        "lastModified": 1796292512,
-        "narHash": "sha256-Ccvxd1lqT7TNqnp8N8QoEbyRerLxvZ5JWMiTfOvNN0o=",
+        "lastModified": 1796680755,
+        "narHash": "sha256-sdtrozHfSXn3ulejraZ3QneKmNlYCKaliXP3pMODcjE=",
         "owner": "sini",
         "repo": "gen-delivery",
-        "rev": "d5f56ac4be9d649c9468aff2b864f968d6dfbc40",
+        "rev": "3eedbe42563dccdff8cd81aff3628eee85a59fa7",
         "type": "github"
       },
       "original": {
