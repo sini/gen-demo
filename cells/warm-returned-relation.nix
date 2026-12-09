@@ -48,8 +48,8 @@ let
         peg1 = "peg";
         peg2 = "peg";
       };
-      parentGraph = genScope.overlays (
-        map genScope.edge [
+      parentGraph = genScope.graph.overlays (
+        map genScope.graph.edge [
           {
             from = "peg1";
             to = "rack";

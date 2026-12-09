@@ -39,7 +39,7 @@
           children = _: _: { };
           marks = _: _: [ ];
           edges-tacks = _self: x: next.${x};
-        } (genScope.mkRoots { parentGraph = genScope.vertices (builtins.genList id n); });
+        } (genScope.mkRoots { parentGraph = genScope.graph.nodes (builtins.genList id n); });
       reached =
         a: n:
         map (x: x.node)

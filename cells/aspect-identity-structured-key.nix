@@ -36,7 +36,7 @@ let
     ]).config.aspects;
   caught = x: !(builtins.tryEval (builtins.deepSeq x x)).success;
   id = genAspects.aspectId [ ];
-  key = genAspects.key;
+  key = genAspects.aspectKey;
   apart = a: b: key a != key b && id a != id b;
 
   s = tree {

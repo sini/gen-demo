@@ -7,7 +7,7 @@ row_edge_decls_id_not_a_declared_member='let
   thimbles = { name = "thimbles"; nodes = [ "pewter" "damask" ];
     decls = { pewter = { spool = "linen"; aspects = [ "stitch" ]; }; damask = { spool = "sateen"; aspects = [ ]; }; }; };
   mkBobbins = bobbinVertices: { name = "bobbins"; nodes = bobbinVertices;
-    edgeGraphs = [ { label = "tacks"; graph = genScope.edge {
+    edgeGraphs = [ { label = "tacks"; graph = genScope.graph.edge {
       from = "pewter";
       to = "grosgrain";
     }; } ];

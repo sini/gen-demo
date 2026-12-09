@@ -113,7 +113,7 @@ let
       }
       (
         genScope.mkRoots {
-          parentGraph = genScope.vertices (builtins.attrNames r.vertices ++ facts.nodes);
+          parentGraph = genScope.graph.nodes (builtins.attrNames r.vertices ++ facts.nodes);
         }
       );
   walk =

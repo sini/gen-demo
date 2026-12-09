@@ -6,7 +6,7 @@ let
   selvedgeActions = genDispatch.mkActions { selvedge = [ "bind" ]; };
   selvedgeRule =
     identity: priority:
-    genDispatch.mkRule { inherit identity priority; } { } (
+    genDispatch.mkProduction { inherit identity priority; } { } (
       _id: _ctx: [ (selvedgeActions.bind { by = identity; }) ]
     );
   selvedgeDispatch =

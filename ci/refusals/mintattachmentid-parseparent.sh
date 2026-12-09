@@ -15,12 +15,12 @@ heddleBase='let
     (genScope.mkKind { } "heddle")
   ];
   built = genScope.mkRoots {
-    parentGraph = genScope.overlay
-      (genScope.edge {
+    parentGraph = genScope.graph.overlay
+      (genScope.graph.edge {
         from = (genScope.mintAttachmentId "heddle" [ "shaft1" "shaft2" ] "shaft1");
         to = "shaft1";
       })
-      (genScope.edge {
+      (genScope.graph.edge {
         from = (genScope.mintAttachmentId "heddle" [ "shaft1" "shaft2" ] "shaft2");
         to = "shaft2";
       });

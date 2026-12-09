@@ -20,11 +20,11 @@ row_include_element_writing_id='let
   el = e: builtins.head (tree { aspects.loom.includes = [ e ]; }).loom.includes;
   fired = e: map (s: s.target) (genAspects.includeSitesOfInstance { } (tree { }) { vertices.y.entry.includes = [ e ]; } "y");
   ref = builtins.head (tree ({ config, ... }: { aspects.bobbin = { id = "bobbin"; nixos.marks = [ "bobbin" ]; }; aspects.loom.includes = [ config.aspects.bobbin ]; })).loom.includes;
-  named = genAspects.key (el { name = "heddle"; nixos.marks = [ "heddle" ]; });
-  green = builtins.toJSON [ (genAspects.key ref) (builtins.substring 0 14 named) (fired { nixos.marks = [ "heddle" ]; }) ];
-  plantedNamed = builtins.deepSeq (genAspects.key (el { name = "heddle"; id = "heddle"; nixos.marks = [ "heddle" ]; })) "SERVED";
-  plantedUnnamed = builtins.deepSeq (genAspects.key (el { id = "heddle"; nixos.marks = [ "heddle" ]; })) "SERVED";
-  plantedBare = builtins.deepSeq (genAspects.key (el { imports = [ { nixos.marks = [ "heddle" ]; } ]; id = "heddle"; })) "SERVED";
+  named = genAspects.aspectKey (el { name = "heddle"; nixos.marks = [ "heddle" ]; });
+  green = builtins.toJSON [ (genAspects.aspectKey ref) (builtins.substring 0 14 named) (fired { nixos.marks = [ "heddle" ]; }) ];
+  plantedNamed = builtins.deepSeq (genAspects.aspectKey (el { name = "heddle"; id = "heddle"; nixos.marks = [ "heddle" ]; })) "SERVED";
+  plantedUnnamed = builtins.deepSeq (genAspects.aspectKey (el { id = "heddle"; nixos.marks = [ "heddle" ]; })) "SERVED";
+  plantedBare = builtins.deepSeq (genAspects.aspectKey (el { imports = [ { nixos.marks = [ "heddle" ]; } ]; id = "heddle"; })) "SERVED";
   plantedFired = builtins.deepSeq (fired { id = "heddle"; nixos.marks = [ "heddle" ]; }) "SERVED";
   caught = if builtins.any (p: (builtins.tryEval p).success) [ plantedNamed plantedUnnamed plantedBare plantedFired ] then "ADMITTED" else "CAUGHT";
 in BODY'

@@ -34,7 +34,7 @@ in '
 # ── row 15 -- the DIRECT path: the substrate constructor and then its evaluator ──
 row_kind_that_names_itself="$registry"'builtins.toJSON (genScope.eval { } {
   children = _self: _id: { };
-} (genScope.mkRoots { parentGraph = genScope.vertex "selvage"; kindById.selvage = "bolt"; decls.selvage = { }; kinds = REGISTRY; })).allNodeIds'
+} (genScope.mkRoots { parentGraph = genScope.graph.node "selvage"; kindById.selvage = "bolt"; decls.selvage = { }; kinds = REGISTRY; })).allNodeIds'
 check "T5 kind-that-names-itself unplanted (a registry mkKinds minted, bolt above thread)" "${row_kind_that_names_itself/REGISTRY/minted}" 0 "" \
   "$tmpdir/kind-that-names-itself-green.err" '["selvage","selvage-thread"]'
 check "T5 kind-that-names-itself planted   (mkKinds cannot mint bolt below itself)" "$registry"'builtins.toJSON (builtins.attrNames (genScope.mkKinds [ selfNaming ]).kinds)' 1 \
@@ -61,7 +61,7 @@ check "T5 minted-registry-through-the-contribution-protocol planted   (the forge
 # THROUGH this very `tryEval`, and `want_stdout CAUGHT` at exit 0 is the only arm that separates
 # them. ──
 row_forged_registry_refuses_catchably="$registry"'if (builtins.tryEval (builtins.deepSeq (genScope.mkRoots {
-  parentGraph = genScope.vertex "selvage"; kindById.selvage = "bolt"; decls.selvage = { }; kinds = forged;
+  parentGraph = genScope.graph.node "selvage"; kindById.selvage = "bolt"; decls.selvage = { }; kinds = forged;
 }) "ADMITTED")).success then "ADMITTED" else "CAUGHT"'
 check "T5 forged-registry-refuses-catchably planted   (the forged registry refuses CATCHABLY, not by overflowing)" "$row_forged_registry_refuses_catchably" 0 "" \
   "$tmpdir/forged-registry-refuses-catchably.err" 'CAUGHT'

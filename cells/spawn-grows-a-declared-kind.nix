@@ -34,7 +34,7 @@
           (
             genScope.mkRoots {
               inherit kinds;
-              parentGraph = genScope.overlay (genScope.vertex "lace") (genScope.vertex "fringe");
+              parentGraph = genScope.graph.overlay (genScope.graph.node "lace") (genScope.graph.node "fringe");
               kindById = {
                 lace = "selvage";
                 fringe = "selvage";

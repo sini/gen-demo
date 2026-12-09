@@ -17,7 +17,7 @@ row_evaluated_scopes_edge_attribute_result='let
     children = _: _: { };
     marks = _: _: [ ];
     edges-tacks = _: edgesTacks;
-  } (s.mkRoots { parentGraph = s.vertices [ "pewter" "faille" "grosgrain" ]; });
+  } (s.mkRoots { parentGraph = s.graph.nodes [ "pewter" "faille" "grosgrain" ]; });
   reached = builtins.sort builtins.lessThan (map (a: a.node) (s.resolve ({
     wf = s.wellFormed { alphabet = [ "tacks" ]; expression = s.wfl.star (s.wfl.lit "tacks"); };
     dataFilter = _: true;

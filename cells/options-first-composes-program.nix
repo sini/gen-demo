@@ -31,7 +31,7 @@ let
       decls.selvage.bobbins = [ "faille" ];
     }
   ];
-  layered = genAssemble.union { strategies.bobbins = "append"; };
+  layered = genAssemble.unionContributions { strategies.bobbins = "append"; };
 
   refuses = e: !(builtins.tryEval (builtins.seq e null)).success;
 in
@@ -51,7 +51,7 @@ in
         "faille"
       ]
     # control: `union { }` keeps the last layer's list
-    && (genAssemble.union { } layers).decls.selvage.bobbins == [ "faille" ]
+    && (genAssemble.unionContributions { } layers).decls.selvage.bobbins == [ "faille" ]
     &&
       genProgram.declaration.__contract.optional == [
         "pos"
@@ -67,8 +67,8 @@ in
         "complete"
         "prior"
       ]
-    && genAssemble.union.__contract.optional == [ "strategies" ]
-    && refuses (genAssemble.union { bobbins = "append"; })
+    && genAssemble.unionContributions.__contract.optional == [ "strategies" ]
+    && refuses (genAssemble.unionContributions { bobbins = "append"; })
     && refuses (genProgram.declaration { relata = [ "selvage" ]; })
     && refuses (
       genProgram.model {

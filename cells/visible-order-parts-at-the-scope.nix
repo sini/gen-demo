@@ -64,7 +64,7 @@ let
     marks = _: _: [ ];
     edges-tacks = _: id: tacks.${id} or [ ];
     edges-gathers = _: id: gathers.${id} or [ ];
-  } (genScope.mkRoots { parentGraph = genScope.vertices scopes; });
+  } (genScope.mkRoots { parentGraph = genScope.graph.nodes scopes; });
   resolved =
     key:
     genScope.resolve (

@@ -29,7 +29,7 @@ let
       }
       (
         genScope.mkRoots {
-          parentGraph = genScope.vertices [
+          parentGraph = genScope.graph.nodes [
             "spool"
             "weft"
             "bobbin"

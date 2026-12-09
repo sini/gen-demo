@@ -59,7 +59,7 @@
     # is refused by name, so the routing bought the capability without widening the
     # record the protocol declares itself total over.
     && !(builtins.tryEval (
-      builtins.deepSeq (genAssemble.union { } [
+      builtins.deepSeq (genAssemble.unionContributions { } [
         {
           name = "corpus";
           nodes = builtins.attrNames nodes;
