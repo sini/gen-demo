@@ -8,8 +8,8 @@
 row_edge_label_no_letter_can_walk='let
   genScope = (builtins.getFlake (toString ./.)).inputs.gen.lib.substrate.scope;
   liftAs = label: genScope.mkRoots {
-    parentGraph = genScope.vertices [ "loom" "heddle" ];
-    edgeGraphs = [ { inherit label; graph = genScope.edge { from = "loom"; to = "heddle"; }; } ];
+    parentGraph = genScope.graph.nodes [ "loom" "heddle" ];
+    edgeGraphs = [ { inherit label; graph = genScope.graph.edge { from = "loom"; to = "heddle"; }; } ];
   };
   roots = liftAs LABEL;
   ev = genScope.eval { } {

@@ -45,7 +45,7 @@
             value = _: _: [ ];
           }) (builtins.tail fanLetters)
         )
-      ) (genScope.mkRoots { parentGraph = genScope.vertices (builtins.attrNames next); });
+      ) (genScope.mkRoots { parentGraph = genScope.graph.nodes (builtins.attrNames next); });
       walkOver =
         alphabet: expression:
         builtins.sort builtins.lessThan (

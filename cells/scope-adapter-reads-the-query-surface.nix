@@ -48,11 +48,11 @@
                 nta.fold = _: id: if id == "lace" then { pleat.box = [ ]; } else { };
               } "selvage")
             ];
-            parentGraph = genScope.edge {
+            parentGraph = genScope.graph.edge {
               from = "hem:lace";
               to = "lace";
             };
-            importGraph = genScope.empty;
+            importGraph = genScope.graph.empty;
             decls = {
               lace = { };
               "hem:lace" = { };

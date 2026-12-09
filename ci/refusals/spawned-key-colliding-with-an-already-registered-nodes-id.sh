@@ -16,7 +16,7 @@ row24Base='let
 in builtins.toJSON (genScope.eval { } {
   children = _self: _id: { };
 } (genScope.mkRoots {
-    parentGraph = genScope.overlay (genScope.vertex "selvage") (genScope.vertex "bobbin");
+    parentGraph = genScope.graph.overlay (genScope.graph.node "selvage") (genScope.graph.node "bobbin");
     kindById.selvage = "bolt"; kindById.bobbin = "thread";
     decls.selvage = { }; decls.bobbin = { };
     kinds = kinds;
@@ -41,7 +41,7 @@ row_spawned_key_colliding_with_an_already_registered_nodes_idcatch='let
 in if (builtins.tryEval (builtins.deepSeq (genScope.eval { } {
   children = _self: _id: { };
 } (genScope.mkRoots {
-    parentGraph = genScope.overlay (genScope.vertex "selvage") (genScope.vertex "bobbin");
+    parentGraph = genScope.graph.overlay (genScope.graph.node "selvage") (genScope.graph.node "bobbin");
     kindById.selvage = "bolt"; kindById.bobbin = "thread";
     decls.selvage = { }; decls.bobbin = { };
     kinds = kinds;

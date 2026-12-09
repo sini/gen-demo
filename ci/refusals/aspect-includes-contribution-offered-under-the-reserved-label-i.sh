@@ -15,14 +15,14 @@ row_aspect_includes_contribution_offered_under_the_reserved_label_i='let
       { config.aspects.hemline.placket = { }; config.aspects.hemline.facing = { }; }
     ];
   facts = genAspects.graphFacts cnf tree.config.aspects;
-  parentGraph = genScope.overlays (map (id:
+  parentGraph = genScope.graph.overlays (map (id:
     let p = facts.parentOf.${id}; in
-    if p == null then genScope.vertex id else genScope.edge {
+    if p == null then genScope.graph.node id else genScope.graph.edge {
       from = id;
       to = p;
     }) facts.nodes);
   aspectGraph = { name = "aspect-graph"; nodes = facts.nodes; inherit parentGraph;
-    edgeGraphs = [ { label = LABEL; graph = genScope.edge {
+    edgeGraphs = [ { label = LABEL; graph = genScope.graph.edge {
       from = "hemline/facing";
       to = "hemline/placket";
     }; } ]; };

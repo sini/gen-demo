@@ -36,6 +36,6 @@ check "T5 include-element-taken-from-another-tree unplanted (inline content over
   '["app/includes/[\"a:2\",\"aspects\",\"app\",\"includes\",0]","hemline/placket","app/includes/[\"a:3\",\"aspects\",\"app\",\"includes\",0]"]'
 check "T5 include-element-taken-from-another-tree planted   (another tree's aspect value is refused by name)" \
   "${row_include_element_taken_from_another_treeplanted/BODY/shown}" 1 \
-  "declaration 'elsewhere/thing' is not a member of the registry (available: 'app', 'hemline', 'hemline/placket') (in prelude.resolve)" "$tmpdir/include-element-taken-from-another-tree-red.err"
+  "declaration 'elsewhere/thing' is not a member of the registry (available: 'app', 'hemline', 'hemline/placket') (in prelude.identifierOf)" "$tmpdir/include-element-taken-from-another-tree-red.err"
 check "T5 include-element-taken-from-another-tree catchable  (the refusal is caught by tryEval, not an abort)" \
   "${row_include_element_taken_from_another_treeplanted/BODY/caught}" 0 "" "$tmpdir/include-element-taken-from-another-tree-catch.err" 'CAUGHT'

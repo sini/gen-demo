@@ -28,7 +28,7 @@ let
     edgeGraphs = [
       {
         label = "tacks";
-        graph = genScope.edge {
+        graph = genScope.graph.edge {
           from = "pewter";
           to = "grosgrain";
         };
@@ -57,8 +57,8 @@ let
     c8Overlay
   ];
   c8Assembled = genAssemble.assemble { } c8Contributions;
-  c8Unioned = genAssemble.union { } c8Contributions;
-  c8Permuted = genAssemble.union { } [
+  c8Unioned = genAssemble.unionContributions { } c8Contributions;
+  c8Permuted = genAssemble.unionContributions { } [
     c8Overlay
     c8Thimbles
     c8Bobbins

@@ -46,8 +46,8 @@ let
       }
       (
         genScope.mkRoots {
-          parentGraph = genScope.vertex "loom";
-          importGraph = genScope.empty;
+          parentGraph = genScope.graph.node "loom";
+          importGraph = genScope.graph.empty;
           decls.loom.ply = 3;
           kindById = { };
         }

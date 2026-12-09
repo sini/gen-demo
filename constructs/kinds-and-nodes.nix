@@ -22,7 +22,7 @@ let
         "seam"
       ]
     );
-    parentGraph = genScope.vertices (builtins.attrNames nodes);
+    parentGraph = genScope.graph.nodes (builtins.attrNames nodes);
     decls = nodes;
     kindById = builtins.mapAttrs (
       n: _:

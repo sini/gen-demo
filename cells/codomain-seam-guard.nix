@@ -15,12 +15,12 @@
 }:
 let
   scope = genScope.mkRoots {
-    parentGraph = genScope.overlays [
-      (genScope.edge {
+    parentGraph = genScope.graph.overlays [
+      (genScope.graph.edge {
         from = "damask";
         to = "loom";
       })
-      (genScope.edge {
+      (genScope.graph.edge {
         from = "faille";
         to = "loom";
       })

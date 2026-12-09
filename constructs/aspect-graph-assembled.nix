@@ -16,16 +16,16 @@ let
 
   # CONTAINMENT travels as `parentGraph`, and the edge runs CHILD -> PARENT (gen-scope groups
   # a `P` contribution's edges by `e.from` and reads `e.to` as the parent).
-  c16ParentGraph = genScope.overlays (
+  c16ParentGraph = genScope.graph.overlays (
     map (
       id:
       let
         p = c16Facts.parentOf.${id};
       in
       if p == null then
-        genScope.vertex id
+        genScope.graph.node id
       else
-        genScope.edge {
+        genScope.graph.edge {
           from = id;
           to = p;
         }
@@ -34,12 +34,12 @@ let
 
   # INCLUDES travels under a label of the caller's own. NOT `I` — that is gen-scope's own
   # import relation between scopes, reserved by gen-assemble at the entry.
-  c16IncludesGraph = genScope.overlays (
+  c16IncludesGraph = genScope.graph.overlays (
     builtins.concatMap (
       id:
       map (
         t:
-        genScope.edge {
+        genScope.graph.edge {
           from = id;
           to = t;
         }
@@ -88,12 +88,12 @@ let
     edgeGraphs = [
       {
         label = "members";
-        graph = genScope.overlays (
+        graph = genScope.graph.overlays (
           builtins.concatMap (
             id:
             map (
               a:
-              genScope.edge {
+              genScope.graph.edge {
                 from = id;
                 to = a;
               }
@@ -108,7 +108,7 @@ let
     c16AspectGraph
     c16Registry
   ];
-  c16Union = genAssemble.union { } c16Contributions;
+  c16Union = genAssemble.unionContributions { } c16Contributions;
   c16Assembled = genAssemble.assemble { } c16Contributions;
 
   # ── the queries — §3.3's primitive table, both doors ──

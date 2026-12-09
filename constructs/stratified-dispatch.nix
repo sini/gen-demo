@@ -10,7 +10,7 @@ let
     finishing = [ "hem" ];
   };
   seamRules = map (genDispatch.deriveGroup seamActions.groupOfKind) [
-    (genDispatch.mkRule
+    (genDispatch.mkProduction
       {
         identity = "tack-the-thimbles";
         produces = [ "tack" ];
@@ -20,7 +20,7 @@ let
       }
       (id: _: [ (seamActions.tack { node = id; }) ])
     )
-    (genDispatch.mkRule
+    (genDispatch.mkProduction
       {
         identity = "hem-the-linen";
         produces = [ "hem" ];
@@ -30,7 +30,7 @@ let
       }
       (id: _: [ (seamActions.hem { node = id; }) ])
     )
-    (genDispatch.mkRule
+    (genDispatch.mkProduction
       {
         identity = "gather-the-sateen";
         produces = [ "gather" ];

@@ -50,8 +50,8 @@ in
     && !(caught (dv.applyGuard { thimble = "pewter"; } c141DoorNode))
     && builtins.substring 0 6 (genAspects.guardKey placed.a) == "guard:"
     && genAspects.guardKey placed.a == genAspects.guardKey placed.b
-    && genAspects.key placed.a == "a"
-    && genAspects.key placed.b == "b"
+    && genAspects.aspectKey placed.a == "a"
+    && genAspects.aspectKey placed.b == "b"
     && !(caught (c141Place { } { c = genAspects.guard genAspects.pred.always (ctx: { }); }).c)
   );
 }

@@ -40,7 +40,7 @@ let
     children = _: _: { };
     marks = _: _: [ ];
     edges-contains = _: containsOf;
-  } (genScope.mkRoots { parentGraph = genScope.vertices storeNamedNodes; });
+  } (genScope.mkRoots { parentGraph = genScope.graph.nodes storeNamedNodes; });
   storeNamedFollow = genScope.wellFormed {
     alphabet = [ "contains" ];
     expression = genScope.wfl.star (genScope.wfl.lit "contains");

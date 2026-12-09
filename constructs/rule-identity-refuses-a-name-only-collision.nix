@@ -32,7 +32,7 @@ let
   notchRuleA = genDispatch.fromFunction notchGuardA;
   notchRuleB = genDispatch.fromFunction notchGuardB;
   notchReplacement =
-    genDispatch.mkRule
+    genDispatch.mkProduction
       {
         identity = "notch-replacement";
       }

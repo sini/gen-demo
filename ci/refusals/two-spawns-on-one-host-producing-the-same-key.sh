@@ -11,7 +11,7 @@ row_two_spawns_on_one_host_producing_the_same_key='let
   ids = (genScope.eval { } {
     children = _self: _id: { };
   } (genScope.mkRoots {
-    parentGraph = genScope.vertex "a";
+    parentGraph = genScope.graph.node "a";
     kindById.a = "host";
     decls.a = { };
     kinds = genScope.mkKinds [

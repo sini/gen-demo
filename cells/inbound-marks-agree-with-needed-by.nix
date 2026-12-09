@@ -61,10 +61,10 @@ let
       }
       (
         genScope.mkRoots {
-          importGraph = genScope.overlays (
+          importGraph = genScope.graph.overlays (
             map (
               e:
-              genScope.edge {
+              genScope.graph.edge {
                 from = e.from;
                 to = e.to;
               }
