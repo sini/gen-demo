@@ -58,11 +58,12 @@ in
   check = asserts (
     served T.defineType == bare
     && served (s: genMerge.mkOptionType (T.defineType s)) == bare
-    && bare.weave == {
-      warp = {
-        pick-damask = "linen";
-        pick-faille = "pewter";
-      };
-    }
+    &&
+      bare.weave == {
+        warp = {
+          pick-damask = "linen";
+          pick-faille = "pewter";
+        };
+      }
   );
 }
