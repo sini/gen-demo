@@ -13,6 +13,9 @@
 # identifiers except `bobbin` (spelled as its entity's identifier), each holding one swatch item, its name:
 #   loom none · nBolt bolt · nThread bolt, thread · nFibre bolt, thread, fibre · bobbin bobbin ·
 #   nTuft selvage, tuft · nMix bolt, thread, selvage
+# A node the relation was handed no scope for (nStray, binding bolt) has unknown entities, so a subtree route
+# rooted at it or into it is refused by name. A gather stands at its own declared order: each gathered cell's
+# position is read after `order`, so it ties no other order and no other route interleaves it.
 {
   genAspects,
   genDelivery,
@@ -63,11 +66,16 @@ let
       edge = ent "selvage";
     };
   };
+  strays.nStray.warp = ent "bolt";
   cnf.keySemantics.swatch.category = "class";
   values =
     (genMerge.evalModuleTree { } [
       ((genAspects.mkAspectSchema cnf).mkAspectModule { })
-      { aspects = lib.mapAttrs' (n: _: lib.nameValuePair "s-${n}" { swatch.items = [ n ]; }) sources; }
+      {
+        aspects = lib.mapAttrs' (n: _: lib.nameValuePair "s-${n}" { swatch.items = [ n ]; }) (
+          sources // strays
+        );
+      }
     ]).config;
   relation = genAspects.instancesFor cnf values.aspects { inherit suppliers containment; } (
     builtins.mapAttrs (n: src: {
@@ -75,12 +83,15 @@ let
       sources = src;
     }) sources
   );
-  projectWith =
-    o:
+  projectOver =
+    nodes: o:
     genDelivery.project ({ selectNodes = vs: vs.nodes; } // o) cnf (
-      values // { nodes = builtins.mapAttrs (n: _: { aspects = [ "s-${n}" ]; }) sources; }
+      values // { nodes = builtins.mapAttrs (n: _: { aspects = [ "s-${n}" ]; }) nodes; }
     );
+  projectWith = projectOver sources;
   projected = projectWith { instances = relation; };
+  # nStray is a projection node; the relation was handed no scope for it
+  strayProjected = projectOver (sources // strays) { instances = relation; };
   terminals = {
     swatch = _: null;
     bale =
@@ -102,24 +113,45 @@ let
     subtree = root;
     select = "declared";
   };
+  gather = from: {
+    name = "gather";
+    producer = "loom";
+    site = "gen-demo:subtree";
+    order = [ 0 ];
+    inherit from;
+    recipe.importsAt = [ ];
+  };
   forwardOf =
     {
       target,
       from,
       p ? projected,
     }:
-    genDelivery.forward {
-      routes.bale.${target} = [
-        {
-          name = "gather";
-          producer = "loom";
-          site = "gen-demo:subtree";
-          order = [ 0 ];
-          inherit from;
-          recipe.importsAt = [ ];
-        }
-      ];
-    } terminals p;
+    genDelivery.forward { routes.bale.${target} = [ (gather from) ]; } terminals p;
+  # the open gather at loom (order [0]) beside a one-node route from nTuft (never gathered) at `order`
+  beside =
+    order:
+    let
+      f = genDelivery.forward {
+        routes.bale.loom = [
+          (gather (subtreeFrom "loom"))
+          {
+            name = "one";
+            producer = "p2";
+            site = "gen-demo:subtree";
+            inherit order;
+            from = {
+              class = "swatch";
+              node = "nTuft";
+              select = "declared";
+            };
+            recipe.importsAt = [ ];
+          }
+        ];
+      } terminals projected;
+      v = (genDelivery.realize { } terminals f.projected).bale.loom;
+    in
+    builtins.tryEval (builtins.deepSeq v v);
   realizedOf =
     args: (genDelivery.realize { } terminals (forwardOf args).projected).bale.${args.target};
   run =
@@ -172,6 +204,30 @@ in
         target = "loom";
         from = subtreeFrom "thread";
       });
+      # a node the relation was handed no scope for, as target and as root
+      scopelessTarget = refuses (realizedOf {
+        target = "nStray";
+        from = subtreeFrom "loom";
+        p = strayProjected;
+      });
+      scopelessRoot = refuses (realizedOf {
+        target = "loom";
+        from = subtreeFrom "nStray";
+        p = strayProjected;
+      });
+    };
+    # the gather at [0] beside a route at [1] (control), [0,1] and [0,0,5]
+    order = {
+      at1 = beside [ 1 ];
+      at01 = beside [
+        0
+        1
+      ];
+      at005 = beside [
+        0
+        0
+        5
+      ];
     };
     # one hand-off: `forward` takes no containment of its own
     g6 = refuses (
