@@ -4,7 +4,7 @@
 # descendants of the entities the reading node binds. The descendants are DERIVED by gen-aspects from
 # the entity graph's one-step `containment`, handed as data: loom `jacquard` contains the tassels `ta`,
 # `tb` and `tc`, and `ta` and `tb` each contain a fringe. The loom's record declares one argument
-# binding, `tension`, which its tassels inherit. `tc`'s containment edge carries a boundary mark, so
+# binding, `tension`, which its tassels inherit. `tc` carries the isolation mark (`marked`), so
 # no fan-out from the loom reaches it. The tassels' identifiers are not in their identity order, nor
 # in the order the record literal writes them.
 #
