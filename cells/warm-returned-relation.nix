@@ -21,7 +21,8 @@ let
     (genScope.mkKind { } "peg")
     (genScope.mkKind {
       below = [ "peg" ];
-      spawns.peg =
+      spawns.peg.produced = "peg";
+      spawns.peg.builder =
         h: id:
         builtins.listToAttrs (
           map (k: {
