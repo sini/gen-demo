@@ -48,7 +48,8 @@ let
     } "loom")
     (genScope.mkKind {
       below = [ "yarn" ];
-      spawns.yarn = h: id: { "${id}-skein".decls.defs = (h.node id).decls.defs; };
+      spawns.yarn.produced = "yarn";
+      spawns.yarn.builder = h: id: { "${id}-skein".decls.defs = (h.node id).decls.defs; };
     } "wheel")
   ];
   scopeAt =
