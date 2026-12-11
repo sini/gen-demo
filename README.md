@@ -29,9 +29,9 @@ Four nodes across two kinds, three declared edges, one policy program admitting 
 edge, a binding node, a movement, a delivery to one target through two registries, and the
 incremental plane's decision crossing.
 
-Every construct is a NAME with one file, `index/<name>.nix` (`{ title; adr; what; }`). The index of
+Every construct is a NAME with one file, `index/<name>.nix` (`{ title; what; }`). The index of
 them is generated, never written here: `nix build .#construct-index` renders it (`result` is the
-Markdown table: name, ADR, what it is). A construct and a refusal row are cited by name only.
+Markdown table: name, what it is). A construct and a refusal row are cited by name only.
 
 **Retired: C70, C71 and `refusals` row 93.** They drove gen-merge over a foreign leaf vocabulary
 (nixpkgs' `lib.types`, whole or in part) passed as its `types` formal. That mode is withdrawn:
@@ -103,7 +103,6 @@ name, so a second unit choosing the same one adds the same path and git reports 
   ```nix
   {
     title = "a hem walk reaches every node";
-    adr = "0020";
     what = "`hem-walk`: what the construct is here, and what the cell asserts.";
   }
   ```

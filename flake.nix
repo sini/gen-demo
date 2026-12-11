@@ -190,7 +190,7 @@
             ) (nixFilesIn ./cells);
 
             # den-hoag-nv8fd — a construct is its NAME, and its facts are one file, `index/<name>.nix`
-            # (`{ title; adr; what; }`), checked against the constructs the cells THEMSELVES attribute
+            # (`{ title; what; }`), checked against the constructs the cells THEMSELVES attribute
             # (each cell file's `construct`), plus the one construct with no check cell (the planted
             # refusals). There is no committed table and no number to choose: two units adding a
             # construct add two files and share no line, and two units choosing the same name add the
@@ -214,18 +214,33 @@
                 unindexed = lib.subtractLists have expected;
                 uncited = lib.subtractLists expected have;
                 badNames = builtins.filter (n: builtins.match "[a-z0-9-]+" n == null) have;
+                privateRef = "den-hoag-[a-z0-9]+|ADR-?[0-9]{4}";
+                unshaped = builtins.filter (
+                  n:
+                  builtins.attrNames indexEntries.${n} != [
+                    "title"
+                    "what"
+                  ]
+                ) have;
+                citing = builtins.filter (
+                  n:
+                  lib.any (t: builtins.length (builtins.split privateRef t) > 1) [
+                    (indexEntries.${n}.title or "")
+                    (indexEntries.${n}.what or "")
+                  ]
+                ) have;
                 row =
                   name:
                   let
                     e = indexEntries.${name};
                   in
-                  "| ${name} | ${e.adr} | ${e.title}: ${e.what} |";
+                  "| ${name} | ${e.title}: ${e.what} |";
                 readmeTable = builtins.filter (l: builtins.match "\\| [A-Za-z0-9]+ -- .*" l != null) (
                   lib.splitString "\n" (builtins.readFile ./README.md)
                 );
                 problems =
                   lib.optional (unindexed != [ ])
-                    "a cell attributes a construct with no index entry: ${lib.concatStringsSep ", " unindexed}; a construct is `index/<name>.nix`, `{ title; adr; what; }`"
+                    "a cell attributes a construct with no index entry: ${lib.concatStringsSep ", " unindexed}; a construct is `index/<name>.nix`, `{ title; what; }`"
                   ++
                     lib.optional (uncited != [ ])
                       "an index entry no cell attributes: ${
@@ -235,6 +250,16 @@
                   ++ lib.optional (
                     badNames != [ ]
                   ) "an index name is not [a-z0-9-]+: ${lib.concatStringsSep ", " badNames}"
+                  ++
+                    lib.optional (unshaped != [ ])
+                      "an index entry is not `{ title; what; }`: ${
+                        lib.concatMapStringsSep ", " (n: "index/${n}.nix") unshaped
+                      }"
+                  ++
+                    lib.optional (citing != [ ])
+                      "an index entry cites a private tracker id or ADR number: ${
+                        lib.concatMapStringsSep ", " (n: "index/${n}.nix") citing
+                      }; state the construct's reason in its `what`"
                   ++
                     lib.optional (readmeTable != [ ])
                       "README.md carries a hand-written construct table; a construct is `index/<name>.nix` and the table is `nix build .#construct-index`";
@@ -248,8 +273,8 @@
                 '';
                 markdown = lib.concatStringsSep "\n" (
                   [
-                    "| construct | ADR | what it is here |"
-                    "| --- | --- | --- |"
+                    "| construct | what it is here |"
+                    "| --- | --- |"
                   ]
                   ++ map row have
                   ++ [ "" ]
