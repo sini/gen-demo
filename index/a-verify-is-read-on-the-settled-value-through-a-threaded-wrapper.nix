@@ -1,0 +1,4 @@
+{
+  title = "a verify is read on the settled value through a threaded wrapper and at the meet";
+  what = "`threaded-verify-on-the-settled-value`: a `verify` is a refinement on the option's settled value, never on one definition. A gen `submodule` copied with a `verify` below nixpkgs' `uniq` (once and twice), and the `mkOptionType` door over an `addCheck` copy of `either submodule str` stating a `verify`, met with a plain `attrsOf` declaration, serve nixpkgs' value where the `verify` admits it and refuse a value it rejects, catchably, in gen-merge's evaluation; a `verify` reading the merged list admits what one definition alone would not; a wrapper's own check over the threaded copy stays the wrapper's; and door copies declared last are refused by the `verify` in nixpkgs' `lib.evalModules`";
+}
