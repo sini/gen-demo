@@ -9,8 +9,8 @@
 #
 # `i.query` answers a set whose rows carry their `witness`, and refuses `ORDER BY` (an order is
 # outside SPJRU); the ordered answer is `i.show`'s, and the witness-bearing set is asserted beside
-# it: sorted on `dst`, its rows are `i.show`'s rows each with its witness, and `damask`'s one
-# witness is the two-hop path itself — `tacks` pewter→grosgrain AND grosgrain→damask, the second
+# it, apart: sorted on `dst`, its plain display (read without forcing a witness) is `i.show`'s rows,
+# and `damask`'s one witness is the two-hop path itself — `tacks` pewter→grosgrain AND grosgrain→damask, the second
 # hop the edge query cannot see. The non-recursive edge row is witnessed by its one edge.
 {
   asserts,
@@ -27,6 +27,9 @@ let
     edge = "tacks";
     inherit from to;
   };
+  # the plain display drops the lazy `witness` attribute without reading it
+  plain = map (r: removeAttrs r [ "witness" ]);
+  oneHop = c25Ir.query "SELECT dst FROM edge WHERE src = 'pewter' AND label = 'tacks'";
 in
 {
   construct = [ "reachability-over-the-corpus-graph" ];
@@ -36,8 +39,9 @@ in
       { dst = "grosgrain"; }
       { dst = "pewter"; }
     ]
-    # …the witness-bearing set: the same rows, and `damask` is witnessed by the two-hop path
-    && map (r: { inherit (r) dst; }) reachesWitnessed == reaches
+    # …the witness-bearing set: its plain display is the same rows, and `damask` is witnessed by
+    # the two-hop path
+    && plain reachesWitnessed == reaches
     &&
       (builtins.head reachesWitnessed).witness == [
         [
@@ -48,13 +52,8 @@ in
     # …and `i.query` refuses the order by design, where `i.show` answered it
     && c25Refuses "SELECT dst FROM reaches WHERE src = 'pewter' AND via = 'tacks' ORDER BY dst"
     # …the non-recursive fragment, same question: the second hop is what recursion adds
-    &&
-      c25Ir.query "SELECT dst FROM edge WHERE src = 'pewter' AND label = 'tacks'" == [
-        {
-          dst = "grosgrain";
-          witness = [ [ (tacks "pewter" "grosgrain") ] ];
-        }
-      ]
+    && plain oneHop == [ { dst = "grosgrain"; } ]
+    && map (r: r.witness) oneHop == [ [ [ (tacks "pewter" "grosgrain") ] ] ]
     # the graph walk, `tacks*` from pewter, agrees
     &&
       map (d: { inherit d; }) (
