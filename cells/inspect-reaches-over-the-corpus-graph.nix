@@ -27,8 +27,15 @@ let
     edge = "tacks";
     inherit from to;
   };
-  # the plain display drops the lazy `witness` attribute without reading it
+  # the plain display drops the lazy `witness` attribute without reading it; its control is a
+  # planted row whose witness throws, which the display must leave unforced
   plain = map (r: removeAttrs r [ "witness" ]);
+  planted = [
+    {
+      dst = "damask";
+      witness = throw "gen-demo: the plain display forced a witness";
+    }
+  ];
   oneHop = c25Ir.query "SELECT dst FROM edge WHERE src = 'pewter' AND label = 'tacks'";
 in
 {
@@ -39,6 +46,7 @@ in
       { dst = "grosgrain"; }
       { dst = "pewter"; }
     ]
+    && builtins.deepSeq (plain planted) (plain planted == [ { dst = "damask"; } ])
     # …the witness-bearing set: its plain display is the same rows, and `damask` is witnessed by
     # the two-hop path
     && plain reachesWitnessed == reaches
