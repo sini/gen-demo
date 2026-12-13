@@ -28,6 +28,8 @@ let
     projections = shareProjections;
   };
   pewterShared = genClass.applyCoreMerge plainCore shareProjections.pewter;
+  # The gate decides by the toJSON image; a function-bearing candidate is refused by name, catchably
+  # (refusal row a-class-gate-over-a-lambda-is-refused-by-name).
   plainGate = genClass.gateCore plainCore {
     candidate = pewterShared;
     real = shareProjections.pewter;

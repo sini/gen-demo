@@ -5,11 +5,13 @@
 # decides" discipline asserted as both the partition and the byte gate.
 {
   asserts,
+  genClass,
   pewterShared,
   plainCore,
   plainGate,
   plainInvariance,
   shareClasses,
+  shareProjections,
 }:
 {
   construct = [ "share-class" ];
@@ -42,7 +44,16 @@
         weave = "plain";
       }
     && plainGate.gate == true
-    && plainGate.candidateDigest == plainGate.realDigest
+    # The gate decides by the toJSON image and refuses a function-bearing candidate catchably, where
+    # toJSON would abort beyond `tryEval`; the message is `ci/refusals/`'s by-name half.
+    && !(builtins.tryEval
+      (genClass.gateCore plainCore {
+        candidate = pewterShared // {
+          spool = _: "linen";
+        };
+        real = shareProjections.pewter;
+      }).gate
+    ).success
     &&
       plainInvariance == {
         divergingKeys = [ "spool" ];
