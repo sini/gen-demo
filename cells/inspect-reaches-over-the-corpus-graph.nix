@@ -50,11 +50,32 @@ in
     # …the witness-bearing set: its plain display is the same rows, and `damask` is witnessed by
     # the two-hop path
     && plain reachesWitnessed == reaches
+    # …every row's witnesses, in `dst` order: `damask` by the two-hop path; `grosgrain` by its one
+    # edge; `pewter`, the reflexive row, by its domain membership — any edge touching it, or its node
     &&
-      (builtins.head reachesWitnessed).witness == [
+      map (r: r.witness) reachesWitnessed == [
         [
-          (tacks "grosgrain" "damask")
-          (tacks "pewter" "grosgrain")
+          [
+            (tacks "grosgrain" "damask")
+            (tacks "pewter" "grosgrain")
+          ]
+        ]
+        [ [ (tacks "pewter" "grosgrain") ] ]
+        [
+          [
+            {
+              edge = "gathers";
+              from = "pewter";
+              to = "damask";
+            }
+          ]
+          [ (tacks "pewter" "grosgrain") ]
+          [
+            {
+              kind = "thimble";
+              id = "pewter";
+            }
+          ]
         ]
       ]
     # …and `i.query` refuses the order by design, where `i.show` answered it
