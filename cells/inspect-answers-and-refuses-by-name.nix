@@ -33,6 +33,14 @@ let
   };
   # the plain display drops the lazy `witness` attribute without reading it
   plain = map (r: removeAttrs r [ "witness" ]);
+  # its control: a planted row whose witness throws, so a display that read it would abort the cell
+  planted = [
+    {
+      src = "pewter";
+      dst = "damask";
+      witness = throw "gen-demo: the plain display forced a witness";
+    }
+  ];
   witnesses = map (r: r.witness);
   bySrc = builtins.sort (a: b: a.src < b.src);
   gathers = c25Ir.query "SELECT src, dst FROM edge WHERE label = 'gathers'";
@@ -55,12 +63,21 @@ in
 {
   construct = [ "graph-interrogated" ];
   check = asserts (
-    plain gathers == [
-      {
-        src = "pewter";
-        dst = "damask";
-      }
-    ]
+    builtins.deepSeq (plain planted) (
+      plain planted == [
+        {
+          src = "pewter";
+          dst = "damask";
+        }
+      ]
+    )
+    &&
+      plain gathers == [
+        {
+          src = "pewter";
+          dst = "damask";
+        }
+      ]
     && witnesses gathers == [ [ [ (edgeKey "gathers" "pewter" "damask") ] ] ]
     # the ordered display answers on `i.show`, and the witness-bearing surface refuses the order
     &&
