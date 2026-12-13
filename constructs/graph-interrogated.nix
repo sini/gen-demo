@@ -14,7 +14,9 @@
 {
   config,
   inputs,
+  genProgram,
   pipingDeclarations,
+  prog,
   mdl,
   seamPromotion,
 }:
@@ -69,6 +71,33 @@ let
     model = mdl;
     minted = seamPromotion;
   };
+  # THE WITHDRAWN ARM: C5's unchanged program under a second model that asserts `scotched:pewter`
+  # true, the caller's interpretation channel. The piping edge's body then has a negative literal
+  # that holds, so its head is false and the edge is withdrawn; the seam head shares that body, so
+  # nothing is promoted and the mint is empty.
+  c25WithdrawnIr = c25Inspect.mkInspector {
+    register = {
+      thimble = c25Payload.thimbles;
+      bobbin = c25Payload.bobbins;
+    };
+    relations = c25Relations;
+    declarations = pipingDeclarations;
+    model = genProgram.model {
+      prior = null;
+      program = prog;
+      complete = true;
+      interpretation = [
+        {
+          atom = "scotched:pewter";
+          verdict = "true";
+        }
+      ];
+    };
+    minted = {
+      nodes = { };
+      edges = [ ];
+    };
+  };
   # The door, driven. `tryEval` reports THAT it refused; WHICH refusal fired is a claim about a
   # message and belongs on the plane that can read one, so this arm asserts the pair: a name
   # this graph does not carry refuses, and a name it does carry answers.
@@ -81,6 +110,7 @@ in
     c25Relations
     c25Ir
     c25PolicyIr
+    c25WithdrawnIr
     c25Refuses
     ;
 }
