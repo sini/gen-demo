@@ -6,13 +6,27 @@
 # no declared edge reaches, so it appears in no row whose source is another node. One `why` names
 # the edge that carries the second hop. At a hub pinning a gen-inspect with no program route, the
 # same query refuses `reaches` by name.
+#
+# `i.query` answers a set whose rows carry their `witness`, and refuses `ORDER BY` (an order is
+# outside SPJRU); the ordered answer is `i.show`'s, and the witness-bearing set is asserted beside
+# it: sorted on `dst`, its rows are `i.show`'s rows each with its witness, and `damask`'s one
+# witness is the two-hop path itself — `tacks` pewter→grosgrain AND grosgrain→damask, the second
+# hop the edge query cannot see. The non-recursive edge row is witnessed by its one edge.
 {
   asserts,
   c25Ir,
+  c25Refuses,
   genScope,
 }:
 let
-  reaches = c25Ir.query "SELECT dst FROM reaches WHERE src = 'pewter' AND via = 'tacks' ORDER BY dst";
+  reaches = c25Ir.show "SELECT dst FROM reaches WHERE src = 'pewter' AND via = 'tacks' ORDER BY dst";
+  reachesWitnessed = builtins.sort (a: b: a.dst < b.dst) (
+    c25Ir.query "SELECT dst FROM reaches WHERE src = 'pewter' AND via = 'tacks'"
+  );
+  tacks = from: to: {
+    edge = "tacks";
+    inherit from to;
+  };
 in
 {
   construct = [ "reachability-over-the-corpus-graph" ];
@@ -22,10 +36,24 @@ in
       { dst = "grosgrain"; }
       { dst = "pewter"; }
     ]
+    # …the witness-bearing set: the same rows, and `damask` is witnessed by the two-hop path
+    && map (r: { inherit (r) dst; }) reachesWitnessed == reaches
+    &&
+      (builtins.head reachesWitnessed).witness == [
+        [
+          (tacks "grosgrain" "damask")
+          (tacks "pewter" "grosgrain")
+        ]
+      ]
+    # …and `i.query` refuses the order by design, where `i.show` answered it
+    && c25Refuses "SELECT dst FROM reaches WHERE src = 'pewter' AND via = 'tacks' ORDER BY dst"
     # …the non-recursive fragment, same question: the second hop is what recursion adds
     &&
       c25Ir.query "SELECT dst FROM edge WHERE src = 'pewter' AND label = 'tacks'" == [
-        { dst = "grosgrain"; }
+        {
+          dst = "grosgrain";
+          witness = [ [ (tacks "pewter" "grosgrain") ] ];
+        }
       ]
     # the graph walk, `tacks*` from pewter, agrees
     &&
