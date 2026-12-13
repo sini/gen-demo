@@ -39,6 +39,7 @@
         "bobbin"
         "edge"
         "thimble"
+        "withdrawn"
       ];
       declared = 3;
     }
