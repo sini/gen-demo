@@ -36,6 +36,7 @@
         "tacks"
       ];
       tables = [
+        "adjudication"
         "bobbin"
         "edge"
         "thimble"
