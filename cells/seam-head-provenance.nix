@@ -8,7 +8,7 @@
 # produce the identical string.
 #
 # C12c — the coordinate's PROVENANCE, standing (owner override 2026-09-14, exit
-# condition). The fourteen other Oracle 3 rows guard a VALUE a
+# sitting). The fourteen other Oracle 3 rows guard a VALUE a
 # cell already reads; a value assertion cannot tell "`seamHead` computed from
 # `seamCoords`" apart from "`seamHead` restated as the same literal" — both
 # evaluate to the identical string, `"seam:pewter:grosgrain"`. So this cell reads

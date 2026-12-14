@@ -1,4 +1,4 @@
-# `kind-mark-regime-tags` — C64 (ADR-0034). A kind's
+# `kind-mark-regime-tags` — C64 (ADR-0034, arm (c+)). A kind's
 # mark is minted over each field's REGIME TAG: a minted field type's digest, anything else the
 # sealed marker. Two `selvage` kinds differing only in a refinement PREDICATE (a caller lambda,
 # sealed; the message, inert content, held equal) mint one mark, and `kindEq` refuses the pair BY NAME rather than calling them one kind;
