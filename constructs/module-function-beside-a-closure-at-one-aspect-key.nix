@@ -1,5 +1,5 @@
 # ── C203 — a module function written beside a closure at one aspect key (gen-rules + gen-aspects;
-# den-hoag-cgobz). Under C197's mounted cnf, two modules define `pocket`: one writes the closure
+# two declaration forms). Under C197's mounted cnf, two modules define `pocket`: one writes the closure
 # `{ thimble, ... }: …`, which gen-rules lowers into a door node, and the other a module function whose
 # result holds a closure over `thimble`. The door node makes `pocket` a guard carrier, and gen-aspects
 # applies the module function once, in its own `includes` element, held in a coerced fragment (F4(b)),

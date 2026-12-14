@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── a nullable chain at depth is refused by name (gen-merge den-hoag-t93en) ──
+# ── a nullable chain at depth is refused by name ──
 # `nullOr` nested 64 deep over `int` holding "s" is refused by the leaf `int` at the chain's bottom, and the refusal
 # names the option path: `chain.deep` prints bare, and `chain."if"` quotes its keyword segment, the two arms of the
 # path rendering. The unplanted arm is a value the leaf takes (5), so a chain refusing everything cannot pass it; each

@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 19 -- A9, the discrete/monotone separation's message actionability (mirrors C19,
-# den-hoag-0hwn): `checks.monotone-separation` asserts the refusal fires via `tryEval`, but
+# the accessor-named refusal): `checks.monotone-separation` asserts the refusal fires via `tryEval`, but
 # `tryEval` exposes only `success`, never the thrown text, so whether the refusal NAMES the tag
 # and the accessor -- rather than reading as an opaque abort -- is unreachable from that cell and
 # is checked here instead ──

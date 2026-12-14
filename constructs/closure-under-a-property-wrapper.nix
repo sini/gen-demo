@@ -1,5 +1,5 @@
 # ── C201 — a closure under a property wrapper is lowered as the same closure unwrapped (gen-rules;
-# den-hoag-crk5e). Under C197's mounted cnf, the conditional shapes a consumer writes: `hem` holds its
+# a conditional contribution and its unwrapped twin). Under C197's mounted cnf, the conditional shapes a consumer writes: `hem` holds its
 # closure over `thimble` in `includes = mkIf true [ … ]`, a module writes `pleat`'s under
 # `config = mkIf true { … }`, and `seam` writes a class closure over `bobbin` as `nixos = mkIf true …`.
 # Each is lowered to the door node its unwrapped control is (`hemControl`, `pleatControl`,

@@ -1,4 +1,4 @@
-# `guard-body-data-shaped-like-a-refusal-or-a-term` — den-hoag-s1ua7 / den-hoag-3nr2o. A guard body's
+# `guard-body-data-shaped-like-a-refusal-or-a-term`. A guard body's
 # data is recognised as a refusal or a term only by gen-algebra's own predicates: `{ welt.l.left = 1; }` is
 # data and serves as written; the exact refusal shape refuses catchably; a record that spells
 # `__bodyTerm` by hand, a forged `__mint`, and a `//` over a constructed term each refuse catchably,

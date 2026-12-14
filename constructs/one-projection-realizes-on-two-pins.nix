@@ -1,5 +1,5 @@
 # ── C118 — one projection realizes on two pins through the delivery-class map (ADR-0028;
-# den-hoag-htfv3). Deliberately OUTSIDE `config.gen.composed`, the way C22 is: its own invented
+# the delivery-class map is the seam). Deliberately OUTSIDE `config.gen.composed`, the way C22 is: its own invented
 # nodes and its own declaration. One authored class, `couching`, carried by one aspect that all
 # three nodes list. `project`'s `deliveryClasses` sends `godet` and `jabot` (pin `batiste`) to
 # `couching-batiste` and `ruffle` (pin `organza`) to `couching-organza`; no terminal is named

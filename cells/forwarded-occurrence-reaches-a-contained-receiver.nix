@@ -1,4 +1,4 @@
-# `forwarded-occurrence-reaches-a-contained-receiver` — den-hoag-6md1q C5 (spec G12's topology cell, invented
+# `forwarded-occurrence-reaches-a-contained-receiver` — the topology cell (invented
 # names). Each pirn's settings reach its heddle at `pirns.<pirn>` (its captured name), and each heddle's whole
 # cell reaches its warp at `heddles.<heddle>` (the hop's scope), through the REAL `genDelivery.forward`. Red if
 # `forward` is absent, if a received pirn is dropped at the W1 hop or placed at the heddle's root, if a heddle

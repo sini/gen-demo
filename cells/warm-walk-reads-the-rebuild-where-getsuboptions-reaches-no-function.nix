@@ -1,4 +1,4 @@
-# `warm-walk-reads-the-rebuild-where-getsuboptions-reaches-no-function` — den-hoag-2b0bx (ADR-0039,
+# `warm-walk-reads-the-rebuild-where-getsuboptions-reaches-no-function` (ADR-0039,
 # ADR-0034). A raw nixpkgs record whose `getSubOptions` is a functor set reaching no function (here it
 # returns 5) states no declaration through that field. nixpkgs' value path never calls it: its
 # declaration merge holds the record's rebuild over its own module set. The warm identity walk reads

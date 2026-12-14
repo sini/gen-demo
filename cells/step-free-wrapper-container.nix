@@ -1,4 +1,4 @@
-# `step-free-wrapper-container` — C192, den-hoag-t1j4z Build 1 (ADR-0039, the serve half). A gen
+# `step-free-wrapper-container` — C192 (ADR-0039, the serve half). A gen
 # container of nested trees under a nixpkgs wrapper that adds no step (`uniq`, `coercedTo`) sits at
 # the walk's own root, where gen-merge walks it as the root is and serves nixpkgs' value; it once
 # refused the shape by name (S1 class (a)). The inner containers are gen-merge's own: a nixpkgs

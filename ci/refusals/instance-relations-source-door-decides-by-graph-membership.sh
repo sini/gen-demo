@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 156 -- the instance relation's source door decides by graph membership, BY NAME
-#    (mirrors C136's `aspect-instance-identity`; den-hoag-fkkzk, owner-ruled arm (d)) ──
+#    (mirrors C136's `aspect-instance-identity`, owner-ruled arm (d)) ──
 # A framework names its own entity kinds (ADR-0035), so a `loom` supplied by an entity whose kind
 # this framework spells `aspect` is an ordinary source: the unplanted arm mints `gauge` at it. The
 # plant hands `gauge`'s own node id as the source instead: a node of the relation's own graph

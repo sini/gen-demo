@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 22/23 -- `mintAttachmentId`/`parseParent`, the multi-parent EXTEND (gen-scope
-# `den-hoag-4kh.53.13`). NOT a T5/ADR-0025 refusal row -- neither function names a door this
+# attachment-ID grammar). NOT a T5/ADR-0025 refusal row -- neither function names a door this
 # file's `check` harness exercises by plant/unplant; it is placed here only because this is where
 # the repo's "one let-prefixed base, `check`-call-per-arm" idiom and `nix eval --raw` harness
 # already live, and because `refusals.sh` is the devshell command CI schedules (this file's own

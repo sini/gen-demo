@@ -4,7 +4,7 @@
 # witness path ends at the `jq` scope, the answered names keep their context, and the same edges as
 # a labelled record order. The walk used to abort with `… is not allowed to refer to a store path`.
 #
-# C46 -- den-hoag-u9k7j. Live control: movement-dedup-equality.
+# C46. Live control: movement-dedup-equality.
 {
   asserts,
   genGraph,

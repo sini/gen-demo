@@ -1,4 +1,4 @@
-# `gen-nesting-types-name-their-declaring-file` — den-hoag-fhggb OQ-A, the sibling of
+# `gen-nesting-types-name-their-declaring-file`, the sibling of
 # `nested-options-name-their-declaring-file` over gen's OWN nesting types. A loom declared in `heddle.nix` states a
 # `bolt` option of gen's `submodule` whose module states no `_file` and reads its own `options` argument
 # (`seen = options.warp.declarations`), a `bolts` option of gen's `attrsOf` over it, a `pegs` option of nixpkgs'

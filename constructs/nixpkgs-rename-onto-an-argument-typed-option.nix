@@ -1,4 +1,4 @@
-# ── A NIXPKGS RENAME ONTO AN OPTION TYPED BY A MODULE ARGUMENT (den-hoag-8tmd5 M1) ───────────────
+# ── A NIXPKGS RENAME ONTO AN OPTION TYPED BY A MODULE ARGUMENT ───────────────
 # `skein`'s type reads the module argument `spool`, which another module defines through
 # `_module.args`, and stock `lib.mkRenamedOptionModule` renames `hank` onto it, so `doRename`'s alias
 # leaf copies a type that reads an argument (NixOS `systemd.nix` under `with utils;`). gen-merge's

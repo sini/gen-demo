@@ -1,4 +1,4 @@
-# `redeclared-type-clash-refuses-only-its-own-read` — den-hoag-q36zi (ADR-0039 serve half). One option
+# `redeclared-type-clash-refuses-only-its-own-read` (ADR-0039 serve half). One option
 # `loom` is declared `int` in one module and `str` in another, beside an unrelated option `weft`. nixpkgs
 # merges a redeclaration's types when THAT option is read, so `config.weft` and `options.weft` serve and
 # only a read of `loom` refuses. gen-merge refused the whole evaluation: its value fold's key walk forced

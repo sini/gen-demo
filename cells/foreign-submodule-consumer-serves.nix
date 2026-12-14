@@ -1,5 +1,5 @@
-# `foreign-submodule-consumer-serves` — C126, den-hoag-threadedforeign-substsubmodules-abort-srpix
-# and den-hoag-threadedforeign-parity-residue-0hew4. A foreign record outside the six whose
+# `foreign-submodule-consumer-serves` — C126.
+# A foreign record outside the six whose
 # `substSubModules` CONSUMES its argument as modules does not thread gen-merge's channel, and where
 # it aborted uncatchably (`expected a list but found a set`) it now reads what nixpkgs' own
 # `lib.evalModules` reads: at the option root it is mounted over its module set as nixpkgs'

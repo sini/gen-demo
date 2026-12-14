@@ -2,7 +2,7 @@
 # node keyed by its declaration: `yoke`'s literal, the literal nested in it, and the let-bound `shared`
 # at `yoke` and at `cuff` (two nodes); `welt`'s edited copy of `placard`'s literal, re-declared at
 # `welt`; and `gore`'s applied-body literal once per instance. `elementIds` names each at its slot;
-# the named `piping` is its class's node (den-hoag-qxip5, asserted by shape: its id carries the
+# the named `piping` is its class's node (asserted by shape: its id carries the
 # `name` position, a store path). What each host receives
 # equals the previous pin's. The two path modules give `seam` the same ids in both orders, asserted
 # by their structure, never by a literal id: a path module's anchor is its store path, which moves

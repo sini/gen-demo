@@ -1,10 +1,10 @@
-# den-hoag-sezf's corpus declaration (ADR-0018: "a component with no declaration in it is not
+# The corpus declaration follows ADR-0018: "a component with no declaration in it is not
 # landed"). `import-tree` loads every file under `gen.tree` (`./gen-modules`) as its own module, so
 # this file's `config.aspects.stitch.binding`/`.trim` are genuine SECOND definitions of the keys
 # `corpus.nix` also declares — a real cross-module collision, not one literal attrset trying to
 # define a key twice.
 #
-# `binding` — witness 1 (Arm A, den-hoag-sezf §2 O1a/O1b/O2): a plain freeform key, defined twice
+# `binding` — witness 1 (Arm A): a plain freeform key, defined twice
 # with differing list values. `merge.mergeDefaultOption` concatenates them; pre-fix the raw
 # `{ _type = "merge"; contents = [...]; }` marker leaked into `config.aspects.stitch.binding`
 # verbatim instead.

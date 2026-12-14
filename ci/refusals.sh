@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # T5 (ADR-0025) -- one plant per enforcer, refused BY NAME. `builtins.tryEval` cannot read a
-# refusal's message (that is a property of the builtin, not of Nix -- `den-hoag-9mo`), so the
+# refusal's message (that is a property of the builtin, not of Nix), so the
 # by-name half runs here, out of band, rather than as a `checks` cell. Each plant mirrors the
 # construction its own named construct in `constructs/` uses -- never imports it, since a
 # standalone plant must not perturb the corpus's own declarations -- and every probe below is run

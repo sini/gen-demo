@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── a read-only option's declared default counts as a setting, as nixpkgs' `defs'` counts it
-# (den-hoag-1gv6r): planted, one definition beside the default; unplanted, the default alone ──
+# planted, one definition beside the default; unplanted, the default alone ──
 row_read_only_default_counts_as_a_setting='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   genMerge = gen.lib.modules.merge;

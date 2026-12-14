@@ -1,4 +1,4 @@
-# `guard-carrier-priority-over-its-declared-includes` — den-hoag-5ov3p (ADR-0029). A plain definition beside a
+# `guard-carrier-priority-over-its-declared-includes` (ADR-0029). A plain definition beside a
 # guard record puts a priority on the carrier's DECLARED `includes` list, at the top and one key down. The typed
 # child folds that option when the carrier is built and keeps the priority that selected its winners, so the
 # priority ranges over the fired record's `includes` as the module system ranges it: `mkForce` beats the record's

@@ -6,7 +6,7 @@
 # pair once, with the debt: `[ [ 7 ] ]` is refused and `[ [ 8 ] ]` served in every row, where nixpkgs' twin serves both
 # (its later-operand rule drops the check). A step that met the element pair without the debt and then skipped the role
 # meet that owed it serves `[ [ 7 ] ]` at N = 4 in G…GP and GGPG. This cell is EXERCISE for the meet's cost, not its
-# oracle: the per-level coefficient is read by thunk counts in the den-hoag-vhcac-c2 build report.
+# oracle: the per-level coefficient is read by thunk-count measurement.
 {
   asserts,
   genMerge,

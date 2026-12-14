@@ -1,4 +1,4 @@
-# `foreign-either-below-a-non-threading-container` — den-hoag-p06j3 (ADR-0039, the serve half;
+# `foreign-either-below-a-non-threading-container` (ADR-0039, the serve half;
 # ADR-0025 item 1). nixpkgs' `either` and `oneOf` holding a gen submodule are served at the option's
 # root and under the six containers gen-merge re-homes, and so is a gen `either` under `coercedTo`.
 # Below nixpkgs' own `coercedTo` or `uniq`, which do not thread the evaluation to a nested tree, the

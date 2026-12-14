@@ -1,4 +1,4 @@
-# `door-copy-redeclared-in-a-stock-host` — den-hoag-dw8d3 (G1, with den-hoag-kw5bx and den-hoag-f66c6). A nixpkgs
+# `door-copy-redeclared-in-a-stock-host`. A nixpkgs
 # `addCheck` over `listOf int`, handed through `types.defineType`, is the type of a stock nixpkgs submodule's
 # option, declared in two modules with the copy later. nixpkgs' redeclaration asks the copy's `typeMerge`, and its
 # own rebuild dropped the `addCheck` wrapper, so the value the check rejects was served silently. The door now

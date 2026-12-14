@@ -1,5 +1,5 @@
 # `a-rewritten-nesting-fold-is-refused-outside-its-record` — a-records-admits-is-refused-outside-at-every-door,
-# den-hoag-qmk09 (ADR-0025 item 1). A `//` copy of gen's `submodule` that rewrites its threaded fold, or replaces its
+# (ADR-0025 item 1). A `//` copy of gen's `submodule` that rewrites its threaded fold, or replaces its
 # fold whole, keeps the record's `check` and witness, and its fold is no longer the one the record was completed with.
 # gen-merge's engine refuses a definition outside the record's domain, raw and through `types.defineType`, at the
 # option and as the element of a `listOf` and an `attrsOf` (whose direct nesting fold is taken only for an element whose

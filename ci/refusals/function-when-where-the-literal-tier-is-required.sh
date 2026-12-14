@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 145 -- a function `when` where the literal tier is required is refused BY NAME at gen-program's
-#    `declaration`, and so is an `any` term (den-hoag-fuci G1; C177) ──
+#    `declaration`, and so is an `any` term (C177) ──
 # C177 holds that den v1's `includeIf` guards, written as `when` terms, decide; tryEval cannot read which
 # refusal a closure `when` raised, so the message is read here. v1's guard as written, a closure over
 # `ctx`, has no body to lower; the unplanted arm carries a `has` term and asserts a STDOUT VALUE, the

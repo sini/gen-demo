@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── row 81 -- C7's CANDIDATE cycle (mirrors C7's construction under den-hoag-6s1t (iii): the
+# ── row 81 -- C7's CANDIDATE cycle (mirrors C7's construction with a conditional edge: the
 # registration set plus C5's candidate node, the declared edges plus C5's candidate edges, ON OR
 # OFF). The policy is OFF here, so no reached edge closes anything; the plant `faille -> grosgrain`
 # closes `grosgrain -> faille` through the piping CANDIDATE alone, and the refusal must name that

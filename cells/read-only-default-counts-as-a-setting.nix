@@ -1,4 +1,4 @@
-# `read-only-default-counts-as-a-setting` -- den-hoag-1gv6r. A `readOnly` option's declared default is a
+# `read-only-default-counts-as-a-setting`. A `readOnly` option's declared default is a
 # setting, as nixpkgs' `evalOptionValue` counts `defs'`: one definition beside it is refused, at a leaf
 # and at a `submodule` option alike. The default alone and a lone definition with no default are the
 # served twins, so a fold refusing every readOnly option cannot pass; two definitions are refused.

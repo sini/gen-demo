@@ -1,4 +1,4 @@
-# `wrapped-enum-redeclared-in-every-order` — den-hoag-7kj5s (ADR-0034's Decision, ADR-0039's serve half
+# `wrapped-enum-redeclared-in-every-order` (ADR-0034's Decision, ADR-0039's serve half
 # and its correctness bound). One option `weave` is declared by a nixpkgs `addCheck` around gen
 # `enum "weave" [ "sateen" "twill" ]` rejecting `sateen`, by nixpkgs `enum [ "twill" "satin" ]` and by
 # gen `enum "loom" [ "satin" ]`. In gen's engine every one of the six orders serves `twill` and `satin`

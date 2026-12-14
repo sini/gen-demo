@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 73 -- a caller function's RESULT is refused BY NAME where gen-graph reads it, beyond `edges`
-#    (gen-graph den-hoag-hekcx; ADR-0025 item 1: a caller-supplied function owes a door per failure mode) ──
+#    (gen-graph; ADR-0025 item 1: a caller-supplied function owes a door per failure mode) ──
 # `select` applies the caller's `pred` and reads a bool, `topoOrder` applies `lessThan` one key at a
 # time and reads a bool, and `materializeParents` applies `parent` and carries a node id or null. A
 # `pred` result that is not a bool used to abort past `tryEval` ("expected a Boolean but found an

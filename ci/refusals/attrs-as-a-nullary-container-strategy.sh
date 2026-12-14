@@ -1,6 +1,5 @@
 # shellcheck shell=bash
 # ── rows 25/26 -- `attrs` as a nullary container strategy, the two arms that must read the MESSAGE
-# (den-hoag-241d7's spec rows 5 and 10; den-hoag-row12-message-cells-wrong-plane-x2stm).
 #
 # THEY LIVE HERE AND NOT IN `constructChecks`, AND THAT IS THE WHOLE POINT. Both inputs below THREW
 # before the container strategy landed, so a cell asserting only the `tryEval` failure bit passes on

@@ -1,4 +1,4 @@
-# `derivative-automaton-built-on-demand` — den-hoag-9z993 (ADR-0008, ADR-0032). gen-scope's
+# `derivative-automaton-built-on-demand` (ADR-0008, ADR-0032). gen-scope's
 # `resolve` walks the product of the scope graph with the derivative automaton of the path
 # expression, and unfolds that automaton as the walk reads it. `(a|b)* a (a|b)^20` has about 2^21
 # derivative states; over the chain `r -a-> n1 -b-> n2 … -b-> n21` the word to n(j) is a b^(j−1),

@@ -1,12 +1,12 @@
 # shellcheck shell=bash
 # ── grammar-l5-renamed-node-kinds -- the declared-coordinate field is `nodeKinds` at the `cnf` doors and
-#    at gen-rules' `mkApply` (den-hoag-7gp66 L5: rows 33 and 20) ──
+#    at gen-rules' `mkApply` ──
 # The old field `entityKinds` is no published name: no alias and no retired-key entry.
 # Row 33: a `cnf` door handed it refuses with the door's plain unknown-option text, CATCHABLY (a
 # `tryEval` reads `success = false`), and the refusal does not say "retired" (held by the cross-row
 # control in `ci/refusals.sh`). Row 20: `mkApply` keeps native closed formals, so handed the old field
 # it dies with the evaluator's "called with unexpected argument", which `tryEval` does NOT catch (the
-# den-hoag-dj7nj residue). The unplanted arm reads both doors through `nodeKinds` and asserts a STDOUT
+# remaining obsolete argument spelling). The unplanted arm reads both doors through `nodeKinds` and asserts a STDOUT
 # VALUE, so a library that refused everything cannot pass it. Every addressing is bound in the
 # prelude: a `}` inside a `${row/BODY/...}` replacement would end the expansion early.
 row_grammar_l5_renamed_node_kinds='let

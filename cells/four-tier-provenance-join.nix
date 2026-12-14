@@ -1,4 +1,4 @@
-# `four-tier-provenance-join` — C114, den-hoag-zakjg U4 (ADR-0029, the owner's provenance
+# `four-tier-provenance-join` — C114 (ADR-0029, the owner's provenance
 # obligation). gen-view's `joinedTrace` (U3, gen-view 47106a8) over gen-merge's real `bandedLeaves`
 # records (U1): each surviving contribution is joined to its contributor, its head letter and the
 # record of the evaluation it came from.

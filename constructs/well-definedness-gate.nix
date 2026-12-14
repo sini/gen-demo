@@ -1,6 +1,6 @@
 # ── C7 — the well-definedness gate over the declared edge set (ADR-0008 §3, ADR-0030,
 # ADR-0019; gen-view). C2's OWN declarations plus every CANDIDATE C5's program declares, ON OR
-# OFF (den-hoag-6s1t (iii)): a static gate over-approximates, so a cycle through a policy edge
+# OFF: a static gate over-approximates, so a cycle through a policy edge
 # that resolved off is still refused. `mkDeclaredEdges` admits and ignores the `label` field, so
 # the corpus's edge records ride through unchanged. The gate publishes its verdict and the
 # equations, never an order: its relation carries edges that resolve off (ADR-0019).

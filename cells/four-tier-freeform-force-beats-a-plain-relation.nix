@@ -1,4 +1,4 @@
-# `four-tier-freeform-force-beats-a-plain-relation` — C114, den-hoag-0g61j (ADR-0029, the band rule on
+# `four-tier-freeform-force-beats-a-plain-relation` — C114 (ADR-0029, the band rule on
 # the freeform plane). den's user registry holds a user's fields on a freeform plane, `attrsOf anything`,
 # and resolves each field between two contributor evaluations, the registry and the per-host relation.
 # gen-merge publishes the priority a freeform key's own fold selected, so each evaluation's

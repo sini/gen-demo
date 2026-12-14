@@ -1,4 +1,4 @@
-# `resolve-over-an-evaluated-scope` — C2, den-hoag-gayc (U1b's declaration; ADR-0008 as amended,
+# `resolve-over-an-evaluated-scope` — C2 (ADR-0008 as amended,
 # ADR-0024, ADR-0026). gen-scope's one resolution calculus, `resolve`, read over an EVALUATED scope
 # the corpus builds itself: every node declares its boundary marks (`marks`), and one node, `faille`,
 # carries `batting`, which admits no label. The path expression is the user's own, built with the

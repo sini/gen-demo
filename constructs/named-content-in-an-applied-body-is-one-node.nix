@@ -1,5 +1,5 @@
 # ── named content in an applied body is one node (gen-aspects + gen-delivery;
-# den-hoag-named-include-instance-bodies-sfkyy; identity design 2026-09-30 §2, ruling Q5 "yes"). A NAMED
+# identity design 2026-09-30 §2, ruling Q5 "yes"). A NAMED
 # value in a parametric aspect's applied body is a sighting at the position of its `name` like a static
 # one: the sightings are classed across the static tree and every instance of the relation, and a class
 # the static tree already holds keeps its id. `binding` is included by the static `border` and in the

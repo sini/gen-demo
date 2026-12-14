@@ -3,7 +3,7 @@
 # nixpkgs' `mergeDefinitions` does. `spool` typed `lib.types.str` used to accept `1`; it is now
 # refused, beside the same option reading `sateen`; the message is `refusals` row 36's.
 #
-# C41 — den-hoag-foreign-leaf-check-unenforced-v4h7k: a foreign type's `check`
+# C41 — a foreign type's `check`
 # is applied before gen-merge's own fold, as nixpkgs' `checkedAndMerged` does.
 # `lib.types.str` used to accept `1` at every position gen-merge folds; it now
 # refuses it (by name in `refusals` row 36). The refusal is read beside its control,

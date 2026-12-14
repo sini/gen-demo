@@ -1,4 +1,4 @@
-# `warm-walk-reads-no-raw-payload` — C99, den-hoag-tn3qf (Q1 arm (a), Q2 arm (d)). A functor payload
+# `warm-walk-reads-no-raw-payload` — C99. A functor payload
 # is what a type offers to MERGE on, never what it carries. The warm identity walk reads a raw
 # nixpkgs record's element from what the record states and finds no position for it there, so it
 # stops: a `spool` identity held under nixpkgs' `listOf`, `nullOr` or `functionTo` that an edit

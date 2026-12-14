@@ -1,4 +1,4 @@
-# The PLANE-COVERAGE discipline of the check commands, held to a cell (`den-hoag-dq6mw`).
+# The PLANE-COVERAGE discipline of the check commands, held to a cell.
 #
 # `nix flake check` covers the flake its argument names and no other. This repository has two —
 # the root flake's corpus cells and `ci/`'s six harness cells — so a command running

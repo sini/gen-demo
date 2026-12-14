@@ -1,4 +1,4 @@
-# `redeclared-option-accepts-only-what-every-declaration-accepts` — den-hoag-l1j4q (owner-ruled 2026-10-06,
+# `redeclared-option-accepts-only-what-every-declaration-accepts` (owner-ruled 2026-10-06,
 # the meet). One option declared by several types serves a definition only if EVERY declared check accepts
 # it, where nixpkgs' later-operand rule drops a check. Each form's verdict per value is pinned:
 #  - `pair1`/`pair2`: gen `int` beside a nixpkgs partner rejecting 7, both orders; 7 and "s" refused, 8 served.

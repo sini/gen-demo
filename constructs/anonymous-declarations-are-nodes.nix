@@ -1,4 +1,4 @@
-# ── anonymous declarations are nodes (gen-aspects + gen-delivery; den-hoag-8hlo3; identity design
+# ── anonymous declarations are nodes (gen-aspects + gen-delivery; identity design
 # 2026-09-30 §1, §2). Inline content written at an include position is a node of the aspect graph,
 # keyed by where it was DECLARED (the declaring module, the option path, the structural path), and
 # `project` delivers it as that node: `elementIds` names it beside what the host receives, and what

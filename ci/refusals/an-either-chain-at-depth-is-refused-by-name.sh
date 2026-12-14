@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── an either chain at depth is refused by name (gen-merge den-hoag-t93en) ──
+# ── an either chain at depth is refused by name ──
 # `oneOf` over 64 `int` members is the left-nested union chain L(63). A definition no member takes is refused by the
 # outermost union, and its text descends through every nested union's head judgement to the leaf members, each naming
 # the definition it rejects. The unplanted arm is a value every member takes (5), so a chain refusing everything cannot

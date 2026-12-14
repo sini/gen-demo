@@ -1,4 +1,4 @@
-# `aspect-instantiation-edge` — C176, den-hoag-bgeum (ADR-0010 §4(a); van Antwerpen 2018 §2.5).
+# `aspect-instantiation-edge` — C176 (ADR-0010 §4(a); van Antwerpen 2018 §2.5).
 # An instance of a parametric aspect points at its declaration by an `instantiates` edge (vA's `I`
 # edge), the declaration's members stay reachable through it without firing it, and the substitution
 # is applied to each field where the field is read. Declared in the corpus's grammar under
@@ -12,7 +12,7 @@
 #   D2 (A8) gen-scope `resolve` over `instantiates · includes`, from `selvage`'s instance, answers the
 #      declaration's resolved members, `pick` and `hem`; `includes` from static `frame` is the control;
 #   D3 (A9, gate C3) path consistency: along every nested edge the child's substitution restricts its
-#      parent's MEET with the reading node (den-hoag-8g2rn S3c). Live: nested edges exist, and
+#          parent's MEET with the reading node. Live: nested edges exist, and
 #      `heddle`, which reads `shuttle` (supplied by the scope, not read by its parent `selvage`), is a
 #      nested edge of `selvage` at `warp`, minted at the meet, and is the one vertex `weft` reaches
 #      directly.

@@ -1,4 +1,4 @@
-# `enum-redeclared-across-names-is-nixpkgs-union` — den-hoag-n8cpq item 2 (owner ruling OQ1, arm
+# `enum-redeclared-across-names-is-nixpkgs-union` (owner ruling OQ1, arm
 # (b)). One option `weave` is declared by gen `enum "weave" [ "sateen" ]`, gen `enum "loom"
 # [ "twill" ]` and nixpkgs `enum [ "satin" ]`. nixpkgs' `enum` has no name and unions any two, and a
 # gen `enum` now does the same, under any two names and beside nixpkgs' own, so in all six orders on

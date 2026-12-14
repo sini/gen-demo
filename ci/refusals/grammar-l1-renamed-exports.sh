@@ -1,6 +1,5 @@
 # shellcheck shell=bash
-# ── grammar-l1-renamed-exports -- the grammar's L1 renames serve under their successors
-#    (den-hoag-7gp66 L1: R10 rule 3 and R8) ──
+# ── grammar-l1-renamed-exports -- the grammar's L1 renames serve under their successors ──
 # gen-types' checkers are `checkedListOf`/`checkedAttrsOf`/`checkedOption` (gen-merge keeps
 # `listOf`/`attrsOf` for its option types), gen-select's disjunction is `anyOf` (gen-prelude
 # keeps `any`), gen-product's addressing doors are `nodeAt`/`nodeCoordinates` and its display helper is

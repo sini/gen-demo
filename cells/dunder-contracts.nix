@@ -6,7 +6,7 @@
 # kind values), `__kindCycleParents` and `__kindWitness` (the inheritance-cycle walk's parents as
 # written and witness), `__kindAncestors` (its transitive ancestors, kind values keyed by mark) and
 # `__kindContextFree` (whether its introspection is layered) and `__kindLineage` (its ancestors by name, each
-# with its first path; den-hoag-f1iza), `__kindSelf` (its completion stamp, den-hoag-1a4f6) with `__witness` (the stamp's declaration gen-algebra's
+# with its first path), `__kindSelf` (its completion stamp) with `__witness` (the stamp's declaration gen-algebra's
 # `conservativeEq` reads) and gen-types' `__okAt` (the type-identity index the kind steps)
 # beside Nix's own `__functor`;
 # a gen-select selector (read by gen-dispatch) carries `__sel`; a door gen-prelude's `door` built for

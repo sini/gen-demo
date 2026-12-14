@@ -1,4 +1,4 @@
-# `inspect-explains-why-not` — C25, den-hoag-graph-viz-viy69 gate 3. The withdrawn table and
+# `inspect-explains-why-not` — C25. The withdrawn table and
 # `i.whyNot`, the dual of `why`, over this corpus's own policy program. The pair is the assertion:
 # under the model that asserts `scotched:pewter` the piping edge is withdrawn and `whyNot` names the
 # negative literal that blocks its rule; under C5's own model (the control) nothing is withdrawn, the

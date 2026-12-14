@@ -1,4 +1,4 @@
-# `a-derived-stock-owned-copy-meets-nixpkgs-guard` — den-hoag-8irpj (ADR-0039). A stock container of a gen
+# `a-derived-stock-owned-copy-meets-nixpkgs-guard` (ADR-0039). A stock container of a gen
 # submodule, copied `// { check; verify }`, is stock-owned: `genMerge.deriveType` over it states the incoherence the
 # copy declared. Mounted in nixpkgs' `lib.evalModules`, the derivation is refused where nixpkgs refuses the copy raw:
 # a stock union at the root, and a stock `attrsOf` inside a stock union. Each refusal is catchable. The control: the

@@ -1,7 +1,7 @@
 # shellcheck shell=bash
 # ── row 123 -- a declared `inherits` on a tree `evalSchema` did not build composes as the import it
 #    desugars to, and a parent nothing declares or an inheritance cycle is refused BY NAME, catchably,
-#    at gen-schema's kind entry (den-hoag-8c8pr Q-a and Q-b arm (i); ADR-0025 item 1) ──
+#    at gen-schema's kind entry (Q-a and Q-b arm (i); ADR-0025 item 1) ──
 # C26's `notch`/`dart` pair from the other side. On a plain `mkSchemaOption` tree (den v1's shape) the
 # declaration means what `imports = [ config.schema.notch ]` means there, so the unplanted arm asserts
 # a STDOUT VALUE: `notch`'s `grade` reaches `dart`'s instance, and a door that refused everything

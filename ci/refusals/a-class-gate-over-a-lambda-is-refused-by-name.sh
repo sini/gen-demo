@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── a class-share gate over a function-bearing candidate is refused BY NAME, catchably (den-hoag-47cn;
+# ── a class-share gate over a function-bearing candidate is refused BY NAME, catchably (
 #    ADR-0025 item 1) ──
 # `gateCore` decides by the toJSON image of candidate and real, and toJSON aborts beyond `tryEval` on a
 # function. The gate guards every toJSON it takes over a caller value, so a candidate holding a function is

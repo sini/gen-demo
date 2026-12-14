@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 140 -- a consumer `aspect` inheriting the framework's `aspect` BY VALUE: its refused twins
-#    are refused BY NAME, catchably (den-hoag-l0y foreign-kind arm; ADR-0025 item 1) ──
+#    are refused BY NAME, catchably (foreign-kind arm; ADR-0025 item 1) ──
 # The topology is C166's (`kind-subsumption-across-trees`): two gen-aspects trees, the consumer's
 # `aspect` inheriting the framework's `aspect` value, so the kind carries the name of the value it
 # inherits. Before the reach step every reading of it aborted uncatchably (infinite recursion). Two

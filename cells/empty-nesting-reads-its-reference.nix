@@ -4,7 +4,7 @@
 # uncatchably. A strict `attrsOf` drops the discharged element, so `bolts` has no `linen`. The
 # control, with the condition true, reads `twill` at both.
 #
-# C42 — den-hoag-9f4bn: a nesting option whose every definition was discharged
+# C42 — a nesting option whose every definition was discharged
 # reads what its nixpkgs reference reads. A `submodule` option defined only under
 # `mkIf false` yields the module set evaluated over no definitions (nixpkgs
 # `submoduleWith`'s `base.config`), so `weft` reads its default, where it used to

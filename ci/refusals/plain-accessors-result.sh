@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 70 -- a plain accessor's RESULT is refused BY NAME where gen-graph reads it
-#    (gen-graph den-hoag-0mqv1; ADR-0025 item 1: a caller-supplied function owes a door per failure mode) ──
+#    (gen-graph; ADR-0025 item 1: a caller-supplied function owes a door per failure mode) ──
 # `reachableFrom` and `topoOrder` apply the caller's `edges` and read each result as a list. A result
 # that is not a list used to abort past `tryEval` ("expected a list but found an integer"), and an
 # `edges` that is not a function aborted on its first application; both are now refused by the

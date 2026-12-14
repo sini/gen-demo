@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 40 -- a label outside L-hat at `labelOrder.rankOf` is refused by name (gen-view par76,
-#    ADR-0025 item 1; the label order is gen-scope's since den-hoag-gayc D14) ──
+#    ADR-0025 item 1; gen-scope owns the label order) ──
 # The rank read `ranks.${l}` for any label, so a name that is not a letter aborted uncatchably
 # (`attribute 'selvage' missing`). The arms differ by the second label alone; the unplanted arm
 # asserts the order's answer, so a library refusing every comparison cannot pass it.

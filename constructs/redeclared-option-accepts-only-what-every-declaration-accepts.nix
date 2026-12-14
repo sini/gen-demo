@@ -1,4 +1,4 @@
-# ── den-hoag-l1j4q — the meet. A raw nixpkgs leaf partner REJECTING `n` that keeps itself when joined with a
+# ── The meet: a raw nixpkgs leaf partner REJECTING `n` that keeps itself when joined with a
 # payload-free `int` (its own `typeMerge`), and a reader of one option declared once per type in `ts`, in
 # gen-merge's engine, as the served value or "REFUSED".
 { genMerge, lib }:

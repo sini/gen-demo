@@ -1,4 +1,4 @@
-# `kind-subsumption-across-trees` — C166, den-hoag-l0y (foreign-kind arm). The owner's topology on
+# `kind-subsumption-across-trees` — C166 (foreign-kind arm). The owner's topology on
 # gen-aspects, across two trees: a framework `mkAspectSchema` with one class, whose `aspect` declares
 # `weft`, and a consumer `mkAspectSchema` holding that class and one more, whose own `aspect` inherits
 # the framework's `aspect` BY VALUE and declares `warp`. gen-aspects fixes the kind's name, so the

@@ -1,4 +1,4 @@
-# `a-stock-copy-through-define-type-is-refused-in-a-union-as-raw` — den-hoag-77lzx (ADR-0039). A stock `attrsOf` of a
+# `a-stock-copy-through-define-type-is-refused-in-a-union-as-raw` (ADR-0039). A stock `attrsOf` of a
 # gen submodule, and a stock submodule, are copied with a `check` and a `verify` and so state no gen relation: they are
 # stock-owned. Each copy is completed through `types.defineType` and declared in nixpkgs' own `lib.evalModules`, inside
 # nixpkgs' `either` and at the root. Inside the union nixpkgs refuses the copy raw, and the door's return is refused

@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 106 -- a non-scalar edge target is refused BY NAME, catchably, at gen-graph's closure doors
-#    (den-hoag-3w9e7, den-hoag-7gp66 OQ13 arm a; ADR-0025 item 1) ──
+#    (the scalar-only target rule; ADR-0025 item 1) ──
 # `reachableFrom`, `canReach`, `selfReachable` and the hoisted `reachableVia`/`selfReachableVia` made
 # every target an accessor returned a `genericClosure` key, and the closure's comparison of a set
 # with a string aborted past `tryEval`. They now send every target through `identifier`, which

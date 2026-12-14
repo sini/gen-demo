@@ -1,5 +1,5 @@
 # ── C20 — gen-select's product adapter wired to a REAL gen-product coordinate graph
-# (den-hoag-4kh.53.52 G2/G3), not a mock: C12's own `seamSpace`/`seamCell` supply
+# rather than mocks: C12's own `seamSpace`/`seamCell` supply
 # `coordsFor`'s real return value, so `adapters.product.mkContext` is exercised against
 # real gen-product data for the first time anywhere in the swept ecosystem. The armed
 # variant swaps in a deliberately under-applied `coordsFor` (mode C) over

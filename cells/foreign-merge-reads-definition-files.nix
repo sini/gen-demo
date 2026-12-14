@@ -1,5 +1,5 @@
 # `foreign-merge-reads-definition-files` — foreign-merge-is-handed-nixpkgs-definition-records,
-# den-hoag-j5gfg (ADR-0039, the serve half; ADR-0025 item 1). A nixpkgs `coercedTo` over an
+# (ADR-0039, the serve half; ADR-0025 item 1). A nixpkgs `coercedTo` over an
 # overridden `listOf (lazyAttrsOf …)` of a gen nested type threads its chain, and the overriding
 # merge is handed the definition records nixpkgs hands it, `{ file; value; }`. A merge that sorts
 # its definitions by `file`, or groups them with `file` as an attribute name, reads each element as

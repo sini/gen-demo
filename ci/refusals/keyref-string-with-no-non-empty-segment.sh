@@ -1,7 +1,7 @@
 
 # shellcheck shell=bash
 # ── row 67 -- a keyRef string with no non-empty segment is refused by name, catchably
-#    (gen-aspects den-hoag-6c5s3; ADR-0025 item 1) ──
+#    (gen-aspects; ADR-0025 item 1) ──
 # The string arm drops empty segments and takes the first as the origin, so `""` and `"/"` used to
 # reach `builtins.head [ ]`, an abort past `tryEval`. The unplanted arm is the live control: a
 # reference of the accepted form mints its key.

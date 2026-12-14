@@ -1,5 +1,5 @@
 # C46 -- a walk over scopes named after packages. A caller's node names are keyed by their text
-# (den-hoag-u9k7j), so an evaluated scope whose nodes are `baseNameOf` of two packages is walked by
+# rather than their package identity, so an evaluated scope whose nodes are `baseNameOf` of two packages is walked by
 # gen-scope's resolution calculus, and every node it answers keeps its context. C2's idiom
 # (`edgeScope`, `tacked`) over store-named scopes. The same edges as a hand-built labelled record
 # (data, ADR-0012's `{ nodes; labeledEdges; }`) are what gen-graph's structural algorithms read.

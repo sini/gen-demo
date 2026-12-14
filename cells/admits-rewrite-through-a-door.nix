@@ -1,4 +1,4 @@
-# `admits-rewrite-through-a-door` — an-admits-rewrite-through-a-door-is-enforced, den-hoag-56u5o (ADR-0025
+# `admits-rewrite-through-a-door` — an-admits-rewrite-through-a-door-is-enforced (ADR-0025
 # item 1). A `//` copy of a gen container that rewrites its `admits` narrows the domain the copy states, and the
 # published `types.defineType` and `mkOptionType` hand it on as the check rewrite it is: a value inside the
 # container's own domain and outside the new `admits` is refused, declared once and twice, as the root and as a

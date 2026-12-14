@@ -1,4 +1,4 @@
-# `include-if-on-literal-when` — C177, den-hoag-fuci G1. den v1's `includeIf` shapes written as
+# `include-if-on-literal-when` — C177. den v1's `includeIf` shapes written as
 # literal `when` terms decide as v1's tests and the fuci spike say: the fallback pair splits on a
 # present aspect and flips when that aspect is excluded; a guard over an absent aspect, `_: false` and an
 # unreached includer all leave their payload out; `_: true`, a disjunction and a guard reading another

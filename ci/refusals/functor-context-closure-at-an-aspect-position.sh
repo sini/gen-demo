@@ -1,7 +1,6 @@
 # shellcheck shell=bash
 # ── functor-context-closure-at-an-aspect-position -- an attrset whose `__functor` yields a context closure,
-#    unlowered at an aspect position, is refused BY NAME, where it was read as config and delivered nothing
-#    (den-hoag-iy9qh) ──
+#    unlowered at an aspect position, is refused BY NAME, where it was read as config and delivered nothing ──
 # A submodule reads an attrset definition as config, so the functor's `__functor` key landed in the
 # aspect's freeform slot and nothing fired. The planted arm writes that shape at an aspect with no loader;
 # the unplanted arm writes its lambda twin through gen-rules' loader, which lowers it to a door node that

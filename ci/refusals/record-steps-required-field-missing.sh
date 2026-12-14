@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 114 -- the record step's required field missing is refused by name, catchably, at the
-#    record's own application (den-hoag-7gp66 P2 §p2.3.5, cells D2; ADR-0025 item 1) ──
+#    record's own application (ADR-0025 item 1) ──
 # `ancestorsOf`'s first step is the accessor record's own door: an open record (R5), whose one
 # required field is `parent`. A record without it used to abort on the native formal
 # (`called without required argument 'parent'`), past `tryEval`. It is refused now by name when the

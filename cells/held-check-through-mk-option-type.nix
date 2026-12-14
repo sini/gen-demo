@@ -1,4 +1,4 @@
-# `held-check-through-mk-option-type` — a-check-held-in-a-container-through-mk-option-type-is-enforced, den-hoag-8uwxu
+# `held-check-through-mk-option-type` — a-check-held-in-a-container-through-mk-option-type-is-enforced
 # (ADR-0025 item 1, ADR-0039). A check held below a nixpkgs container survives gen-merge's published `mkOptionType`.
 # An `addCheck`'d leaf at an `attrTag` tag, a `listOf` element or an `attrsOf` element, declared twice or beside the
 # unchecked container in either order, is met at the role the container holds it in. A gen `int`'s `verify` copy below

@@ -1,4 +1,4 @@
-# `crossing-binding-origin` — C132, den-hoag-bme8i, the 2026-09-30
+# `crossing-binding-origin` — C132, the 2026-09-30
 # ruling (Q1a, Q1b = E2, C11), through the hub's ONE mint. A binding's VALUE is part of its crossing
 # identity: two weavers, `linen` and `wool`, bind the import `bobbin` to one loom, and merged they
 # are TWO crossings. Where two operands hold one crossing id, the pair is one binding iff it was

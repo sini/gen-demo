@@ -1,10 +1,10 @@
-# `nta-same-kind-growth` — C55, den-hoag-n6dh7 Unit 1. gen-scope's `nta` grows a node set of the
+# `nta-same-kind-growth` — C55. gen-scope's `nta` grows a node set of the
 # host's OWN kind, keyed off evaluated values: a `skein` host's `strand` family is keyed by its
 # evaluated `picked`, and its `twist` family is keyed by the evaluated `dye` of a `strand` child, so
 # one family's key is another tree's value. `spawns` refuses both shapes (a kind naming itself in
 # `below`, and a builder reading a value), which is why this cell could not be written before.
 #
-# C55 -- den-hoag-n6dh7 Unit 1. Live control: the same host with `picked` moved reads a different
+# C55. Live control: the same host with `picked` moved reads a different
 # key set, so the growth is keyed off the value rather than fixed by the declaration.
 { asserts, genScope }:
 {

@@ -1,4 +1,4 @@
-# ── a-subtree-route-crosses-a-boundary-by-what-the-route-is (ADR-0026; gen-delivery `forward`, den-hoag-esbvg C2) ──
+# ── a-subtree-route-crosses-a-boundary-by-what-the-route-is (ADR-0026; gen-delivery `forward`) ──
 # Deliberately OUTSIDE `config.gen.composed`, the way C74 is: invented names over the REAL
 # `genAspects.instancesFor`, `genDelivery.project`, `forward` and `realize`, `project → forward → realize`.
 #

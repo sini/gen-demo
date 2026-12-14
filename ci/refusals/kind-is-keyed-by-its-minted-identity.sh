@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── rows 86/87 -- a kind is keyed by its MINTED identity, never its display name (den-hoag-l0y,
+# ── rows 86/87 -- a kind is keyed by its MINTED identity, never its display name (
 #    owner ruling (a), 2026-09-25) ──
 # Two `thimble` kinds share a name and are two declarations (the second carries one more, non-key,
 # option), so gen-schema's own `kindEq` calls them distinct. A name key conflated them: `sel.kind` of

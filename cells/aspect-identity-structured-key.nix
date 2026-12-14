@@ -1,4 +1,4 @@
-# `aspect-identity-structured-key` -- den-hoag-gywcg. An aspect's identity is its declaring position as a
+# `aspect-identity-structured-key`. An aspect's identity is its declaring position as a
 # structured value (identity design §1), so no rendering of it can join two declarations, and the type is
 # the one writer of the identity inputs (ADR-0016 r5, one minting authority). Read through `key`,
 # `aspectId` and `graphFacts`.

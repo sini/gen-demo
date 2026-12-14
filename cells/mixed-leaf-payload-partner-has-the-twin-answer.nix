@@ -2,7 +2,7 @@
 # gen-merge LEAF (`int`, `bool`; bare, and under `listOf`) in one module and, in the other, by a raw
 # foreign type keyed the same that STATES A PAYLOAD. nixpkgs asks only the later declaration's relation,
 # and the mixed pair has its nixpkgs twin's outcome in each order, except where THE MEET (ADR-0039,
-# den-hoag-l1j4q) keeps a declared check nixpkgs' later-operand rule drops. The readings are gen-merge's
+# the meet rule) keeps a declared check nixpkgs' later-operand rule drops. The readings are gen-merge's
 # twin cell's, `decl-merge.test-mixed-leaf-payload-partner-has-the-twin-answer`, on these leaves and shapes:
 #  - `pay`, on nixpkgs' default relation, with a check refusing the value: refused in both orders and both
 #    engines, as its twin is (gen's engine served it with the partner first, the partner's check dropped);

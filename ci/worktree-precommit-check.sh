@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # gen-demo declaration for gen-harness's staged-tree commit hook (den-hoag-commit-hook-stash-
 # shared-checkout-ddjy2, `lib.stagedCommitHook`, which retired the `post-checkout` provisioner of
-# den-hoag-worktree-precommit-unreachable-0gsn0): a commit in a real LINKED worktree is judged on
+# the earlier linked-worktree hook): a commit in a real LINKED worktree is judged on
 # its staged tree by the one hook devshell entry writes at the common dir, and the commit never
 # touches a byte the developer left unstaged. Run against a throwaway clone of THIS repository
 # rather than the checkout the devshell is running in -- a real `git worktree add` and a real

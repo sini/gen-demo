@@ -1,4 +1,4 @@
-# `submodule-check-override-redeclared` — den-hoag-59gnz (owner-ruled 2026-10-08, arm (b)). A gen
+# `submodule-check-override-redeclared` (owner-ruled 2026-10-08, arm (b)). A gen
 # `submodule` whose check is overridden, by nixpkgs `addCheck` (over a module set, nixpkgs' `addCheck`
 # is the ad-hoc `// { check }` override) and by the override written out, is redeclared beside the
 # plain submodule in either order, raw and re-completed through `types.defineType` and `mkOptionType`.

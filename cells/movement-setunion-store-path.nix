@@ -1,4 +1,4 @@
-# `movement-setunion-store-path` — C100, den-hoag-kunjm F2. A set union over delivered content:
+# `movement-setunion-store-path` — C100. A set union over delivered content:
 # `[ drvOnly ]` and `[ drvAll ]` name `pkgs.hello`'s `.drv`, equal under `==` and differing in
 # string context. Both contributions survive (no dedup), and the union collapses their elements
 # into ONE carrying the union of both contexts. Neither input alone carries it, so a union that

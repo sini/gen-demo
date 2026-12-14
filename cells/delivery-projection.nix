@@ -41,7 +41,7 @@
         "trim"
         "welt"
       ]
-    # den-hoag-sezf's TWO WITNESSES, read as VALUES rather than as key names. The key
+    # TWO INLINE-CONTENT WITNESSES, read as VALUES rather than as key names. The key
     # set above is satisfied by a key that merged WRONGLY, so on its own it is a meter
     # that greens on the defect; these two say what the freeform keys carry.
     #
@@ -58,7 +58,7 @@
     # ONE carrier holding both fragments. Pre-fix this aborted uncatchably in
     # `flatten`/`walk`; the bodies are read in order so a carrier that dropped or
     # duplicated a fragment reads red. Each fragment's body is the term its record was lifted to
-    # (den-hoag-lwbb1: a guard body is a term of gen-algebra's algebra), a string's being `lit`.
+    # (a guard body is a term of gen-algebra's algebra), a string's being `lit`.
     &&
       map (f: f.body.value) config.gen.composed.aspects.stitch.trim.fragments == [
         "piping"
@@ -81,7 +81,7 @@
         "faille"
         "grosgrain"
       ]
-    # den-hoag-sgut's declaration (ADR-0018 / den-hoag-g87v term 2) — the SUBSTRATE
+    # The corpus declaration (ADR-0018) — the SUBSTRATE
     # predicate called DIRECTLY, not only through gen-delivery's projection. The
     # `pewterClasses`/`damaskClasses` arms above read gen-delivery's own output, which
     # is satisfied whether the fact came from the substrate or from a consumer's

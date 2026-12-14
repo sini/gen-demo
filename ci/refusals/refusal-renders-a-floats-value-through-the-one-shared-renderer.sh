@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 50 -- a refusal renders a float's VALUE through the one shared renderer (gen-prelude
-#    `renderValue`, den-hoag-shared-refusal-renderer-6wtos) ──
+#    `renderValue`) ──
 # gen-view, gen-scope and gen-merge each carried their own copy of the refusal-value renderer, and
 # gen-view's named every float by its type: `direction = 1.5` was refused as `<a float>`, discarding
 # the value a reader acts on. The three now render through gen-prelude's `renderValue`, which prints

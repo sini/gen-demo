@@ -1,4 +1,4 @@
-# `nixpkgs-submodule-check-override` — a-nixpkgs-submodule-check-override-is-enforced, den-hoag-ukitj
+# `nixpkgs-submodule-check-override` — a-nixpkgs-submodule-check-override-is-enforced
 # (owner-ruled 2026-10-09, arm b1). A nixpkgs `submodule` given an ad-hoc `// { check }` override is
 # enforced in gen's engine: declared alone, twice, beside the plain submodule in either order, and as a
 # `listOf` / `attrsOf` element, raw and through `types.defineType`, a value the override admits is read

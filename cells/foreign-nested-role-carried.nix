@@ -1,4 +1,4 @@
-# `foreign-nested-role-carried` — C65, den-hoag-tn3qf (with yv161, 1jnzt, vl4l7). What a type
+# `foreign-nested-role-carried` — C65 (with yv161, 1jnzt, vl4l7). What a type
 # CARRIES is read from where it says it carries it — its `nestedTypes` (or the module-set slot) —
 # and a functor payload only for what it MERGES on. A foreign `bobbin` container states its element
 # in `nestedTypes` beside a payload that is the element itself: its element now crosses into gen's
@@ -8,7 +8,7 @@
 # A redeclaration is the meet (ADR-0039): it serves what every declaration alone serves. `bobbin`'s merge
 # reads no element, so `bobbin port` alone serves `{ a = 70000; }`, and the pair serves it too.
 # `bobbinRead`'s merge judges its element, so `bobbinRead port` alone refuses 70000, and the pair refuses it
-# while serving `{ a = 80; }`: the drop under a nested role is seen (den-hoag-wsnn0 v1, which holds each
+# while serving `{ a = 80; }`: the drop under a nested role is seen (the meet holds each
 # declaration's own fold where a join renames an operand). The re-pin to the alone oracle is an
 # orchestrator default, reversible (2026-10-13); before it, the merge-blind pair was refused
 # whole, 80 included.

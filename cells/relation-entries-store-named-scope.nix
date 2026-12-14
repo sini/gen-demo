@@ -4,7 +4,7 @@
 # context, where the read used to abort with `… is not allowed to refer to a store path`. It is a
 # non-walking read; a view over store-named scopes still aborts in gen-graph.
 #
-# C45 -- den-hoag-3tsd3. Live control: movement-dedup-equality.
+# C45. Live control: movement-dedup-equality.
 { asserts, storeNamedEntries }:
 {
   construct = [ "scope-named-after-a-package" ];

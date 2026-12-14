@@ -4,7 +4,7 @@
 # `types.submodule` reads an attrset def as config, so an option it declares as `key` takes
 # `sateen`, where the key was dropped as module identity and read the default.
 #
-# C39 — den-hoag-za4hp: each nesting seam reads a definition the way its
+# C39 — each nesting seam reads a definition the way its
 # nixpkgs reference does. The tree type `(evalModuleTree …).type` reads every def
 # as a MODULE, as `(lib.evalModules …).type`: a FUNCTION def yields its value, where
 # it used to abort uncatchably. `types.submodule` reads an ATTRSET def as CONFIG, as

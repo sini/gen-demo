@@ -1,4 +1,4 @@
-# `aspect-tree-alias-cycle-is-an-edge` -- den-hoag-vt1wn. A typed alias that closes a cycle through its own
+# `aspect-tree-alias-cycle-is-an-edge`. A typed alias that closes a cycle through its own
 # declared node is an `alias` edge to that node in `graphFacts.treeEdgesOf`, and no node: one node, one
 # edge, where the walk used to overflow. An acyclic alias elsewhere stays a node with its own walk key
 # (`other`, beside K-4's `lib.alias` in `aspect-identity-structured-key`). The tree is cell-local, so no

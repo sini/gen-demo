@@ -6,7 +6,7 @@
 # prior refuses it deep and reads `warmDecision.mode == "cold"` with its reason; a lax warm
 # evaluation over a strict prior is the cold value.
 #
-# C47 — den-hoag-tgj54: a nested tree typed BARE reads its own config lazily. A
+# C47 — a nested tree typed BARE reads its own config lazily. A
 # `check = true` tree's `sub` leaf is another tree defined `mkIf config.bolt.flag …`,
 # which aborted uncatchably with infinite recursion because the orphan gate was
 # seq'd onto the config the `mkIf` reads. The gate now decides its own level only:

@@ -1,4 +1,4 @@
-# `met-option-type-is-one-type` — a-met-option-type-is-one-type, den-hoag-hnd82 (ADR-0034). An option declared twice,
+# `met-option-type-is-one-type` — a-met-option-type-is-one-type (ADR-0034). An option declared twice,
 # once with nixpkgs' `addCheck` over gen's `int` and once with `int`, has a MET type: the join restricted by the check
 # it does not carry. That type is a gen-merge construction, `gen-merge.meet`, minted over its join and its owed
 # operands, so:

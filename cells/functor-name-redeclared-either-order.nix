@@ -1,4 +1,4 @@
-# `functor-name-redeclared-either-order` — C194, den-hoag-caxcw + den-hoag-khltw. One option is
+# `functor-name-redeclared-either-order` — C194. One option is
 # declared by a nixpkgs container and by the gen-merge constructor of the same construction, which
 # nixpkgs states under ANOTHER functor name: `attrsOf` is nixpkgs' `attrsWith`, `deferredModule` its
 # `deferredModuleWith`. nixpkgs keys a redeclaration on the functor name, so the pair refused in both

@@ -1,4 +1,4 @@
-# `guard-carrier-discharges-nested-property` — den-hoag-15wnx (ADR-0025 item 1). A plain definition
+# `guard-carrier-discharges-nested-property` (ADR-0025 item 1). A plain definition
 # beside a guard record holds property markers at nested aspect keys. The carrier's survivors fold by
 # the module system's law, and gen-merge's `anything` now discharges a marker below the top level as
 # nixpkgs' does. Before, the markers were carried into the fired value as data at rc 0: an `mkIf

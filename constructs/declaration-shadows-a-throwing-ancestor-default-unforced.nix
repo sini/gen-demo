@@ -1,4 +1,4 @@
-# ── C178 — a declaration shadows a throwing ancestor default without forcing it (den-hoag-gayc C1,
+# ── C178 — a declaration shadows a throwing ancestor default without forcing it (
 # owner-ruled 2026-09-30). The nixpkgs mandatory-option idiom over gen-scope's one resolution
 # calculus: `bolt` declares `nap = throw "…must set nap"`, and `selvage`, contained in `bolt`,
 # overrides it. Under a DECLARED competition key (`group`) the nearer declaration answers and the

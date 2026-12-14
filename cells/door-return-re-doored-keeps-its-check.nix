@@ -1,5 +1,5 @@
 # `door-return-re-doored-keeps-its-check` — a-door-return-re-entered-through-a-second-door-keeps-its-check,
-# den-hoag-dyagb. A door's return for a caller's nixpkgs record is closed under its rebuilds (den-hoag-d61ws), and a
+# A door's return for a caller's nixpkgs record is closed under its rebuilds, and a
 # caller may hand that return to a second door: `defineType (mkOptionType X)`, or `mkOptionType (defineType X)`. The
 # second door completes the record again, and the completion derives `typeMerge` from gen's own relation, which the
 # first door had not closed; or it read the caller's base off the first door's closed join, where the check already

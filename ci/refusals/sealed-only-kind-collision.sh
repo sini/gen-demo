@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 82 -- a sealed-only kind collision, refused by name (C64 `kind-mark-regime-tags`,
-#    den-hoag-markof-partial-preimage-znfjq, (c+); ADR-0034) ──
+#    (c+); ADR-0034) ──
 # Two `selvage` kinds differing only in a refinement predicate (a caller lambda, so the field is
 # sealed) under one message (the message is inert content and enters the mark) mint ONE mark. `kindEq` refuses the pair by name, naming the kind and the field and
 # pointing at migration to a first-order term. The unplanted arm compares the kind with itself.

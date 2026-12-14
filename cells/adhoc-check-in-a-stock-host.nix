@@ -1,4 +1,4 @@
-# `adhoc-check-in-a-stock-host` — den-hoag-spb8r (G6 group H), den-hoag-vjxra. In gen-merge's own evaluation, a stock
+# `adhoc-check-in-a-stock-host`. In gen-merge's own evaluation, a stock
 # nixpkgs submodule's option typed by an ad-hoc `either // { check }` is judged as gen judges the same option at its root:
 # refused by name, over a nixpkgs submodule and over a gen one alike, the admitted value too, as nixpkgs refuses it
 # (`foreign-v2-check-override` holds the root's half). The host's option is folded again by the `either`'s own merge,

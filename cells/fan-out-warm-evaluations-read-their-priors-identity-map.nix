@@ -1,4 +1,4 @@
-# `fan-out-warm-evaluations-read-their-priors-identity-map` — den-hoag-xrh86 (b). Several warm evaluations
+# `fan-out-warm-evaluations-read-their-priors-identity-map`. Several warm evaluations
 # started from ONE prior over minted instances (`bobbin`s, each declaring `id_hash`) read that prior's
 # identity map off the prior, `warmDecision.priorIdentities`, walked once over its own tree, rather than
 # re-walking its instances per evaluation. The map is the prior's own identities by path; every sibling

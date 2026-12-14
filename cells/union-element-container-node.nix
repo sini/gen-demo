@@ -1,4 +1,4 @@
-# `union-element-container-node` — C134, den-hoag-native-container-walk-either-abort-4zvc9 (Unit 2).
+# `union-element-container-node` — C134.
 # A gen `attrsOf` whose element is a gen `either` over a nixpkgs `uniq` or `coercedTo` wrapper of a
 # gen submodule, in gen-merge's own `evalModuleTree`, gives nixpkgs' value for the same construction
 # over its own types, at a key holding a tree and at a sibling key holding a string. Each element

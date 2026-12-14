@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── rows 77/78 -- the intensional encoder's two throw-refusals (C56 `identity-regimes`,
-#    den-hoag-3f39; ADR-0034) ──
+#    ADR-0034) ──
 # Row 77: a registry's `revision` is REQUIRED and TOTAL -- two registries with one member set and
 # different builder bodies are indistinguishable to every builtin, so the declared revision is the
 # only term that separates them, and a registry without one is refused at construction rather than

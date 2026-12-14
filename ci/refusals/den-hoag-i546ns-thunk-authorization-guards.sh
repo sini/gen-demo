@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── rows 20/21 -- den-hoag-i546n's thunk-authorization guards (ADR-0023(c) site 3, ADR-0025 item 1).
+# ── rows 20/21 -- the thunk-authorization guards (ADR-0023(c) site 3, ADR-0025 item 1).
 # Both plant against `gen.lib.substrate.bind.crossing` and both mint their own identity: ADR-0016
 # §2.3.1 forbids `hashIdentity` in production, and gen-bind's own fixtures name the test-only stand-in
 # `_testHashIdentity` (`gen-bind/ci/tests/_crossing-fixtures.nix`), so the plant carries one by that

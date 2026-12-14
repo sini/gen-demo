@@ -1,4 +1,4 @@
-# `gate-candidate-cycle-off` — C7 under den-hoag-6s1t (iii). A cycle that exists ONLY through a
+# `gate-candidate-cycle-off` — C7. A cycle that exists ONLY through a
 # policy edge that resolved OFF must still be refused: the gate is static, so it ranges over every
 # declared candidate (head + relata, on or off), never over what one model happened to reach.
 #

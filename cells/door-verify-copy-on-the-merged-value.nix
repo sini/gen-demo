@@ -1,4 +1,4 @@
-# `door-verify-copy-on-the-merged-value` — a-door-reads-a-verify-copy-on-the-merged-value, den-hoag-5f99v (ADR-0025
+# `door-verify-copy-on-the-merged-value` — a-door-reads-a-verify-copy-on-the-merged-value (ADR-0025
 # item 1, ADR-0039). A nixpkgs record copied with gen's `verify` (`attrsOf int // { verify }`) and passed through
 # gen-merge's published `mkOptionType` reads that `verify` once, on the value its definitions merge to: a `verify`
 # that needs two members two modules define is served when both are defined, and refuses a merged value it rejects,

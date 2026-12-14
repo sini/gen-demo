@@ -1,5 +1,5 @@
 # `named-content-in-an-applied-body-is-one-node` — aspect-applied-named-content-nodes,
-# den-hoag-named-include-instance-bodies-sfkyy. `binding`, included by the static `border` and in the
+# `binding`, included by the static `border` and in the
 # applied bodies of `quilt` and `sash`, is the one node `graphFacts` publishes for `border`: `coverlet`,
 # reaching all three, receives it and `binding-inl` once, and `pillow` names the same id; the factory
 # `tape` in two applied bodies gives two classes, each its own content. Ids are asserted by their

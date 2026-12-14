@@ -1,4 +1,4 @@
-# `foreign-check-through-define-type` — a-foreign-check-through-define-type-is-enforced, den-hoag-zdp46 (ADR-0025
+# `foreign-check-through-define-type` — a-foreign-check-through-define-type-is-enforced (ADR-0025
 # item 1). A descriptor handed to gen-merge's published `types.defineType` stating nixpkgs' `check` beside gen's own
 # words (`admits`, `verify`, `mergeDefs`) keeps that check: a value only the check rejects is refused, declared once and
 # twice, in gen-merge's evaluation and in nixpkgs' own, and a value every stated predicate admits is served. Beside a

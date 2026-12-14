@@ -3,7 +3,7 @@
 # declaration off the live `config.schema.<k>` crossing and onto gen-schema's staged `evalSchema`
 # pass, where a parent travels as a NAME instead of being read out of the tree being declared. On a
 # plain module tree the kind entry desugars the same `inherits` onto the parent read off that tree
-# (den-hoag-8c8pr), so one declaration composes one kind on either tree.
+# so one declaration composes one kind on either tree.
 #
 # THREE ARMS, ONE COMPOSITION ATTRIBUTE APART, over the corpus's real instrument: gen-aspects'
 # own `schemaOption`, `mkInstanceRegistry`, and C17's `extraModules` inlet.

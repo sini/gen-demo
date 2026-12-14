@@ -1,4 +1,4 @@
-# `door-addcheck-over-a-rehomed-container` — a-check-through-the-door-is-stated-where-nixpkgs-reads-it, den-hoag-qb4hj
+# `door-addcheck-over-a-rehomed-container` — a-check-through-the-door-is-stated-where-nixpkgs-reads-it
 # (G6 group D). `mkOptionType` over nixpkgs `addCheck` of a nixpkgs `either` or `nullOr` holding a gen `submodule` is
 # re-homed as gen's own container, its check carried on the record. nixpkgs' `lib.evalModules` reads a v2 type's
 # `merge.v2` `headError`, never its `check`, so gen-merge served the rejected value there. The check now rides in

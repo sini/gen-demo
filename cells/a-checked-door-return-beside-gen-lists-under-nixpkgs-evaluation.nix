@@ -3,7 +3,7 @@
 # nixpkgs' `addCheck (listOf (enum [ "a" ]))` admitting lists shorter than two, then N − 1 gen `listOf (enum [ "b" ])`.
 # nixpkgs folds the declarations by asking each accumulated type's `typeMerge`, so from the third declaration on it asks a
 # met record, whose later join gen-merge asks of the root join and meets with the met record. `[ "a" ]` is served at every N,
-# as one declaration alone serves it. This cell is EXERCISE for that fold's cost, which the den-hoag-vhcac c3 build reads by
+# as one declaration alone serves it. This cell exercises that fold's cost, which is measured by
 # thunk counts; what the fold owes a value the wrapper's check rejects is not asserted here.
 {
   asserts,

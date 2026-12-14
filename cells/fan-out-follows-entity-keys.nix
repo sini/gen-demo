@@ -1,4 +1,4 @@
-# `fan-out-follows-entity-keys` — C186, den-hoag-htfv3 (D7), den-hoag-8g2rn (ruling 13). `flounce`
+# `fan-out-follows-entity-keys` — C186. `flounce`
 # reaches `fringe`, which fans out to one sibling per tassel its loom contains. The siblings are
 # delivered in the order of the tassels' IDENTIFIERS (`containment`'s attribute names), canonical
 # and never by identity or instance id, so renaming one tassel's identifier, its identity fixed,

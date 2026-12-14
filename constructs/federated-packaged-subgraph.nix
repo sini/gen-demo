@@ -79,7 +79,7 @@ let
   # `frayed` is deliberately never added to `federated`'s `sources` below — the dangling entry
   # it carries would refuse the WHOLE `originStamp` call gen-link performs per source, so
   # folding it into the shared mill/loom federation would collaterally break every other C11
-  # assertion that forces `federated` (den-hoag-lk06, mirroring the isolation gen-link's own
+  # assertion that forces `federated` (mirroring the isolation gen-link's own
   # fixture keeps for the identical reason). It links alone, below.
   frayed = mkSelvageRegistry [
     {
@@ -87,7 +87,7 @@ let
     }
   ];
 
-  # den-hoag-zxgan — the BARE-STRING counterpart to `frayed` above: a local includes entry naming a
+  # the BARE-STRING counterpart to `frayed` above: a local includes entry naming a
   # key absent from the registry, spelled as a bare identifier rather than an anonymous `{ }`. A bare
   # string is unconditionally a REFERENCE, never inline content, so it is refused by
   # the SAME `rewrite.originStamp` lookup, catchably — no new refusal code, one shape substituted for

@@ -8,7 +8,7 @@
 # any corpus: their own text records that no shipped Adapter reaches them.
 #
 # C24 — ADR-0023 (b)'s interim price, read by the consumer that pays it
-# (den-hoag-9ivu). Four arms, and the first two are a matched pair so neither can
+# — four arms, and the first two are a matched pair so neither can
 # pass for the wrong reason: the crossed payload is NOT all-plain at a position the
 # SUBSTRATE writes (`schema.thimble` carries gen-schema's own `__functor`), while a
 # position the substrate writes as data IS plain (`thimbles.pewter`) — a predicate
@@ -17,7 +17,7 @@
 # closure arrives EXECUTABLE — applying it inside this evaluation is the price's own
 # words ("a substrate closure executes in the target"), not an inference from a type.
 # RED (what this cell exists to catch): the interim ending unannounced. If site 5
-# ever narrows to provably-plain-data — ADR-0023 (c), den-hoag-i546n — the closure
+# ever narrows to provably-plain-data — ADR-0023 (c) — the closure
 # stops crossing and this cell reds, which is the corpus noticing that the declared
 # opt-out it records is no longer the system's behaviour.
 {

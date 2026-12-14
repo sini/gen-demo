@@ -1,4 +1,4 @@
-# `declaration-shadows-a-throwing-ancestor-default` — C178, den-hoag-gayc C1. `selvage` overrides
+# `declaration-shadows-a-throwing-ancestor-default` — C178. `selvage` overrides
 # `bolt`'s throwing `nap` default: under the declared key `group` and through `inherit'` the answer
 # is "brushed" and the default is never forced. The strict key (`groupBy`, computed from the answer)
 # forces it, and `weft`, which declares nothing, reaches it as its answer — both caught by `tryEval`,

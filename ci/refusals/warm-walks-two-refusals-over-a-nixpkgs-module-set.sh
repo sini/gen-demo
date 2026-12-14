@@ -1,6 +1,5 @@
 # shellcheck shell=bash
-# ── row 122 -- the warm walk's two refusals over a nixpkgs module set, BY NAME (C108,
-#    den-hoag-drxbc) ──
+# ── row 122 -- the warm walk's two refusals over a nixpkgs module set, BY NAME (C108) ──
 # C108's cell holds that each is caught; tryEval cannot read which throw it caught, so the name is
 # read here. A nixpkgs `deferredModuleWith` whose static modules declare `id_hash` places an instance
 # at its position and holds a module there: the walk refuses the read, naming the door and the

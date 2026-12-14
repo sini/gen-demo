@@ -1,4 +1,4 @@
-# ── a gen type with no nixpkgs twin STATES the base module args it refuses from a caller (den-hoag-58bib β) ──
+# ── a gen type with no nixpkgs twin STATES the base module args it refuses from a caller ──
 # gen-merge serves a caller's `config`, `options` and `prefix` as nixpkgs serves them (ADR-0039). A type of
 # gen's own that supplies one of them from its own evaluation states it with `refusingSubmodule`, and
 # gen-merge then refuses that key by name, on presence, wherever a caller's args join the type: its

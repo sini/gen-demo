@@ -1,4 +1,4 @@
-# `option-set-closure` — C17, and `den-hoag-9l26n`'s corpus arm in the same cell. The `thimbles`
+# `option-set-closure` — C17 and the identity-recompute regression. The `thimbles`
 # registry carries an `extraModules` option (`shirring`); the cell asserts the option really landed
 # AND that `thimbles.pewter.id_hash` is byte-identical to
 # `thimble:c6b1aff93c84869aa978d50dbf0ae654f79ce67ee2e6c7a1eb4e917f3864c025`, the stamp pinned
@@ -20,7 +20,7 @@
 # existed. Both halves are load-bearing: the equality alone passes for a registry that
 # dropped the caller's modules on the floor, which is a different library and a worse one.
 #
-# It also closes den-hoag-9l26n. `identityHashForKind` is the SOLE recompute path, and on
+# This also covers the incomplete-key regression. `identityHashForKind` is the SOLE recompute path, and on
 # a kind declared through gen-aspects' `schemaOption` — the shape this corpus uses, whose
 # declarations live in the module its `__functor` imports — it used to answer over `[ "name" ]` alone and disagree
 # with the stamp on every instance. Since the derivation reads the kind's own evaluation

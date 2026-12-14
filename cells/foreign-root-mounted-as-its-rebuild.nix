@@ -1,4 +1,4 @@
-# `foreign-root-mounted-as-its-rebuild` — C152, den-hoag-gijly and den-hoag-2lmky. A foreign option
+# `foreign-root-mounted-as-its-rebuild` — C152. A foreign option
 # type that states a module set (`getSubModules`) is mounted at the option root as nixpkgs'
 # `fixupOptionType` mounts it: as its `substSubModules` rebuild over the declaration's module set,
 # whose merge is the one served, judged before any read of the record. `heddle`, a hand-written

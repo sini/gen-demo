@@ -1,5 +1,5 @@
 # ── C109 — declared content addressed to a class with no terminal (ADR-0028; ADR-0025 item 1;
-# den-hoag-xtrxn). Deliberately OUTSIDE `config.gen.composed`, the way C74 is: its own invented node
+# a missing-terminal refusal). Deliberately OUTSIDE `config.gen.composed`, the way C74 is: its own invented node
 # and two invented classes over the REAL `genDelivery.realize`. `bobbinet` carries content in `crewel`
 # and in `sashiko`; the terminal set realizes `crewel` only. `sashiko`'s content is addressed to a
 # class nothing realizes, so it is refused by name rather than dropped — the content arm of the

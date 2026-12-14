@@ -1,4 +1,4 @@
-# ── forwarded-occurrence-reaches-a-nested-receiver (ADR-0028; gen-delivery `forward`, den-hoag-6md1q C5) ──
+# ── forwarded-occurrence-reaches-a-nested-receiver (ADR-0028; gen-delivery `forward`) ──
 # Deliberately OUTSIDE `config.gen.composed`, the way C74 is: invented nodes and classes over the REAL
 # `genDelivery.forward` and `genDelivery.realize`, `project → forward → realize`. The projections are written by hand
 # (a cell's modules and the instance each belongs to, `occurrenceIds`), as `forward`'s lower-level resolved input.

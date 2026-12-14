@@ -4,7 +4,7 @@
 # and `lint` collects that string as the engine imports it, where it used to drop it with no
 # finding.
 #
-# C43 — den-hoag-submodule-admits-path-string-uetyh: a nesting type admits
+# C43 — a nesting type admits
 # what nixpkgs admits as a module. A STRING naming a module file is the MODULE under
 # `either (submodule M) str`, as `lib.types.submodule`'s `path.check` reads it, where
 # the union used to answer the string; and `lint` collects that string as the

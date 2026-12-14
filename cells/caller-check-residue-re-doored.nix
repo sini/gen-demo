@@ -1,5 +1,5 @@
 # `caller-check-residue-re-doored` — a-caller-check-on-a-verify-copy-survives-the-door and
-# a-redeclared-container-of-a-foreign-submodule-keeps-a-caller-check, den-hoag-jyisy. A caller may lay a check on a
+# a-redeclared-container-of-a-foreign-submodule-keeps-a-caller-check. A caller may lay a check on a
 # `// { verify }` copy of a gen record before a published door completes it. The doors answer such a copy in their
 # `verify` arm, ahead of the arm that closes a caller's check: a copy the door re-completes was completed
 # from gen data closed over the earlier checks only, so its join (declared twice) dropped the laid check; a copy the door

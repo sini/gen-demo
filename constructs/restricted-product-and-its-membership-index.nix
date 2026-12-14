@@ -1,5 +1,5 @@
 # ── C59 — a restricted product and its materialized membership index (ADR-0012 clause 2;
-# gen-product, den-hoag-bksu). A needle × thread product restricted by one relation: the corpus's
+# gen-product). A needle × thread product restricted by one relation: the corpus's
 # first `restrict`. The restriction record the product publishes carries its own membership index,
 # which every point test (`cell`, `edges`) reads instead of re-deriving a key list per probe.
 { genGraph, genProduct }:

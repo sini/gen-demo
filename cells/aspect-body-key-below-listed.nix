@@ -1,4 +1,4 @@
-# `aspect-body-key-below-listed` — C111's price, den-hoag-661s2, CLOSED by den-hoag-nwshf. A key
+# `aspect-body-key-below-listed` — C111's price. A key
 # listed in `freeformKeys` opens an UNGATED subtree (gen-aspects' published meaning of the list), so
 # the closed vocabulary of `aspect-cnf.nix` holds at an aspect body's first level only. Below it,
 # gen-aspects' orphan-leaf refusal (on by default) answers instead: a misspelt `nixos` one level

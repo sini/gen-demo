@@ -1,4 +1,4 @@
-# `union-over-lazy-wrapper` — C130, den-hoag-native-container-walk-either-abort-4zvc9 (Unit 1). A gen
+# `union-over-lazy-wrapper` — C130. A gen
 # `either` over `lazyAttrsOf` of a nixpkgs `uniq` or `coercedTo` wrapper of a gen submodule, in
 # gen-merge's own `evalModuleTree`, gives nixpkgs' value for the same construction over its own types.
 # The union's walk mints a container node at the lazy position and the fold reads that node; the

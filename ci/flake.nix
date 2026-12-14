@@ -50,7 +50,7 @@
 
         # The corpus-specific half of the command surface. gen-harness supplies `ci`, `relock`,
         # `fmt` and `repl`; a consuming module adds what only it needs, which is the pattern the
-        # hub's own `ci/flake.nix` follows. The first three below are `den-hoag-g87v` term 2's
+        # hub's own `ci/flake.nix` follows. The first three below are the shared instrument's
         # contract — the two lock arms and the one built target — written where a shared instrument
         # can reach them instead of in a justfile nothing schedules. Term 2 names no relock: bumping
         # the hub pin is `relock gen`, the shipped command, and a local declaration of a name mkCi
@@ -66,7 +66,7 @@
                 pkgs.jq
               ];
               devshells.default.commands = [
-                # ★ BOTH ARMS RUN BOTH PLANES, and that is the whole of den-hoag-dq6mw. This
+                # ★ BOTH ARMS RUN BOTH PLANES — that is the whole contract here. This
                 # repository carries TWO check planes — the root flake's corpus cells (`cells/`) and
                 # `./ci`'s six harness cells — and `nix flake check` names only the one its argument
                 # points at. Driven at `b1843a5`, one tree one run: with the nix-unit pairing cell

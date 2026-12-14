@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 14 -- a node declared in BOTH registries, colliding in the delivery target view
-# (mirrors the corpus's `options.haberdashery`, `den-hoag-uedvp`) ──
+# (mirrors the corpus's `options.haberdashery`) ──
 #
 # `gen.nodeRegistryPath` names ONE attribute path because it names a delivery-target VIEW, so a
 # consumer with several registries declares their union as its own option. THE COLLISION RULE IS

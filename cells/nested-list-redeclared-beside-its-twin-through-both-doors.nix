@@ -7,7 +7,7 @@
 # The closing case: a partner whose inner list is nixpkgs' `addCheck` rejecting `[ 7 ]` keeps its check at depth, so
 # `{ k = [ [ 7 ] ]; }` is refused in every order and door while `{ k = [ [ 8 ] ]; }` is served.
 # This cell is EXERCISE for the cost, not its oracle: the per-option slope in N and in depth is read by thunk counts in the
-# den-hoag-vhcac-c1 build report, which a pure evaluation cannot take.
+# cost oracle, which a pure evaluation cannot run.
 {
   asserts,
   genMerge,

@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── row 71 -- den-hoag-fbyd3's relatum guard at gen-bind's crossing door. A crossing's relata are
+# ── row 71 -- the relatum guard at gen-bind's crossing door. A crossing's relata are
 # references (strings); a record in the target position -- a node record, say -- is refused as a
 # value, `relatum-not-reference`, blaming the caller, rather than minted over. The plant goes through
 # `link`, whose target reaches the mint via `nodeFor`, and carries the test-only `_testHashIdentity`

@@ -1,5 +1,5 @@
 # ── an applied sighting joins its static twin whatever its co-members are (gen-aspects + gen-delivery;
-# den-hoag-c4ucc arm (D), owner 2026-11-05; ADR-0034's constructor-less carve-out). One factory `cord`
+# arm (D), owner 2026-11-05; ADR-0034's constructor-less carve-out). One factory `cord`
 # makes `{ v = 2^53 + 1; }`, which gen-identity's mint takes, and `{ v = 2^53 as a float; }`, which it
 # refuses (ADR-0016 r4's excluded float domain); the two are `==`. The static `twine` includes both, so
 # they are one static class. `hitch`'s applied body fires the int: it joins `twine`'s class through the

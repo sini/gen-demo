@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 113 -- a misspelt option IN THE OPTIONS POSITION is refused by name, catchably, when the
-#    options are applied (den-hoag-7gp66 P2 cell G1; den-hoag-nvrl1; ADR-0025 item 1) ──
+#    options are applied (ADR-0025 item 1) ──
 # gen-graph's `pathsBetween` takes its options first, in one closed set (`maxDepth`). A typo
 # `maxdepth` on the accessor record would ride an open record and the walk would answer uncapped.
 # In the options position it is refused when `pathsBetween opts` is formed, before any record or

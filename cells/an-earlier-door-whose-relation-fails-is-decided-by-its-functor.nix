@@ -1,4 +1,4 @@
-# `an-earlier-door-whose-relation-fails-is-decided-by-its-functor` — den-hoag-puvkv (ADR-0039). One option is declared
+# `an-earlier-door-whose-relation-fails-is-decided-by-its-functor` (ADR-0039). One option is declared
 # by a nixpkgs `int` door (a `mkOptionType` named `int` over its own functor `int`) through gen-merge's door, and
 # after it by gen's `int`. The door's author `typeMerge` answers `null`, throws or aborts. nixpkgs never asks the
 # earlier declaration's relation, so its twin serves 4 in all three shapes. gen's fold step asked the earlier relation

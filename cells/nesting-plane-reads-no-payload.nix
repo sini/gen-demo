@@ -1,4 +1,4 @@
-# `nesting-plane-reads-no-payload` — C103, den-hoag-tn3qf (the nesting plane, under the 2026-09-25
+# `nesting-plane-reads-no-payload` — C103 (the nesting plane, under the 2026-09-25
 # ruling). A functor payload is what a type offers to MERGE on, never what it carries, and the
 # nesting plane now reads what a type carries from its carrying spellings alone. A nixpkgs `listOf`
 # over a gen submodule that states its element only in the top-level `elemType` spelling threads as

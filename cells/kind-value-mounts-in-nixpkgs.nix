@@ -1,4 +1,4 @@
-# `kind-value-mounts-in-nixpkgs` — den-hoag-r05lc and den-hoag-e5whp. A gen kind value is a module
+# `kind-value-mounts-in-nixpkgs`. A gen kind value is a module
 # (`__functor`), and a consumer mounts it in a nixpkgs `lib.evalModules` submodule. gen-merge's
 # collector keys (`__reservedKeys` on every importing kind entry def, `__keyEq` on a kind composing
 # a parent) ride on the RECORD of a functor module, which nixpkgs never collects, so each mount reads

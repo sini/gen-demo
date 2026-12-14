@@ -1,4 +1,4 @@
-# `foreign-check-beside-its-own-fold` — a-foreign-check-beside-a-records-own-fold-is-enforced, den-hoag-w68ud
+# `foreign-check-beside-its-own-fold` — a-foreign-check-beside-a-records-own-fold-is-enforced
 # (ADR-0025 item 1). A gen record stating nixpkgs' `check` beside its own `mergeDefs`, and no check witness (a caller's
 # record, raw or through `types.mkType`, alone or with an `admits` or a `verify` that admits every int), has the check
 # applied to each definition before its fold, as nixpkgs' `mergeDefinitions` applies a descriptor's: a value only the

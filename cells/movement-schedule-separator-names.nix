@@ -4,7 +4,7 @@
 # join rendered one key and refused the schedule. The same schedule with `-` is the control, ordered
 # on both sides.
 #
-# C49 -- den-hoag-qf55g. gen-view keys a cell by the JSON of its names, so two
+# C49. gen-view keys a cell by the JSON of its names, so two
 # units whose scope and channel names carry the separator no longer collide. Under
 # the old `/` join, `consumer`'s write `<grosgrain/hem, selvage>` and `producer`'s
 # read `<grosgrain, hem/selvage>` rendered one key, and the schedule was refused as

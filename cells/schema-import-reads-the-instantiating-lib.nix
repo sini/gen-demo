@@ -1,4 +1,4 @@
-# `schema-import-reads-the-instantiating-lib` — den-hoag-61r97 (owner-ruled S4). gen-merge's `lib` is an
+# `schema-import-reads-the-instantiating-lib` (owner-ruled S4). gen-merge's `lib` is an
 # instantiation parameter, as nixpkgs' `lib/modules.nix` is `{ lib }:`. Built with nixpkgs' lib, a module
 # of den's schema-import form, `{ lib, ... }:` declaring its options through `lib`, reads that lib at the
 # root, under `submodule`, under `attrsOf (submodule …)`, through an extension and when nixpkgs' own
@@ -18,7 +18,7 @@ let
   door = inputs.gen.lib.instantiate { inherit lib; };
   # The standalone entry's `src` seam, answered from this flake's lock: a hub lock path is the same
   # walk through the locked inputs, so no evaluation fetches (its default is an eval-time
-  # `builtins.fetchTarball`, which a GitHub 403 failed; den-hoag-7h4ev).
+  # `builtins.fetchTarball`, which failed with a GitHub 403).
   src = segs: (builtins.foldl' (i: s: i.inputs.${s}) inputs.gen segs).outPath;
   built = door.modules.merge;
   roster = door.roster;

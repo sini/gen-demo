@@ -1,5 +1,5 @@
 # `overridden-container-folds-by-its-own-merge` — an-overridden-container-folds-by-its-own-merge,
-# den-hoag-e12ro (ADR-0039, the serve half; ADR-0025 item 1). A nixpkgs `lazyAttrsOf` over a gen
+# (ADR-0039, the serve half; ADR-0025 item 1). A nixpkgs `lazyAttrsOf` over a gen
 # nested type, its `merge` overridden to swap two keys and its `substSubModules` forwarding the
 # override (so nixpkgs' own mount keeps it), reads the swapped value and a definition conditional on
 # the key the swap moves as the cell's own `lib.evalModules` reference does, where gen-merge re-homed

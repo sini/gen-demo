@@ -1,8 +1,8 @@
 # shellcheck shell=bash
 # ── row 112 -- two `mkAspectModule` declarations of `options.aspects` over one cnf are one
 #    construction, one module; over a genuinely differing cnf they are two, both declaring the
-#    container with its `default`, and refused by name (nixpkgs' `bothHave`; den-hoag-a0gc,
-#    den-hoag-xh14j K3; ADR-0008 one engine, ADR-0025 item 1) ──
+#    container with its `default`, and refused by name (nixpkgs' `bothHave`;
+#    ADR-0008 one engine, ADR-0025 item 1) ──
 # `mkAspectModule` is a keyed record: two of them over the SAME cnf are one construction, so the
 # container is declared once and the evaluation serves (this row's unplanted control). Over a cnf that
 # genuinely differs they are two constructions, both kept, and both declarations state the

@@ -6,11 +6,11 @@
 # sets no `providerPrefix`, so this corpus's origin is `[ ]` and the sugar's first segment `mill`
 # makes the reference foreign by construction. The population is stated because it IS one: four
 # declared positions accounted for exactly once each across the three relations — TWO checked
-# edges (den-hoag-zxgan: the by-value first position and the bare-string fourth resolve to the SAME
+# edges (the by-value first position and the bare-string fourth resolve to the SAME
 # node, `hemline/placket`, and the algebraic graph layer keeps a duplicate rather than deduping it —
 # `gen-scope/lib/graph.nix`'s own documented tolerance), one inline body, one foreign reference —
 # over ten vertices and four `declares` edges (C113's `interfacing` includes `selvage` and its own
-# inline content, a node since den-hoag-8hlo3), with the
+# inline content, which is a node), with the
 # totality control that a node declaring no
 # foreign reference is PRESENT with an empty list rather than absent. The declaration was
 # UNDECLARABLE before gen-aspects `3b6d41d`: the reference entered
@@ -39,7 +39,7 @@
 # `interfacing`'s second, function definition (`gen-modules/interfacing.nix`). Clause 3
 # below is a universal over a population of THREE edges across NINE vertices, and a run
 # that did not say so would be reporting a vacuous truth. Every figure here was read off
-# this corpus, not copied — `stitch/trim` is the guard leaf den-hoag-sezf's witness 2
+# this corpus, not copied — `stitch/trim` is the guard leaf that witnesses inline content
 # declares, and the totality control below covers it like any other node.
 {
   asserts,
@@ -89,7 +89,7 @@
     # neither clause above can pass by a position having been dropped.
     && builtins.length (builtins.head c16AspectGraph.edgeGraphs).graph.edges == 4
     && builtins.length c16AspectGraph.nodes == 10
-    # den-hoag-8hlo3: the fourth edge is `interfacing`'s to its own inline content, now a node
+    # the fourth edge is `interfacing`'s to its own inline content, now a node
     && builtins.any (
       e: e.from == "interfacing" && builtins.match "interfacing/includes/.*" e.to != null
     ) (builtins.head c16AspectGraph.edgeGraphs).graph.edges

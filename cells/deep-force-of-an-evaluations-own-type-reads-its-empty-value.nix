@@ -1,4 +1,4 @@
-# `deep-force-of-an-evaluations-own-type-reads-its-empty-value` — den-hoag-8qenh (OQ6 (c′), the C
+# `deep-force-of-an-evaluations-own-type-reads-its-empty-value` (the held-type
 # half). An evaluation's OWN type (`(evalModuleTree …).type`), a held type, deep-forces through its
 # empty value, which is that evaluation's on-demand `type` child: nixpkgs' `base.config`, the module
 # set over no definitions. Each row is read on gen-merge and on nixpkgs' `evalModules`, so the cell

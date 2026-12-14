@@ -1,4 +1,4 @@
-# `guard-carrier-priority-over-a-typed-position` — den-hoag-fjdnf (ADR-0029, ADR-0039 serve half). A plain
+# `guard-carrier-priority-over-a-typed-position` (ADR-0029, ADR-0039 serve half). A plain
 # definition beside a guard record puts a priority over a nested value holding an `includes` list, a typed
 # position. The typed half is folded when the carrier is built and keeps the priority that selected it, so
 # the priority ranges over the fired record's content as the module system ranges it: `mkForce` beats the

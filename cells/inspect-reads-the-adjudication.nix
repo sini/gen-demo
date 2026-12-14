@@ -1,4 +1,4 @@
-# `inspect-reads-the-adjudication` — C25, den-hoag-graph-viz-viy69 gate 3. The `adjudication` table is
+# `inspect-reads-the-adjudication` — C25. The `adjudication` table is
 # the model's own ADR-0020 record as one row: the stable-model criterion's outcome on the program as
 # constructed. C5's policy model is total, so its row is `admitted` and labelled `two-valued`, and
 # the IR's field is C5's record itself. The control: the corpus's declared half is handed a model

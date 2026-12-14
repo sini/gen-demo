@@ -1,4 +1,4 @@
-# `attrtag-tag-check` — an-attrtag-tags-check-is-enforced, den-hoag-8pjrq (owner-ruled 2026-10-10, P2 arm (F), M half).
+# `attrtag-tag-check` — an-attrtag-tags-check-is-enforced (owner-ruled 2026-10-10, P2 arm (F), M half).
 # A check on a nixpkgs `attrTag` TAG's type is enforced in gen's engine. gen's engine calls `attrTag`'s own merge
 # (`binOp` -> `mergeOptionDecls`) and its rebuild (`substSubModules`), which drop the tag's check. The cell covers
 # `np.addCheck` and an ad-hoc `// { check }` override over a nixpkgs `submodule`, and `np.addCheck` over a leaf.

@@ -1,4 +1,4 @@
-# `kind-entry-function-and-path-defs-land` — C171, den-hoag-ndwvn (ADR-0025 item 1). A kind entry def
+# `kind-entry-function-and-path-defs-land` — C171 (ADR-0025 item 1). A kind entry def
 # that is a function or a path is a module, as gen-schema's default branch and nixpkgs' submodule type
 # treat it, so its content lands on every aspect. Before, gen-aspects' `mkType` filtered the defs it
 # imports to attrsets and dropped the others: `config.schema.aspect = { ... }: { priority = 7; }` read

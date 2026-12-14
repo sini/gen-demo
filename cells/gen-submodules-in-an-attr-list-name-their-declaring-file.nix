@@ -1,4 +1,4 @@
-# `gen-submodules-in-an-attr-list-name-their-declaring-file` — den-hoag-j2ryo, the sibling of
+# `gen-submodules-in-an-attr-list-name-their-declaring-file`, the sibling of
 # `gen-nesting-types-name-their-declaring-file` under nixpkgs' `attrListOf`. A loom declared in `heddle.nix` states a
 # `bolts` option of nixpkgs' `attrListOf` over gen's `submodule`, whose module states no `_file` and reads its own
 # `options` argument (`seen = options.warp.declarations`). An entry's `seen`, read through gen-merge's engine, must

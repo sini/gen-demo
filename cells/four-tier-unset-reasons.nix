@@ -1,4 +1,4 @@
-# `four-tier-unset-reasons` — C114, den-hoag-zakjg U4 (ADR-0029, "nothing vanishes silently"). One
+# `four-tier-unset-reasons` — C114 (ADR-0029, "nothing vanishes silently"). One
 # record per reason gen-merge's `bandedLeaves` (U1) gives for moving nothing, each read from a REAL
 # evaluation of the root and each carried into `joinedTrace`'s `unset` half while the environment's
 # `T` moves and the receiver reads it:

@@ -13,7 +13,7 @@
 # CLASS, rc 1 and `is not of type `submodule'`, not its line (the file label is not pinned): nixpkgs'
 # twin (`addCheck` over `submodule`) does not refuse this value at all, gen's refusal names the base type
 # in nixpkgs' own form (since gen-merge 4666f1e), and the refinement's own message is
-# tracked as den-hoag-pu0cm.
+# an open follow-up.
 row_refined_option_declared_over_two_joining_bases_keeps_both='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;
   genSchema = gen.lib.substrate.schema;

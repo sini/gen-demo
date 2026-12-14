@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── rows 79/80 -- an ad-hoc `check` override of a nixpkgs v2 type (mirrors C61's
-#    `foreign-v2-check-override`, den-hoag-v2-check-override-accepted-ku5dt) ──
+#    `foreign-v2-check-override`) ──
 # Row 79: nixpkgs refuses a v2 type whose `check` is replaced by `//` (its merge computes the verdict
 # from the check it shipped), and gen-merge used to accept it. Row 80: on a submodule-bearing v2 type
 # nixpkgs erases the override without a word when it rebuilds the type; gen-merge enforces it as a

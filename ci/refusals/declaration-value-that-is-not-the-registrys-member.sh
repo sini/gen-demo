@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 107 -- a declaration value that is not the registry's member is refused BY NAME, catchably,
-#    at gen-schema's `declarationOf` (den-hoag-a4158; den-hoag-2zjg1 arm (B); ADR-0025 item 1) ──
+#    at gen-schema's `declarationOf` (arm (B); ADR-0025 item 1) ──
 # A value handed to `declarationOf` resolves to the registry's entry only if it IS that entry: it
 # carries the member's stamp and the member's identity-key values. The key-override idiom
 # `gilt // { finish = "tarnished"; }` keeps the stamp while the key moves, and was admitted and

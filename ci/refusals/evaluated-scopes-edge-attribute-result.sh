@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 56 -- an evaluated scope's edge attribute result is refused BY NAME where the calculus reads it
-#    (gen-graph vq94z, carried to gen-scope's `resolve` by den-hoag-gayc; ADR-0025 item 1: a
+#    (gen-graph vq94z, carried to gen-scope's `resolve`; ADR-0025 item 1: a
 #    caller-supplied function owes a door per failure mode) ──
 # An edge attribute `edges-l` is a caller function, and the walk receives a value it did not build.
 # The commonest forgery hands back EDGES `{ label; target; }` where node ids are owed (the labelled

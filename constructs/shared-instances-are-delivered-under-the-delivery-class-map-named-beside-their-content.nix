@@ -1,4 +1,4 @@
-# ── C186 — shared instances under the delivery-class map (den-hoag-htfv3 U4; ADR-0010 §4(a), ADR-0028).
+# ── C186 — shared instances under the delivery-class map (ADR-0010 §4(a), ADR-0028).
 # C118's nodes, map and terminals, now with parametric content: `tuck` reads `bolt`, one per loom,
 # and its include names that loom's own pleat; `hem` reads `weave`, one binding per pin, so `godet`
 # and `jabot` (pin `batiste`) reach ONE `hem` vertex. gen-aspects' `instancesFor` mints, gen-delivery's

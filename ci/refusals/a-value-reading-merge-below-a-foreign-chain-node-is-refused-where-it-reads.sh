@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── a value-reading merge below a foreign chain node is refused where it reads (den-hoag-lif3n;
+# ── a value-reading merge below a foreign chain node is refused where it reads (
 #    mirrors `cells/foreign-chain-nested-keyed.nix`'s `valueSwapped` chain; ADR-0025 item 1) ──
 # On `uniq (lazyAttrsOf (attrsOf <gen attrsOf sub>))`, a stock-named `lazyAttrsOf` whose merge swaps
 # `foo` and `bar` unless `baz`'s value is 3 places as the definitions' sites lead it (a site record

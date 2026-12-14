@@ -1,6 +1,6 @@
 # `aspect-closed-formal-narrowed` — C116. A parametric aspect declared in the corpus's own grammar
 # and fired at a context that carries more coords than it reads (`bobbin` beside `thimble`). `tuck` is
-# a first-order guard (den-hoag-lwbb1 stage 2b: a context closure crosses the gen-rules door, so the
+# a first-order guard (a context closure crosses the gen-rules door, so the
 # aspect is `guard (pred.has "thimble") { … readCtx … }`): it reads only `thimble`, so the extra coord
 # never reaches it. Before the context door narrowed, the closure form of this application aborted
 # `called with unexpected argument 'bobbin'`, which `tryEval` does not contain. The control is the

@@ -1,4 +1,4 @@
-# `reachable-answers-in-first-reach-order` — C187, den-hoag-4or0a U0 (ADR-0024). gen-scope's
+# `reachable-answers-in-first-reach-order` — C187 (ADR-0024). gen-scope's
 # `resolve` in mode `reachable` answers in FIRST-REACH order: breadth-first over ⟨node, state⟩, each
 # node once, at its first nullable visit, its edges in the order the node declares them. `spool`
 # tacks `weft` then `bobbin`, and `weft` tacks `awl`, so `tacks*` from `spool` reaches

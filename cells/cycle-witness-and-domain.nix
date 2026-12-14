@@ -4,8 +4,6 @@
 # shorter `seam → hem`. `tag` is cyclic by its self-loop alone; `cuff` lies on no cycle. And an edge
 # to `selvedge`, which is not a node, is refused by name by `cycles`, `cyclePaths` and the partition
 # door `condensation` alike.
-#
-# C52 -- den-hoag-90k1b.
 {
   asserts,
   genGraph,

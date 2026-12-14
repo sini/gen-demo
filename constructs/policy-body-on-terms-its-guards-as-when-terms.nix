@@ -1,4 +1,4 @@
-# ── C140 — a policy body on terms, and a guard written as a `when` term (den-hoag-lwbb1 unit 3;
+# ── C140 — a policy body on terms, and a guard written as a `when` term (
 # ADR-0008, ADR-0020, fuci G1). C105's guards, written as condition terms on the declaration, lower to
 # the same `pos`/`neg` literals and the well-founded engine reads them exactly as it reads the
 # literals written out: a membership guard is solved, never resolved at a context. Beside it, a policy

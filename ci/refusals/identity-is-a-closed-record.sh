@@ -1,7 +1,7 @@
 # shellcheck shell=bash
 # ── row 108 -- `_identity` is a closed record: a key other than `keys` is refused BY NAME, and a
 #    module-shaped definition is refused at the leaf's domain, both catchably, at gen-schema's
-#    `mkIdentityModule` (den-hoag-xzchx arm 4; ADR-0025 item 1) ──
+#    `mkIdentityModule` (ADR-0025 item 1) ──
 # `_identity` is one `lazyAttrsOf (listOf str)` leaf whose `apply` closes it to `keys`, not a
 # nested submodule. A misspelt key refuses naming itself, under `mkIf false` too (an `attrsOf` fold
 # would drop that key before `apply` saw it); a function definition is outside the leaf's domain.

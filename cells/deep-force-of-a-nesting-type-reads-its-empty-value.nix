@@ -1,4 +1,4 @@
-# `deep-force-of-a-nesting-type-reads-its-empty-value` — den-hoag-8qenh (ruling 5, the B half). A
+# `deep-force-of-a-nesting-type-reads-its-empty-value`. A
 # FREE-STANDING `submodule`, one no gen evaluation holds, deep-forces through its empty value, which
 # is the bridge's one root evaluation: nixpkgs' `base.config`, the module set over no definitions.
 # Each row names its subject and is read on gen-merge and on nixpkgs' `submoduleWith`, so the cell

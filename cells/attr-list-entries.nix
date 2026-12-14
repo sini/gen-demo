@@ -1,5 +1,5 @@
 # `attr-list-entries` — attr-list-entries-over-a-gen-element-each-read-their-own-tree,
-# den-hoag-lif3n (ADR-0039, the serve half). nixpkgs' `attrListOf` folds every definition's entry
+# (ADR-0039, the serve half). nixpkgs' `attrListOf` folds every definition's entry
 # at one loc. Over a gen submodule, a gen union over it and a gen tree container over it, each entry
 # is keyed at its own position of the one evaluation and reads its own tree, in nixpkgs' order,
 # where every entry read the last one's. Red if the entries are keyed by their loc alone.

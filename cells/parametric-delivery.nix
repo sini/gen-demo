@@ -1,4 +1,4 @@
-# `parametric-delivery` — C181, den-hoag-wpn8c (ADR-0010 §4(a); van Antwerpen 2018 §2.5). A node
+# `parametric-delivery` — C181 (ADR-0010 §4(a); van Antwerpen 2018 §2.5). A node
 # receives a reached parametric aspect's content through its instances: gen-aspects' `instancesFor`
 # mints them, and gen-delivery's `project` reads the relation (`instances`) and never mints.
 #

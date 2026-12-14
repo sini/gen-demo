@@ -1,18 +1,18 @@
-# `kind-mark-regime-tags` — C64, den-hoag-markof-partial-preimage-znfjq ((c+), ADR-0034). A kind's
+# `kind-mark-regime-tags` — C64 ((c+), ADR-0034). A kind's
 # mark is minted over each field's REGIME TAG: a minted field type's digest, anything else the
 # sealed marker. Two `selvage` kinds differing only in a refinement PREDICATE (a caller lambda,
 # sealed; the message, inert content, held equal) mint one mark, and `kindEq` refuses the pair BY NAME rather than calling them one kind;
 # two differing only in a MINTED field type (`int` against `str`) mint apart and `kindEq` decides
 # them. Two differing only in a default are refused BY NAME at the default's `open.*` path (an
 # option's other attributes enter the mark by path as sealed components, never forced:
-# den-hoag-egei0), as are two separate constructions of one such declaration, while one
+# only the paths enter the mark), as are two separate constructions of one such declaration, while one
 # such kind value is one kind with itself; two whose default, written in a
 # function module pulled in through `require`, reads an instance's `name` are refused BY NAME at
 # `modules`. A predicate built from a REGISTERED constructor (`between`) is a term, not a lambda: it is
 # COMPARED by its declared subject and never minted, so two `selvage` kinds differing only in its
 # bounds share a mark and `kindEq` decides them `false` with no refusal. Before (c+) every pair minted one mark and nothing
 # refused. The refusal's wording is `refusals` row 82. A field typed by two constructions of one
-# check-only `mkOptionType` whose `description` carries a back-edge is refused by name (den-hoag-6b5ia:
+# check-only `mkOptionType` whose `description` carries a back-edge is refused by name (
 # the sealed type is compared closures-first; before, `==` walked the cyclic records until the
 # evaluator overflowed), and one construction shared by both kinds is one kind.
 {

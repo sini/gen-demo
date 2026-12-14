@@ -1,4 +1,4 @@
-# `foreign-verify-through-mk-option-type` — a-foreign-verify-through-mk-option-type-is-enforced, den-hoag-xj4tw
+# `foreign-verify-through-mk-option-type` — a-foreign-verify-through-mk-option-type-is-enforced
 # (ADR-0025 item 1, ADR-0039). A nixpkgs record copied with gen's `verify` (`np.int // { verify }`, a keyed nixpkgs
 # `submodule`, a `nullOr` of one) and passed through gen-merge's published `mkOptionType` keeps that `verify`: a value
 # only the `verify` rejects is refused, declared once, twice, and after its uncopied base, in gen-merge's evaluation

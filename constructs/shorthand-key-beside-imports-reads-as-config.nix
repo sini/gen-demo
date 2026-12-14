@@ -1,6 +1,6 @@
 # ── C92 — A SHORTHAND KEY BESIDE `imports` ALONE READS AS CONFIG, MATCHING ITS EXPLICIT-`config` TWIN ──
 # (G7). gen-merge's published `moduleSyntax.structuring` is narrowed to `config`/`options`
-# (den-hoag-s7826's five-marker restatement retired), so a kind declared `{ imports = [ weftModule ];
+# (the five-marker restatement is retired), so a kind declared `{ imports = [ weftModule ];
 # weft = "twill"; }` no longer has `imports` alone structuring it, and `weft` is read as a shorthand
 # CONFIG definition of the option `weftModule` brings in — not an unrecognised declaration key.
 #

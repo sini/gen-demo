@@ -104,7 +104,7 @@ in
   # `selectNodes`, so the projection took that function's default — `v: v.hosts or { }` — and a
   # registry under any other name projected EMPTY: no error, no output, an empty
   # `nixosConfigurations`. The hub now takes the attribute path from the consumer through
-  # `gen.nodeRegistryPath` (ADR-0035, `den-hoag-hub-hardcodes-hosts-mxpd5`), so no word here is
+  # `gen.nodeRegistryPath` (ADR-0035), so no word here is
   # imposed. Both registries are the plural of their own kind; `flake.nix` names the first one to
   # the hub, and C6 names the second to `gen-delivery` directly.
   # ── C17 — AN OPTION CONTRIBUTED ON THE INSTANCE SIDE, AND THE IDENTITY THAT DOES NOT MOVE ──
@@ -135,7 +135,7 @@ in
   options.notches = genSchema.mkInstanceRegistry { } schema.notch;
   options.darts = genSchema.mkInstanceRegistry { } schema.dart;
 
-  # ── THE DELIVERY TARGET VIEW (`den-hoag-uedvp`) ──
+  # ── THE DELIVERY TARGET VIEW ──
   # `gen.nodeRegistryPath` names ONE attribute path, and that cardinality is the ruling, not a
   # limitation: a consumer has as many REGISTRIES as it declares kinds, while the delivery TARGET SET
   # is one. So the corpus declares the union of its two registries as its own option and names THAT
@@ -239,7 +239,7 @@ in
     # witnesses the declaration reached the submodule even though the value carries no content.
     aspects.stitch.gusset = null;
 
-    # den-hoag-sezf's corpus declaration (ADR-0018) — witness 1 half. `binding` is an UNDECLARED
+    # The corpus declaration (ADR-0018) — one half of witness 1. `binding` is an UNDECLARED
     # freeform key (absent from `aspect-cnf.nix`'s `keySemantics`), so it falls through to the
     # plain-value merge path Arm A fixes. The SECOND definition lives in
     # `gen-modules/multidef-witness.nix`, a separate file `import-tree` loads as its own module —

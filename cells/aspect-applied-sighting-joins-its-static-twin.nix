@@ -1,5 +1,5 @@
 # `an-applied-sighting-joins-its-static-twin-whatever-its-co-members` — aspect-applied-sighting-joins-
-# its-static-twin, den-hoag-c4ucc arm (D). `twine`'s two `cord` members (the int the mint takes and the
+# its-static-twin. `twine`'s two `cord` members (the int the mint takes and the
 # `==` float it refuses) are one static class; `mooring`, reaching `twine` and `hitch`'s applied int,
 # receives that one `cord` id and no content-keyed one; `davit`'s applied float is keyed within its own
 # instance, under `cord`'s key, never the static id. Ids are asserted by their structure (the `name`

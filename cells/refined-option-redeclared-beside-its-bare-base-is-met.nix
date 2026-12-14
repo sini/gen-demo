@@ -12,8 +12,8 @@
 #  - `npEnum`: `refined (nixpkgs enum [a b]) [≠a]` beside the nixpkgs `enum [a b]`, in gen's engine, both orders, and in
 #    nixpkgs' engine with the bare base declared first (the refined relation decides). With the refined type first,
 #    nixpkgs' engine asks the nixpkgs enum's own `typeMerge`, which refuses on the name: that order is nixpkgs' code
-#    (den-hoag-phi48), not this cell's.
-# Red where any accepted value is refused (each form refused outright before den-hoag-pbble) or any rejected value is
+#    for the enum, not this cell's.
+# Red where any accepted value is refused (both forms were initially refused outright) or any rejected value is
 # served.
 {
   asserts,

@@ -1,4 +1,4 @@
-# `stock-container-over-tree` — C106, den-hoag-4ifgb M0. nixpkgs' `listOf` over a gen nesting tree
+# `stock-container-over-tree` — C106. nixpkgs' `listOf` over a gen nesting tree
 # (another `evalModuleTree` call's `.type`) is re-homed as gen's own `listOf` and serves its
 # elements, as nixpkgs over its own types does. It used to refuse with the tree's tombstone
 # ("`moduleTree' is not an option type and does not answer `check'"): judging whether the record's

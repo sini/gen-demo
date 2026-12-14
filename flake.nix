@@ -7,7 +7,7 @@
     gen.url = "github:sini/gen";
 
     # ★ THE SIBLING `gen-bind` INPUT C22 CARRIED IS GONE, AND ITS OWN DROP CONDITION IS WHY. It
-    # existed because the hub's `gen-bind` pin sat behind den-hoag-gcr8x's extent peer-read shape,
+    # existed because the hub's `gen-bind` pin was behind the extent peer-read shape,
     # and it said to drop it "once the hub's own `gen-bind` pin reaches or passes gcr8x's landed
     # sha". Measured BY NODE PATH at the drop, and a
     # clone's HEAD is not a source: `27860c87…` reads identically in the hub's own lock at the
@@ -64,7 +64,7 @@
         genMerge = inputs.gen.lib.modules.merge;
         # gen-rules, the one closure door (C142), at the `framework` bucket like gen-program.
         genRules = inputs.gen.lib.framework.rules;
-        # gen-settings, at the `framework` bucket like gen-rules (den-hoag-7gp66 P2 L5's cell).
+        # gen-settings, at the `framework` bucket like gen-rules.
         genSettings = inputs.gen.lib.framework.settings;
       in
       {
@@ -189,7 +189,7 @@
               name: file: callWith (corpus // { asserts = asserts name; }) "cells/${name}.nix" (import file)
             ) (nixFilesIn ./cells);
 
-            # den-hoag-nv8fd — a construct is its NAME, and its facts are one file, `index/<name>.nix`
+            # a construct is its NAME, and its facts are one file, `index/<name>.nix`
             # (`{ title; what; }`), checked against the constructs the cells THEMSELVES attribute
             # (each cell file's `construct`), plus the one construct with no check cell (the planted
             # refusals). There is no committed table and no number to choose: two units adding a
@@ -200,7 +200,7 @@
             # A construct and a refusal row are cited by NAME only: no id table maps a number or a
             # former name onto one, so `legacy-ids.nix` existing is a problem here.
             #
-            # den-hoag-v4cpr — the comparing runs at EVAL time rather than in a `runCommand` shell
+            # the comparing runs at EVAL time rather than in a `runCommand` shell
             # script: a script's `exit 1` is invisible to `nix flake check --no-build`. Only the
             # SUCCESS path builds a derivation, to keep the report.
             indexEntries = lib.mapAttrs (_: file: import file) (nixFilesIn ./index);

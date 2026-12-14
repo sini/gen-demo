@@ -22,7 +22,7 @@
           inherit expression;
         };
       # A word `tacks^k` is accepted iff the calculus reaches `c<k>` on a `tacks` chain from `c0`:
-      # the derivative is gen-scope's to step (den-hoag-gayc D14), so the cell reads it through
+      # the derivative is gen-scope's to step, so the cell reads it through
       # `resolve` rather than stepping the admission by hand.
       chainOf =
         n:

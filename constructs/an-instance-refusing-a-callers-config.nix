@@ -1,4 +1,4 @@
-# ── a gen-schema instance refuses a caller's `config` at its `withArgs` (den-hoag-58bib β) ──
+# ── a gen-schema instance refuses a caller's `config` at its `withArgs` ──
 # An instance's own modules read `config` to bind the kind argument and the identity, so gen-schema's
 # instance type states `config`, `options` and `prefix` as base module args it refuses from a caller. A
 # caller's `config` through the type's `withArgs`, which gen-schema's own `specialArgs` door does not see,

@@ -30,7 +30,7 @@
   genValues,
 }:
 let
-  # den-hoag-8hlo3: `interfacing`'s function definition (`gen-modules/interfacing.nix`) is inline content,
+  # `interfacing`'s function definition (`gen-modules/interfacing.nix`) is inline content,
   # so it is a node of its own, `interfacing/includes/<address>`, its parent `interfacing`. Its address
   # starts with its path module's anchor, the corpus source's store path, so it is read by structure:
   # one such node, its anchor naming the module file, then the option path.
@@ -55,7 +55,7 @@ in
   check = asserts (
     # O1/O2 — the facts are a GRAPH, and they assemble; containment survives.
     #
-    # ★ `stitch/trim` IS A NODE, AND ITS PRESENCE IS den-hoag-sezf's WITNESS 2 READ
+    # ★ `stitch/trim` IS A NODE, AND ITS PRESENCE WITNESSES INLINE CONTENT
     # STRUCTURALLY. `aspects.stitch.trim` is a guard record, and gen-aspects' walk
     # admits a guard leaf as a node. Pre-fix the two cross-module definitions merged
     # to a raw `{ _type = "merge"; contents = …; }` marker, which carries no
@@ -160,7 +160,7 @@ in
         declares = [ ];
         members = [ "stitch" ];
       }
-    # den-hoag-zxgan: `bartack.includes`' fourth position is a bare string naming the same target as
+    # `bartack.includes`' fourth position is a bare string naming the same target as
     # the first (by-value) position, so `declares` carries the edge TWICE — `edgeIndex`'s own `map`
     # (gen-scope's `build-nodes.nix`) has no dedup step, matching the algebraic graph layer's
     # documented duplicate tolerance (`gen-scope/lib/graph.nix`). `aspect-bartack-barestring-edge.nix`

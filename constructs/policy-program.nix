@@ -56,7 +56,7 @@ let
   };
   # THE CANDIDATES — what each conditional head's declaration names, read before solving and
   # whether or not the head resolves on. C7's gate relation carries these (ADR-0008 §3's "complete
-  # at registration" over every declared production; den-hoag-6s1t (iii)). The reached values below
+  # at registration" over every declared production; the static candidate graph may over-approximate). The reached values below
   # are the SAME records gated on the model, so the reached structure is a subset of the candidates
   # by construction.
   #

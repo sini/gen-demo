@@ -1,4 +1,4 @@
-# `a-held-record-copied-with-its-check-replaced-holds-nothing` — den-hoag-redeclaration-beside-foreign-slope-vhcac (c4).
+# `a-held-record-copied-with-its-check-replaced-holds-nothing`.
 # `x` and `y` each declare `listOf int` beside a nixpkgs `listOf`, and declared together their element is a held record
 # `z` that states it holds `x`'s element `px`. Declared together, `[ 0 ]` is refused on both engines (`x` refuses it).
 # A `//` copy of `z` with its check replaced is not the record that statement was made for, so `px` beside it still

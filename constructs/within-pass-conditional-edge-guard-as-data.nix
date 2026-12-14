@@ -1,4 +1,4 @@
-# ── C105 — a within-pass conditional edge is a rule over a FIXED Herbrand base (den-hoag-fuci, 0010 §4(b)) ──
+# ── C105 — a within-pass conditional edge is a rule over a FIXED Herbrand base (0010 §4(b)) ──
 #
 # Every conditional edge below has a known head; only its existence is conditional, so the pass's
 # atoms are fixed before it is solved and the well-founded model decides it outright (ADR-0020). The
@@ -9,7 +9,7 @@
 #   · an exclude settled by an unconditional excluder: `bias` unpicks `hem`, so `placket` is out;
 #   · a two-guard chain: `collar`'s guard reads `cuff`, which enters only through `interfacing`.
 # Every "-held" atom is present-and-not-excluded, the exclude conjunct written as a `neg` literal
-# (v1's `hasAspect` shape, kept so an unmodified module's meaning survives — den-hoag-bme8i).
+# (v1's `hasAspect` shape, kept so an unmodified module's meaning survives).
 # `cycle` adds one exclude cycle with no negation written by the author at the guard: `dart` enters
 # when `welt` is held, and `dart` unpicks `welt`. It has no stable model: `dart` reads `U`, the
 # adjudication is `refused`, and the three settled shapes beside it keep their answers unspread.

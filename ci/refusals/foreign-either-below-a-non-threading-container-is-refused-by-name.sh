@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── a foreign `either` below a non-threading container is refused by name (den-hoag-p06j3; mirrors
+# ── a foreign `either` below a non-threading container is refused by name (mirrors
 #    `cells/foreign-either-below-a-non-threading-container.nix`; ADR-0039, ADR-0025 item 1) ──
 # nixpkgs serves `coercedTo int f (either <gen submodule> str)`; gen-merge refuses it by name, the
 # container "cannot thread the evaluation to that nested tree": an open defect (the parity-defect rule),

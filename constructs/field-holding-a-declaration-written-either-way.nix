@@ -6,7 +6,7 @@
 # Two NEW kinds in a fresh `evalSchema`, so no stamp pinned elsewhere in this corpus moves: `aglet`
 # is the target, and `lacet` references it once through `tip` (`declarationOf "aglet"`) and as a
 # set through `spares` (`setOf (declarationOf "aglet")`) and as a set keyed by name through `cords`
-# (`attrsOf (declarationOf "aglet")`, den-hoag-4tgvb). `c87Lacets.byName` names its targets by
+# (`attrsOf (declarationOf "aglet")`). `c87Lacets.byName` names its targets by
 # identifier, with a duplicate in the set and one `cords` key written as the declaration itself;
 # `c87Lacets.byValue` hands over the declaration values.
 #

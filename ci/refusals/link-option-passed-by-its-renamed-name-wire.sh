@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 164 -- `link`'s option passed by its renamed name `wire` is refused BY NAME, catchably
-#    (den-hoag-7gp66 P3 L6, row 19, rule F; no alias under den-hoag-ufv7b R1 arm A) ──
+#    (the renamed option uses the wire name without an alias) ──
 # gen-link's `link { edges ? {}; } sources` was `link { wire ? {}; } sources`. A field is carried
 # nowhere once renamed, so the old name meets the closed options door like any unknown option: it
 # is refused when `link opts` is formed, naming the door, the field and the accepted set. The

@@ -1,4 +1,4 @@
-# `aspect-twin-kinds-one-mktype` — C115, den-hoag-1fo91 (ADR-0034). Two gen-aspects schemas, each
+# `aspect-twin-kinds-one-mktype` — C115 (ADR-0034). Two gen-aspects schemas, each
 # built by its own `mkAspectSchema` call over the corpus cnf (`aspect-cnf.nix`), each declare an
 # `aspect` kind, and both kinds are constructed over gen-aspects' ONE shared `mkType`. `kindEq`
 # admits them as one kind. Upstream Nix and Determinate used to refuse the pair, naming the sealed

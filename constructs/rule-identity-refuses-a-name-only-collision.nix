@@ -1,5 +1,5 @@
 # ── C27 — gen-dispatch's rule-identity keying refuses a collision (ADR-0034,
-# den-hoag-t6iy2). Two intensional functions sharing one program-point NAME
+# the functions are intensional). Two intensional functions sharing one program-point NAME
 # (`notchGuard`, bound twice below, each closing over a different tag) used to derive
 # the SAME override handle from that name and collapse to one `overridden` entry, so
 # overriding either one silently replaced whichever the substrate happened to see

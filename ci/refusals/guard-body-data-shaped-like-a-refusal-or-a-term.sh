@@ -1,7 +1,7 @@
 # shellcheck shell=bash
 # ── guard-body-data-shaped-like-a-refusal-or-a-term -- a guard body record that spells `__bodyTerm` by
 #    hand, or a `//` over a constructed term, is refused BY NAME, `term-not-constructed`, naming its
-#    former (den-hoag-s1ua7 / den-hoag-3nr2o) ──
+#    former ──
 # A term is a record a former built, and it carries the former's mint. The hand-spelled record fired as
 # the term it imitates, or aborted past `tryEval` when its identity was demanded. The unplanted arm
 # fires a body built by the formers and asserts its STDOUT VALUE, so a guard that refused every body

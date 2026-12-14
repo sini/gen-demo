@@ -66,7 +66,7 @@ let
     # "a nested aspect or a guard leaf is a node, class content is not" — and a guard record
     # carries neither `key` nor `description`, only `{ __guard; fragments; meta; name; }`. So
     # `inherit (v) key description` was total only while this corpus declared no guard at an
-    # aspect key; `aspects.stitch.trim` (den-hoag-sezf's witness 2) made it abort
+    # aspect key; `aspects.stitch.trim` (the inline-content witness) made it abort
     # `attribute 'description' missing`. The walk id is the right name to fall back to and not
     # merely an available one: `facts.nix` rules the node id the origin-qualified WALK POSITION
     # and deliberately NOT `identity.key`, because a guard record's minted key is its

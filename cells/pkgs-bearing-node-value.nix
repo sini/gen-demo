@@ -7,7 +7,7 @@
 #
 # The corpus brings the reference scheduler's five lines, as C66 does.
 #
-# C72 -- den-hoag-tssb2. Live control: the same chain over plain values carries a real hash, so
+# C72. Live control: the same chain over plain values carries a real hash, so
 # the null is the fallback firing and not a hash the plane never took.
 {
   asserts,

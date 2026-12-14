@@ -1,5 +1,5 @@
 # ── C74 — an addressed class crossing (ADR-0028; gen-delivery's class-addressed inlet,
-# den-hoag-9vkq). Deliberately OUTSIDE `config.gen.composed`, the way C22 is: its own invented
+# which selects by class). Deliberately OUTSIDE `config.gen.composed`, the way C22 is: its own invented
 # nodes and three invented classes over the REAL `genDelivery.realize`. `picot` carries content in
 # all three classes, `ruche` in `quilting` only. A consumer adapter carries `picot`'s own `quilting`
 # content into `smocking`, and the crossing is ADDRESSED `smocking.picot` — the output's own

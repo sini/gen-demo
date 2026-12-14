@@ -8,7 +8,7 @@
 #
 # The corpus brings the reference scheduler's five lines, as C66 does.
 #
-# C124 -- den-hoag-x67vn. Live control: the producer's trace hash is a string, so the record was
+# C124. Live control: the producer's trace hash is a string, so the record was
 # hashed and not sent always-dirty; a null hash would also reach the cold answer and decide nothing.
 {
   asserts,

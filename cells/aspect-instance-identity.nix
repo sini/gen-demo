@@ -1,9 +1,9 @@
-# `aspect-instance-identity` — C136, den-hoag-0cmbt (U6). A parametric aspect applied at a scope is a
+# `aspect-instance-identity` — C136. A parametric aspect applied at a scope is a
 # node of its own, the instance, identified by its declaration and the identities that supplied what it
 # receives (gen-aspects `instanceOf`), and `instancesFor` is the relation of those nodes: one vertex
 # per instance, edges from the scopes that reach it, and edges from a vertex to the instances its body
 # reaches. The aspects are declared in the corpus's own grammar as first-order guards reading their
-# coordinates (den-hoag-lwbb1 stage 2b: a context closure crosses the gen-rules door). Two entity kinds, `loom` (a scope's
+# coordinates (a context closure crosses the gen-rules door). Two entity kinds, `loom` (a scope's
 # own) and `shuttle` (a descendant's), and one argument, `tension`, supplied by a gen-scope
 # `argumentBinding` (K1). The entity graph's containment is `loft` ⊃ `jacquard` ⊃
 # `fly`, `boat`, `rapier` and `loft` ⊃ `dobby`: `tension` is declared once, in `loft`'s record's
@@ -13,7 +13,7 @@
 # binding the source its entity's coordinate carries. Every context is derived from `suppliers`,
 # written as one literal entry per supplier node.
 #
-# Each limb names the den-hoag-0cmbt spec §3a cell it carries:
+# Each limb names the acceptance cell it carries:
 #   I-1 `gauge` at two looms is two instances, and the relation's vertex id is `instanceOf`'s;
 #   I-2 `warpA` and `warpB` differ in `dye`, which `gauge` never receives, and reach one instance;
 #   I-4 `twill`, defined twice (a guard reading `loom` and one reading `tension`), is a guard carrier

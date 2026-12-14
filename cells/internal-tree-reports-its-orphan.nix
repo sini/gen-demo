@@ -5,7 +5,7 @@
 # key at the tree's own top level is the control that the report was already live there.
 #
 # C30 — an internal nested tree reports its own orphan (ADR-0025 item 1,
-# den-hoag-1ksl). `hem` is typed with gen-merge's own nesting seam — another
+# full-path reporting). `hem` is typed with gen-merge's own nesting seam — another
 # `evalModuleTree` call's `.type`, not `t.submodule` — and both levels run with
 # `check = false`, the regime where the nested key used to vanish at exit 0 with
 # `.config` silently smaller. The outer `.undeclared` now names `fray` at its

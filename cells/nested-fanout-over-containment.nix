@@ -1,4 +1,4 @@
-# `nested-fanout-over-containment` — C198, den-hoag-8g2rn (rulings 7 and 13; the 8g2rn rulings S3c, T1
+# `nested-fanout-over-containment` — C198 (rulings 7 and 13; the 8g2rn rulings S3c, T1
 # and K-c; ADR-0010 §4(a), 0012 clauses 2–3, 0016 r5, 0026, 0029). A parametric include reached from
 # inside an instance, needing a coordinate outside the instance's formals, fans out over the
 # descendants of the entities the reading node binds. The descendants are DERIVED by gen-aspects from

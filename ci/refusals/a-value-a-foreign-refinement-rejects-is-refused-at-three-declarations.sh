@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── a value a foreign self-answering refinement rejects is refused at three declarations (gen-merge den-hoag-ob4k0) ──
+# ── a value a foreign self-answering refinement rejects is refused at three declarations ──
 # A nixpkgs `int` refinement whose `typeMerge` answers its own tree (`type = _: self`) and a second
 # construction of the same name and payload, declared beside gen's `int`: at the third declaration the
 # fold's first step joined the refinement's tree, and the declaration it met was not owed whole, so the

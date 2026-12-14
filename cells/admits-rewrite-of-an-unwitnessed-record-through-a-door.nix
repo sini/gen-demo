@@ -1,4 +1,4 @@
-# `admits-rewrite-of-an-unwitnessed-record-through-a-door` — an-admits-rewrite-through-a-door-is-enforced, den-hoag-2632d
+# `admits-rewrite-of-an-unwitnessed-record-through-a-door` — an-admits-rewrite-through-a-door-is-enforced
 # (ADR-0025 item 1). The records `admits-rewrite-through-a-door` leaves out: gen's `submodule` and `deferredModule`, and the
 # library constants `attrs`, `anything`, `raw`, `optionType` and `unspecified`. A `//` copy that states an `admits` of its
 # own, passed through the published `types.defineType` and `mkOptionType`, refuses a value inside the record's own domain

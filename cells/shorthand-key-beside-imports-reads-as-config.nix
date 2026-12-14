@@ -1,4 +1,4 @@
-# `shorthand-key-beside-imports-reads-as-config` — C92, den-hoag-1n12c (G7). A `loom` kind declared
+# `shorthand-key-beside-imports-reads-as-config` — C92. A `loom` kind declared
 # `{ imports = [ weftModule ]; weft = "twill"; }` resolves `looms.jacquard.weft` to `"twill"` because
 # gen-merge's `moduleSyntax.structuring` is narrowed to `config`/`options`: `imports` alone no longer
 # structures the declaration, so `weft` is a shorthand config definition, not a surplus declaration

@@ -3,7 +3,7 @@
 # as a literal `{ }` so that the registry enforced nothing. The instance value is read beside it;
 # the refusal of `picks = 0` is `refusals` row 32.
 #
-# C36 — den-hoag-mx07b: a kind built through gen-aspects' `mkType` arm derives
+# C36 — a kind built through gen-aspects' `mkType` arm derives
 # its `refinements` from the option plane it publishes. `bobbin.picks` is refined,
 # so the kind names it; before gen-schema `ecdb380` this arm published `{ }` and the
 # registry enforced nothing. The instance value is read beside it (the default).

@@ -1,4 +1,4 @@
-# `union-member-judged-whole` — den-hoag-e6m9d + den-hoag-c2z7q. A union takes a member only when the
+# `union-member-judged-whole`. A union takes a member only when the
 # member takes the definitions WHOLE, as nixpkgs' `either` takes one only when its `merge.v2` reports
 # no `headError`: in gen's evaluation (a `nullOr` around a gen `either`, first), and in nixpkgs'
 # `lib.evalModules` around a gen `either` and a gen `nullOr` (gen's export answers `merge.v2`). Each

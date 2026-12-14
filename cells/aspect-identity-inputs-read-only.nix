@@ -1,4 +1,4 @@
-# `aspect-identity-inputs-read-only` -- den-hoag-qseuh. A declaration's identity is its origin and its
+# `aspect-identity-inputs-read-only`. A declaration's identity is its origin and its
 # declared path (identity design §1), so the two fields a caller can set to look like another declaration,
 # `name` and `meta.aspect-chain`, are renderings and never inputs. The aspects are declared in the corpus's
 # grammar and read through `key`, `aspectId` and `graphFacts`.

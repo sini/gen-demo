@@ -1,4 +1,4 @@
-# `threaded-verify-on-the-settled-value` — den-hoag-x7qe5 (owner Ruling 8, ADR-0039: a `verify` is a refinement on
+# `threaded-verify-on-the-settled-value` (owner Ruling 8, ADR-0039: a `verify` is a refinement on
 # the option node's settled value, never on its definition edges). Four shapes, each served where its `verify` admits
 # the value (nixpkgs' own value, `lib.evalModules` over nixpkgs' types) and refused, catchably, where it rejects it:
 # a gen `submodule` copied with a `verify` below nixpkgs' `uniq`, once and twice; the `mkOptionType` door over an

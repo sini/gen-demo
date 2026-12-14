@@ -4,7 +4,7 @@
 # `union [ str int ]` given `"sateen"` answers it, so a union refusing everything cannot pass. The
 # message is `refusals` row 43's.
 #
-# C48 — den-hoag-cyiuz: a gen-types combinator over a member that is not a
+# C48 — a gen-types combinator over a member that is not a
 # checker refuses by name. A gen-merge `submodule` carries `admits` and no `verify`,
 # so `union [ keyed str ]` aborted uncatchably (`attribute 'verify' missing`) on its
 # first read; it is now refused catchably, and the checker-only `union [ str int ]`

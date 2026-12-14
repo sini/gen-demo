@@ -1,4 +1,4 @@
-# ── C177 — den v1's `includeIf`, expressed on gen-program's literal `when` tier (den-hoag-fuci G1;
+# ── C177 — den v1's `includeIf`, expressed on gen-program's literal `when` tier (
 # ADR-0010 §4(b), ADR-0008, ADR-0020) ──
 #
 # den v1 hands a guard one context, `mkGuardCtx`, whose every field is `hasAspect` (entity stubs

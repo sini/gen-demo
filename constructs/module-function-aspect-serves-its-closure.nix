@@ -1,4 +1,4 @@
-# ── C197 — a module-function aspect serves its closure (gen-rules S1 arm (a); den-hoag-lwbb1). The
+# ── C197 — a module-function aspect serves its closure (gen-rules S1 arm (a)). The
 # framework mounts gen-rules' registration table inside gen-aspects' aspect submodule (`lambdasMount` in
 # `cnf.aspectModules`), and hands that one cnf to the schema, the loader and the door. Two aspects are
 # written as module functions: `hem` holds a closure over `thimble` in `includes`, and `seam` a closure

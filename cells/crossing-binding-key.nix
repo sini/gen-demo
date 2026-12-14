@@ -1,4 +1,4 @@
-# `crossing-binding-key` — C104, den-hoag-bme8i (B1) clause 1, amended 2026-09-30 (Q1a). A
+# `crossing-binding-key` — C104, amended 2026-09-30 (Q1a). A
 # crossing's BINDING relatum is the binding's KEY together with its VALUE's node identity, minted
 # through the hub's ONE mint (`substrate.identity.hashIdentity`), never the key itself, and the
 # binding node is minted at `registerSupply`, one pass before the `link` that relates it (ADR-0034's

@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── a caller's `refusal` renders the `error` Merge Strategy's collision in the caller's own words
-#    (gen-bind den-hoag-bind-error-describe-hook-gmji4). The `spool` binding collides with the
+#    in gen-bind. The `spool` binding collides with the
 #    `spool` nixpkgs' `lib.evalModules` supplies through `_module.args`; the strategy is `error`, so
 #    forcing `warnings` throws. The unplanted arm gives no `refusal` and asserts gen-bind's text;
 #    the planted arm gives a framework's `refusal` and asserts the framework's text. Both throw, so

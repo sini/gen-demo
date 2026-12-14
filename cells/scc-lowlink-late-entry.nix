@@ -3,8 +3,6 @@
 # larger member, `twill`. The component is tagged by its smallest member, `spool`, not by the DFS
 # root; the arm agrees with `fbNode` on the whole record; and `cyclicEdgesWhere`, which binds
 # `lowlink`, answers the one `neg` edge inside the component and not the one that leaves `awl`.
-#
-# C50 -- den-hoag-c48r1.
 {
   asserts,
   genGraph,

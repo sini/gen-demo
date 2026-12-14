@@ -1,4 +1,4 @@
-# `shared-instances-under-the-map` — C186, den-hoag-htfv3 (D3′, D4). Instance content follows C118's
+# `shared-instances-under-the-map` — C186. Instance content follows C118's
 # delivery-class map: `godet` and `jabot` realize under `couching-batiste` (pin `batiste`, peers
 # `[godet jabot]`), each with its own `tuck`, whose include names its own pleat, and the one `hem`
 # their shared pin supplies; `ruffle` realizes under `couching-organza`. Each realized list reads

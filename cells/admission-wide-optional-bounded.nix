@@ -5,8 +5,7 @@
 # all 166 labels took 567,618,999 calls on the regex kernel; a seq is now a right-nested cons whose
 # suffixes are terms, and one step walks each suffix once (747,602 calls on the kernel).
 # This cell is EXERCISE, NOT AN ORACLE: its answers are the same before the change as after it,
-# and it passes at the red state. gen-graph's width oracle is the calls figure measured in the
-# den-hoag-6bh04 landing report.
+# and it passes at the red state. gen-graph's width oracle is the measured calls figure.
 {
   asserts,
   genView,
@@ -22,7 +21,7 @@
         expression = rep 166 "tacks?";
       };
       # A word `tacks^k` is accepted iff the calculus reaches `c<k>` on a `tacks` chain from `c0`:
-      # the derivative is gen-scope's to step (den-hoag-gayc D14), so the cell reads it through
+      # the derivative is gen-scope's to step, so the cell reads it through
       # `resolve` rather than stepping the admission by hand.
       chainOf =
         n:

@@ -1,4 +1,4 @@
-# `preorder-walk-past-the-old-ceilings` — C51, den-hoag-2t0sj / den-hoag-ngtxq. gen-graph's pre-order
+# `preorder-walk-past-the-old-ceilings` — C51. gen-graph's pre-order
 # walks and `ancestorsOf` are `genericClosure` loops with no depth or fan-out ceiling: `expandPreorder`
 # over a star of 40,001 (where the recursive walk aborted with a stack overflow), `foldReach` over a
 # star of 8,001 (where it exceeded max-call-depth), and all four over a chain of 20,000 (where each

@@ -1,6 +1,5 @@
 # shellcheck shell=bash
-# ── row 126 -- a check nixpkgs states over a gen union holding a nested tree, BY NAME (C110,
-#    den-hoag-4ifgb M-A.3) ──
+# ── row 126 -- a check nixpkgs states over a gen union holding a nested tree, BY NAME (C110) ──
 # A check `addCheck` states over gen-merge's `either tree str` is carried and evaluated: the tree's
 # `check` is its module-value domain, so the union's check reads only the
 # value. A failing check (`isAttrs` on a string) is refused by name, which a fold that dropped the

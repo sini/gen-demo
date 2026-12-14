@@ -5,7 +5,7 @@
 # requirement on a consuming implementation is that a boundary refusal NAME the mark that caused it,
 # and `realize`'s own carriage never surfaces a withheld set at all.
 #
-# extent-peer-bounded — C22, den-hoag-gcr8x. `grommet` carries the `batting`
+# extent-peer-bounded — C22. `grommet` carries the `batting`
 # mark, which admits no label, so its handed `specialArgs.nodes` is bounded to
 # empty; `bodkin` and `awl` carry no mark and are handed the whole class,
 # including themselves (the relation carries self-loops). The withheld half is

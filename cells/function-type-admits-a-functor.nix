@@ -1,4 +1,4 @@
-# `function-type-admits-a-functor` — C149, den-hoag-b5qdr, extended by den-hoag-b6nyh. A nixpkgs
+# `function-type-admits-a-functor` — C149. A nixpkgs
 # `setFunctionArgs` wrapper, the shape a lowering puts around a function, is a function to nixpkgs'
 # `lib.isFunction`, the check its own `types.functionTo` runs. A gen-merge option of type `function`
 # defined as that wrapper is served, and applied it answers what the same definition answers under

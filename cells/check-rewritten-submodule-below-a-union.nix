@@ -1,4 +1,4 @@
-# `check-rewritten-submodule-below-a-union` — den-hoag-n8ssa (ADR-0039, the serve half; ADR-0025 item 1).
+# `check-rewritten-submodule-below-a-union` (ADR-0039, the serve half; ADR-0025 item 1).
 # A gen `submodule` whose check is rewritten, by nixpkgs `addCheck` and by the override written out,
 # is placed in a gen union, raw and re-completed through `types.defineType` and `mkOptionType`.
 # The check is enforced at every door: `{ a = 2; }`, which it admits, is served, and `{ a = 1; }`,

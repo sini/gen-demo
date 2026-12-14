@@ -1,4 +1,4 @@
-# `foreign-type-whose-functor-aborts-is-served-unread` — den-hoag-autorandr-matrixof-abort-gexna (forcing inclusion). A
+# `foreign-type-whose-functor-aborts-is-served-unread` (forcing inclusion). A
 # foreign option type built with nixpkgs' `mkOptionType` whose `functor` names a binding the lib does not export (as
 # nixos-26.11's autorandr `matrixOf` names `lib.types.elemTypeFunctor`) is read by nixpkgs at one declaration without
 # its functor: nixpkgs forces `getSubModules` and the merge, never the functor, which it reads only from a second typed

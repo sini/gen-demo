@@ -1,4 +1,4 @@
-# ── C23 — `attrs` as a NULLARY CONTAINER STRATEGY (den-hoag-241d7, ADR-0014's constructing
+# ── C23 — `attrs` as a NULLARY CONTAINER STRATEGY (ADR-0014's constructing
 # arm + ADR-0027). The engine's `attrs` stated a checker and nothing else: no empty value and
 # no fold, so an option of that type THREW when nothing defined it — where every container
 # type yields its empty — and two modules contributing disjoint keys COLLIDED instead of

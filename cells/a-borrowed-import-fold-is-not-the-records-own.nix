@@ -1,4 +1,4 @@
-# `a-borrowed-import-fold-is-not-the-records-own` — a-records-admits-is-refused-outside-at-every-door, den-hoag-mvevv
+# `a-borrowed-import-fold-is-not-the-records-own` — a-records-admits-is-refused-outside-at-every-door
 # (ADR-0025 item 1). A `//` copy of a record `mkOptionType` imported, taking ANOTHER import's checked fold (a gen
 # `mkOptionType` record's, or nixpkgs' `int` through the door), as that import completed it or rebuilt without its
 # completion, keeps its own `check` and `admits` beside a fold that checks someone else's. gen-merge's engine refuses a

@@ -1,5 +1,5 @@
 # `foreign-chain-list-keyed` — foreign-chain-with-a-stock-list-step-is-keyed-from-its-definitions,
-# den-hoag-obi4j (ADR-0039, the serve half; ADR-0025 item 1). A foreign chain whose `listOf` step
+# (ADR-0039, the serve half; ADR-0025 item 1). A foreign chain whose `listOf` step
 # sits under a step-free wrapper (`coercedTo`), over a record that may nest, is keyed by its
 # positions, the `[definition n-entry m]` segments nixpkgs' merge names, read off the definitions
 # the step folds. That is sound only where stock code folds them, so the step is a level only where

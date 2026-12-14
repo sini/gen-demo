@@ -1,13 +1,13 @@
 # ── C22 — a bounded extent peer-read (ADR-0026 reuse; gen-bind's extent
 # peer-read shape, Q5 Arm A,
-# specs/2026-09-08-gen-bind-extent-peer-read-shape-spec.md, den-hoag-gcr8x).
+# specs/2026-09-08-gen-bind-extent-peer-read-shape-spec.md).
 # Deliberately OUTSIDE `config.gen.composed`, the same way C15's cyclic stratum
 # is: its own invented nodes, its own accessor. Three nodes over one invented
 # kind, a complete peer relation, one node carrying an invented mark that
 # admits no label. The peer relation is handed as `peersOf`, and the adapter
 # lifts it to an evaluated scope and resolves one `peer` step with the injected
 # `engine`, gen-scope's one calculus, which reads each node's marks (ADR-0026;
-# den-hoag-gayc U2b). The REAL `mkHostedTerminal` adapter and the REAL
+# the node's mark supplies the floor). The REAL `mkHostedTerminal` adapter and the REAL
 # `genDelivery.realize` (never a hand-written fold) bound the marked node's
 # handed peer set to empty and name the mark on every withheld member, while
 # the unmarked node's handed set stays the whole class.

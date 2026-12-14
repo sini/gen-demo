@@ -1,4 +1,4 @@
-# `aspect-declared-surface` — C86, den-hoag-shdvu (ruled arm A: delegate). An aspect's option type
+# `aspect-declared-surface` — C86 (delegate). An aspect's option type
 # answers the nixpkgs sub-option protocol with the options an aspect actually carries, where it used
 # to answer `{ }` exactly as a leaf does. Read two ways. The aspect container over the corpus's own
 # cnf (`aspect-cnf.nix`) declares the corpus cnf's `nixos`/`welt`/`gusset` beside the base keys, and
@@ -10,7 +10,7 @@
 # `_freeformOptions` and `_module` are set aside BY NAME: nixpkgs' `getSubOptions` on a submodule
 # carries the engine's `_module` records, and on a freeform one the `_freeformOptions` pseudo-key, neither
 # an option an aspect declares, and gen-merge publishes nixpkgs' answer
-# (den-hoag-foreign-mount-parity-knhyg; `_module` since den-hoag-a67l3). Only those names: a declared
+# (foreign-mount parity, including `_module`). Only those names: a declared
 # `_x` option is still compared.
 {
   asserts,
