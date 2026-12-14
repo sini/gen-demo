@@ -1,5 +1,5 @@
 # `caller-checked-door-forces-no-unrelated-attribute` — a-caller-checked-type-declared-twice-forces-no-unrelated-attribute,
-# A published door closes a caller-checked gen record over the caller's check, owed relative to the
+# den-hoag-xsfn4. A published door closes a caller-checked gen record over the caller's check, owed relative to the
 # base's own parameters (ADR-0039, THE MEET). The closure asked membership in the base first, and membership forced the
 # base's merge of the value whole: a gen `raw` with a caller's check, through `mkOptionType` and declared twice in
 # nixpkgs' `lib.evalModules`, aborted on a value whose `boom` attribute neither `raw` nor the check reads, where

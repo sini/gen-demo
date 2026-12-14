@@ -1,5 +1,5 @@
 # `an-evaluations-type-narrowed-by-a-check-is-refused-outside-it` — an-admits-rewrite-through-a-door-is-enforced,
-# (ADR-0039, ADR-0025 item 1). An evaluation's own type
+# see ADR-0039, ADR-0025 item 1. An evaluation's own type
 # (`(evalModuleTree …).type`, which nixpkgs' `(evalModules …).type` is) narrowed by a check: an `admits` copy through
 # `mkOptionType` and through `types.defineType`, nixpkgs' `addCheck`, and a raw `//` copy rewriting its `check`. In
 # gen-merge's engine a dropped check is gen's (ADR-0039 "Not covered"), so each refuses a definition the narrowing

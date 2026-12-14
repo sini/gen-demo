@@ -7,7 +7,7 @@
 # used to abort the mint uncatchably.
 #
 # C53. The stance this pins is DEFAULTED, REVERSIBLE: it executes ADR-0034 as
-# written, while whether a dedup decision is context-sensitive remains unruled; a kunjm-B
+# written, and den-hoag-kunjm (whether a dedup decision is context-sensitive) is unruled; a kunjm-B
 # ruling re-opens this stance and this cell with it. Live control: the last conjunct — two
 # distinct values mint apart.
 { asserts, inputs }:

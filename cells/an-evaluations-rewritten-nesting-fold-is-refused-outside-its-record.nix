@@ -1,5 +1,5 @@
 # `an-evaluations-rewritten-nesting-fold-is-refused-outside-its-record` — a-records-admits-is-refused-outside-at-every-door,
-# (ADR-0025 item 1). An evaluation's own type (`(evalModuleTree …).type`, which nixpkgs'
+# see ADR-0025 item 1. An evaluation's own type (`(evalModuleTree …).type`, which nixpkgs'
 # `(evalModules …).type` is) whose threaded fold a `//` copy rewrites keeps the record's `check` and witness, and its
 # strict fold is no longer the one the record was completed with. gen-merge's engine refuses a definition outside the
 # record's domain as the element of a `listOf` and an `attrsOf`, raw and through `types.defineType`, as nixpkgs'

@@ -1,5 +1,5 @@
 # `foreign-chain-nested-keyed` — foreign-chain-with-a-step-below-its-lazy-attrswith-is-keyed-without-its-siblings,
-# (ADR-0039, the serve half; ADR-0025 item 1). A foreign chain whose lazy
+# see ADR-0039, the serve half; ADR-0025 item 1. A foreign chain whose lazy
 # `attrsWith` holds, at each key, a record that is itself a container (`attrsOf`, `lazyAttrsOf`, at
 # any depth) is keyed one key at a time: each key is a container node whose own walk is that
 # record's, read off the merge's result at that key only. A sibling whose key set reads the read

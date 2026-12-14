@@ -1,5 +1,5 @@
 # `derived-container-verify-copy-evaluates-its-definition` — a-derived-container-verify-copy-evaluates-its-definition,
-# `deriveType` over a `verify` copy of a nixpkgs container of a gen submodule served the definition
+# den-hoag-mym0d. `deriveType` over a `verify` copy of a nixpkgs container of a gen submodule served the definition
 # unevaluated: the import re-homed the stock container and handed the overlay back unhomed, so the derivation folded
 # as a leaf, `{ warp = 2; }` came back without the submodule's `weft` default, and a `verify` admitting everything
 # over an `addCheck` beneath served `{ warp = 5; }`, which the check rejects. The overlay now rides on the re-home.

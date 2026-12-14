@@ -1,5 +1,5 @@
 # `foreign-record-through-define-type` — a-foreign-record-through-define-type-keeps-its-check,
-# (ADR-0025 item 1). A nixpkgs record handed to gen-merge's published
+# see ADR-0025 item 1. A nixpkgs record handed to gen-merge's published
 # `types.defineType` keeps its own check: `addCheck` over nixpkgs' `int`, `enum`, `listOf`, `attrsOf` and
 # `submodule` refuses what its added check refuses and reads what it admits, declared alone and beside
 # its plain base in both orders, and plain nixpkgs `int` still refuses a string. gen-merge used to

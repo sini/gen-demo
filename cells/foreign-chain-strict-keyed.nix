@@ -1,5 +1,5 @@
 # `foreign-chain-strict-keyed` — foreign-chain-through-a-null-or-or-a-strict-step-is-keyed-without-its-siblings,
-# (ADR-0039, the serve half; ADR-0025 item 1). A foreign chain whose step is a strict
+# see ADR-0039, the serve half; ADR-0025 item 1. A foreign chain whose step is a strict
 # `attrsWith` (at the option's own level, under `uniq`, or below a lazy step), or whose lazy step
 # sits under a `nullOr`, is keyed by its stated steps: `nullOr` is a step-free wrapper and every
 # `attrsWith` a step, so each key is read only where it is read. A key below the lazy step `mkIf`

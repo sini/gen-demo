@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 24 -- a spawned key colliding with an already-registered node's id (gen-scope, flavor B,
-# the registered-ID collision). Exercises flavor (B) alone: neither (A) (open), nor (C) same-host,
+# den-hoag-n03z). Exercises flavor (B) alone (spec §2.3): neither (A) (§4.1, open), nor (C) same-host,
 # nor (D) cross-host (§4.2, open) are discharged by it. ──
 row24Base='let
   gen = (builtins.getFlake (toString ./.)).inputs.gen;

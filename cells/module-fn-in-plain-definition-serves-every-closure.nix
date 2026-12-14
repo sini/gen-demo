@@ -1,5 +1,5 @@
 # `a-module-function-in-a-plain-definition-beside-a-closure` — module-fn-in-plain-definition-serves-every-closure,
-# A plain definition beside a closure holds a module function in `includes` and another at
+# den-hoag-3849t. A plain definition beside a closure holds a module function in `includes` and another at
 # the nested key `cuff`: all five closures are registered, `sleeve` serves `tuck`, `hem` and `cuff`, and
 # `sleeveControl` (no carrier) serves `hem` and `cuff`. Red if the plain definition is held raw again:
 # three registrations, and `sleeve` serves `[ "tuck-pewter" "<raw-function>" "<raw-function>" ]`.

@@ -1,5 +1,5 @@
 # `foreign-chain-keyed` — foreign-chain-over-a-lazy-attrswith-is-keyed-without-its-siblings,
-# (ADR-0039, the serve half; ADR-0025 item 1). A foreign chain of step-free wrappers
+# see ADR-0039, the serve half; ADR-0025 item 1. A foreign chain of step-free wrappers
 # (`unique`, `coercedTo`) over one lazy `attrsWith`, above a gen element that may nest, is keyed by
 # the step its functors state: a sibling whose key set reads the read tree, or an alias of it, is no
 # longer forced to key it, so the read serves nixpkgs' value where it aborted uncatchably. A merge

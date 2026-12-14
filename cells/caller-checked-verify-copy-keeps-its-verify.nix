@@ -1,5 +1,5 @@
 # `caller-checked-verify-copy-keeps-its-verify` — a-caller-checked-verify-copy-keeps-its-verify-declared-once,
-# A caller may lay a check (nixpkgs' `addCheck`, or `// { check }`) on a `// { verify }` copy before a
+# den-hoag-fzbap. A caller may lay a check (nixpkgs' `addCheck`, or `// { check }`) on a `// { verify }` copy before a
 # published door completes it. Where the copy's `verify` is not one its completion vouches for and the door cannot
 # return the copy as itself (its base is a door's import of a nixpkgs record, which carries no mint, or nixpkgs'
 # `addCheck` replaced the `merge` of a gen record), the door re-completes it as a check rewrite, and the rewrite's

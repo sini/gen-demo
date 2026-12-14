@@ -1,5 +1,5 @@
 # `rucheNixpkgsRefinedPleats` — refined-nixpkgs-submodule-option-reading-its-own-registry-composes,
-# A kind option's `refined` RAW nixpkgs submodule imports one option per registry
+# den-hoag-60hql. A kind option's `refined` RAW nixpkgs submodule imports one option per registry
 # instance; the defined `attrsOf` element, the lazily refined field and the kind's `refs` all read.
 # Red: `refined` copies the raw record, which drops the functor payload gen-merge recognises a nixpkgs
 # submodule by and states no `carries`, so the door reads the copy's `nestedTypes`, its own module set
