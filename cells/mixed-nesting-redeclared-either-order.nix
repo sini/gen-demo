@@ -1,4 +1,4 @@
-# `mixed-nesting-redeclared-either-order` — C167, den-hoag-mixed-nesting-redecl-order-4v489. One
+# `mixed-nesting-redeclared-either-order` — C167. One
 # option is declared by a nixpkgs `submodule` in one module and a gen-merge `submodule` in the
 # other. nixpkgs serves the pair in both orders; gen-merge refused it in both orders under its own
 # engine, and in nixpkgs' engine whenever nixpkgs' declaration came first, because gen's nesting

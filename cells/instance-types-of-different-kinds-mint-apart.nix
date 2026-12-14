@@ -1,4 +1,4 @@
-# `instance-types-of-different-kinds-mint-apart` — den-hoag-dwln8. An instance type is identified by
+# `instance-types-of-different-kinds-mint-apart` — An instance type is identified by
 # what it is constructed from: the kind (by its mark), `strict` and `extraModules`, never the module
 # list gen-schema writes from them. So a `fichu` whose `trim` holds a `quilling` instance and a `fichu`
 # whose `trim` holds a `furbelow` instance, declared in two schemas so their name cannot separate them,

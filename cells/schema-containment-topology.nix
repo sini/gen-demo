@@ -1,4 +1,4 @@
-# `schema-containment-topology` — C84, den-hoag-4kh.53.51. A schema hierarchy — `damask` contains
+# `schema-containment-topology` — C84.53.51. A schema hierarchy — `damask` contains
 # `faille`, `faille` contains `picot` and `gusset`, `grosgrain` stands alone — read through the
 # schema's own introspection: the containment roots, the leaves, one kind's parent, and one
 # container's children IN ORDER. gen-schema reads these answers off gen-graph over one accessor

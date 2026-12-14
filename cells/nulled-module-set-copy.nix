@@ -1,4 +1,4 @@
-# `nulled-module-set-copy` — den-hoag-y4w78, den-hoag-b9fl0. A `//` copy stating `getSubModules = null` contributes no
+# `nulled-module-set-copy` — A `//` copy stating `getSubModules = null` contributes no
 # module set of its own: nixpkgs reads a declaration's module set off its `getSubModules` alone. Where no declaration of
 # an option states a set, nixpkgs keeps the join of the copies' functors (`fixupOptionType`, nixpkgs d17afff), which
 # mounts the sets the copies carry, in union; a declaration stating a set mounts only the stated sets. So a copy

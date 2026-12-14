@@ -1,4 +1,4 @@
-# `mint-context-stance` — C53, den-hoag-8lu00. The ONE mint's stance on string CONTEXT, exercised
+# `mint-context-stance` — C53. The ONE mint's stance on string CONTEXT, exercised
 # through the published surface with a store path the corpus already holds (`inputs.gen`'s
 # outPath, which carries context without building anything). Context is not identity-bearing
 # (ADR-0016 ruling 4 via ADR-0034): a string and its `==` context-free twin mint one identity at

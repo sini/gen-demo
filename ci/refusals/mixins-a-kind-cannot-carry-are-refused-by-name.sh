@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── mixins a kind cannot carry are refused BY NAME, never dropped (den-hoag-8kdu2; ADR-0025 item 1) ──
+# ── mixins a kind cannot carry are refused BY NAME, never dropped (ADR-0025 item 1) ──
 # Two doors in gen-schema's mixin pipeline, each planted. A schema built with `mkType` cannot take
 # `mixins` (its result is the module an instance imports, so a mixin's module half has no place in
 # it); a kind whose `baseModule` the record algebra cannot read (a function module) cannot run its

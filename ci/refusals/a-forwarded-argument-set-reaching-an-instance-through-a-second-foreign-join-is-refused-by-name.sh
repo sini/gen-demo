@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── a forwarded argument set reaching an instance through a second foreign join is refused by name,
-#    catchably (den-hoag-psqwi; C29) ──
+#    catchably (C29) ──
 # C29's `bobbin` instance type declared LAST of three, after a nixpkgs `submoduleWith` stating no
 # `specialArgs` and, first, one carrying the caller's set. The first join gen decides returns nixpkgs'
 # record, and the second join is that record's to decide. A caller forwarding another instance's

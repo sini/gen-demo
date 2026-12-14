@@ -143,7 +143,7 @@
             };
         }
 
-        # ★ THE COMMIT HOOK JUDGES THE CELLS A COMMIT TOUCHES IN THE ROOT PLANE (den-hoag-6p8v8).
+        # ★ THE COMMIT HOOK JUDGES THE CELLS A COMMIT TOUCHES IN THE ROOT PLANE.
         # The harness's `ci` hook collects `./ci`'s plane only, so a cell that aborts the root
         # `nix flake check` committed green. This hook evaluates, in one nix process, the root
         # `checks.<system>` of every added or modified `cells/<n>.nix` plus `construct-index` (which

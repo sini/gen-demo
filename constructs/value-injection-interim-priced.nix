@@ -1,5 +1,5 @@
 # ── C24 — ADR-0023 (b)'s DECLARED INTERIM, PRICED ON THE CORPUS'S OWN CROSSED PAYLOAD
-# (den-hoag-9ivu, ADR-0023). Limb (b) turned the unstated crossing violations into declared
+# (ADR-0023). Limb (b) turned the unstated crossing violations into declared
 # opt-outs with their price recorded, and site 5's price — `injectAdapter`'s, stated in
 # gen-bind's `lib/crossing-adapter-set.nix` — is the only one addressed to a CONSUMER:
 # "substrate-built gen TYPE objects cross this boundary. They are inert HERE only because

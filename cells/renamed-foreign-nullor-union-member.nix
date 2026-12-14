@@ -1,4 +1,4 @@
-# `renamed-foreign-nullor-union-member` — den-hoag-i3kma. A nixpkgs `nullOr` over a gen submodule, its functor renamed
+# `renamed-foreign-nullor-union-member` — A nixpkgs `nullOr` over a gen submodule, its functor renamed
 # so gen's re-homing does not recognise it, is a member of a nixpkgs `either` under `attrsOf`, and of gen's own
 # `lazyAttrsOf`. gen's engine serves the value nixpkgs' engine serves its all-nixpkgs twin, as it does for the
 # un-renamed member. The record keeps nixpkgs' name `nullOr` and carries no element, and gen's walk read the element

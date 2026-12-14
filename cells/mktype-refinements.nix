@@ -1,4 +1,4 @@
-# `mktype-refinements` — C36, den-hoag-mx07b. `bobbin` is built through gen-aspects' `mkType` arm,
+# `mktype-refinements` — C36. `bobbin` is built through gen-aspects' `mkType` arm,
 # and its refined `picks` option is named in the kind's `refinements`, which the arm used to publish
 # as a literal `{ }` so that the registry enforced nothing. The instance value is read beside it;
 # the refusal of `picks = 0` is `refusals` row 32.

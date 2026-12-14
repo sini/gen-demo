@@ -1,4 +1,4 @@
-# `inspect-materializes-the-corpus-graph` — C25, den-hoag-graph-viz-viy69. gen-inspect, the roster's
+# `inspect-materializes-the-corpus-graph` — C25. gen-inspect, the roster's
 # newest `framework` member, materializes this corpus's own declared graph into the one named IR its
 # contract defines: four nodes over two kinds, three edges, every one carrying a declaration origin
 # because this subject has no policy half. Asserted as a record rather than as a count, so a
@@ -8,7 +8,7 @@
 # them.
 #
 # C25 — gen-inspect over this corpus's own graph, through the hub's published
-# `framework` bucket (den-hoag-graph-viz-viy69). The IR's figures are this corpus's
+# `framework` bucket. The IR's figures are this corpus's
 # own: four nodes over two kinds, three declared edges, every one carrying a
 # declaration origin because this subject has no policy half. Asserted as a RECORD
 # rather than as a count so a materialization that lost a kind and gained a node

@@ -1,4 +1,4 @@
-# `options-first-composes-program` — C91, den-hoag-7gp66 P2 L3. The same law as
+# `options-first-composes-program` — C91. The same law as
 # `options-first-composes`, at gen-program and gen-assemble. `unwound` is gen-program's
 # `declaration` with its negative body stated once and its relata supplied, then mapped over three
 # heads: each normalised declaration carries the body, where the same door under `{ }` carries none.

@@ -1,9 +1,9 @@
-# `submodule-verify-copy-threaded` — den-hoag-jgr98. A gen `submodule` copied with a `verify`, alone and with an
+# `submodule-verify-copy-threaded` — A gen `submodule` copied with a `verify`, alone and with an
 # ad-hoc check override beside it, is used raw as an option's type, bare and as `attrsOf`'s element. Its `verify`
 # judges the merged value: `{ a = 2; }` is served, and `{ b = 3; }`, whose `a` the submodule's own default sets
 # to 1, is refused by name, as is a split whose definitions each leave `a` to that default. The copy used to be
 # answered as a gen leaf, so its called fold refused every value ("does not evaluate the nested tree").
-# Through `types.defineType` and `mkOptionType` the copy is also judged per definition (den-hoag-d74w0), so this
+# Through `types.defineType` and `mkOptionType` the copy is also judged per definition, so this
 # cell states the raw record only.
 {
   asserts,

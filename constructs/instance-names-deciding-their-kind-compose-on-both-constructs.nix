@@ -1,4 +1,4 @@
-# ── A KIND ITS OWN INSTANCES' NAMES DECIDE COMPOSES ON BOTH CONSTRUCTS (den-hoag-2vo1m) ──
+# ── A KIND ITS OWN INSTANCES' NAMES DECIDE COMPOSES ON BOTH CONSTRUCTS ──
 # THE KNOB: a kind read off the tree that declares the construct (`config.schema.lappet`) can be
 # defined by that tree's own config. Two shapes compose, and on the registry and on its
 # `mkInstanceType` sibling alike: a separate value-plane option decides the kind, or the

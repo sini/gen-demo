@@ -1,7 +1,7 @@
-# `aspect-bartack-barestring-edge` — C16c (den-hoag-zxgan). The bare-string fourth position of
+# `aspect-bartack-barestring-edge` — C16c. The bare-string fourth position of
 # `aspects.bartack.includes` (`gen-modules/corpus.nix`) names the same target as the by-value first
 # position, `hemline/placket`, and the two forms must be INTERCHANGEABLE at the edge layer — the
-# whole point of ruling a bare string a reference (den-hoag-2zjg1) rather than a distinct shape of
+# whole point of ruling a bare string a reference rather than a distinct shape of
 # content. Federating the corpus's own aspect tree through gen-link and reading `.graph` shows both
 # positions land as the identical `{ from; to; }` record.
 #

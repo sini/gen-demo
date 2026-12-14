@@ -1,4 +1,4 @@
-# `spawn-keeps-production-order` — den-hoag-jlmmr. A `selvage` host's `picot` spawn returns its
+# `spawn-keeps-production-order` — A `selvage` host's `picot` spawn returns its
 # children as a list of `{ name; value; }`, `tatting` before `ruche`, and every ordered read of the
 # node set answers in that order: `childrenIds` and `allNodeIds` list `picot:tatting@lace` first,
 # where the names' order puts `ruche` first. `fringe`, declaring no picots, returns an empty list.

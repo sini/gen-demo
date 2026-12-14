@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 30 -- two DIFFERENT refinements of one base, merged with one silently dropped (gen-schema
-#    oqrvg), now MET (den-hoag-rmxbx, G11) ──
+#    oqrvg), now MET (G11) ──
 # The arc's class again, at the value level and fail-OPEN: a refined type's merge decision was taken
 # on `functor.name`, which carries only the BASE, so declaring one option as two different
 # refinements of `int` MERGED and kept one refinement. The other was gone with nothing said, and the

@@ -1,4 +1,4 @@
-# `container-over-a-nesting-element-threads-at-its-root` — den-hoag-c922w. An option root reads, by presence, whether a
+# `container-over-a-nesting-element-threads-at-its-root` — An option root reads, by presence, whether a
 # container's element chain ends at a leaf, and does not walk a root that cannot nest. A container whose element
 # nests still threads at its root: an `attrsOf (listOf submodule)` serves each element's submodule configuration, its
 # defaults filled in beside what a definition sets, and the same holds one level shallower and under a `nullOr`. A

@@ -3,7 +3,7 @@
 # `aspect` kind, and both kinds are constructed over gen-aspects' ONE shared `mkType`. `kindEq`
 # admits them as one kind. Upstream Nix and Determinate used to refuse the pair, naming the sealed
 # `mkType` component as differing, while Lix admitted it: gen-schema selected the function into a
-# fresh slot, and gen-algebra's sealed copy re-wrapped it in another (den-hoag-2rs1f). Two
+# fresh slot, and gen-algebra's sealed copy re-wrapped it in another. Two
 # plain gen-schema kinds over two lambdas of one text are still refused, so a `kindEq` that admits
 # every pair cannot pass.
 {

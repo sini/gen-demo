@@ -1,4 +1,4 @@
-# ── C155 — a contract's check is a predicate (den-hoag-5rz5r). One edge verdict, handed to gen-bind's
+# ── C155 — a contract's check is a predicate. One edge verdict, handed to gen-bind's
 # `contract`, which reads its result as a Boolean.
 { genBind }:
 {

@@ -1,4 +1,4 @@
-# `redeclared-foreign-submodule-reads-its-definition-in-place` — den-hoag-coek8. A `spool` option of a nixpkgs `submodule`
+# `redeclared-foreign-submodule-reads-its-definition-in-place` — A `spool` option of a nixpkgs `submodule`
 # is declared in `reel.nix` over a module stating `yarn = [ "reel" ]`, and redeclared in `bobbin.nix` over one stating
 # `yarn = [ "bobbin" ]`. `wind.nix` defines it by a function module (`yarn = [ "wind" ]`) and `tie.nix` by an attrset
 # (`yarn = [ "tie" ]`). The same loom states `spools`, the element of a redeclared `attrsOf`, the engine's own container

@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 135 -- a `//` copy of a kind value is refused BY NAME where the mark decides
-#    (den-hoag-1a4f6; ADR-0034, ADR-0025 item 1) ──
+#    (ADR-0034, ADR-0025 item 1) ──
 # A kind value carries a completion stamp, `__kindSelf`, a function returning the value its schema
 # built; a `//` copy keeps it, so the copy's witness returns the original and the copy is refused
 # naming the kind. Three doors, each planted: `kindEq` (directly and through `types.anything`), the

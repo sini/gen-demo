@@ -1,4 +1,4 @@
-# `a-checked-record-declared-three-times-is-served` — den-hoag-7fb0k. One gen submodule with a check laid on, in both
+# `a-checked-record-declared-three-times-is-served` — One gen submodule with a check laid on, in both
 # spellings (its check's functor replaced, and nixpkgs' `addCheck`), declared three and four times, bare and below gen
 # `attrsOf`, in gen's `evalModuleTree`. `{ a = 1; }` is served as written, as nixpkgs' `lib.evalModules` serves it, and
 # `{ a = 2; }` is refused at every count. Before, from three declarations the one-value step compared the module set's

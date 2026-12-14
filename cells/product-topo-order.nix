@@ -1,9 +1,9 @@
-# `product-topo-order` — C12, den-hoag-4308w. A product IS an accessor-graph, so gen-graph's
+# `product-topo-order` — C12. A product IS an accessor-graph, so gen-graph's
 # ordering door takes `seamSpace` whole — `parent`, `nodeData` and the product metadata included —
 # and orders its cells producers-first. The graph record is open; the options come first.
 # The cell asserts what the door promises and no more: every cell is emitted once, and after every
 # cell it depends on. Which order two incomparable cells take is the door's pick, declared and not
-# normative (gen-graph `topoOrder` clause 3, den-hoag-nz21), so it is not asserted here.
+# normative (gen-graph `topoOrder` clause 3), so it is not asserted here.
 {
   asserts,
   genGraph,

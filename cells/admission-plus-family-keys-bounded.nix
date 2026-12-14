@@ -1,4 +1,4 @@
-# `admission-plus-family-keys-bounded` — C4, den-hoag-2dx7j. A movement's admission is a
+# `admission-plus-family-keys-bounded` — C4. A movement's admission is a
 # user-authored path expression, and gen-scope's `wellFormed` parses it at construction. Thirty
 # levels of `(…)+` around `tacks` is 95 characters, and `plus` holds its argument twice at every
 # level, so the old rendered state key grew as 2^k and gen-graph interned it as an attribute name:

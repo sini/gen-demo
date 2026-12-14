@@ -1,4 +1,4 @@
-# ── C96 — a growing relation withholds an answer resting on negation (den-hoag-ea3j4, 0010) ──
+# ── C96 — a growing relation withholds an answer resting on negation (0010) ──
 #
 # Two passes over one frozen set. Pass 1 declares `furl:damask` and `shirr:damask:faille :-
 # furl:damask, not smocked:damask`, at `complete = false`; pass 2 resubmits both and adds

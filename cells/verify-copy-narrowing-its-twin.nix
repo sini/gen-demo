@@ -1,4 +1,4 @@
-# `verify-copy-narrowing-its-twin` — den-hoag-ndgcz, den-hoag-69w3d. A `//` copy that replaces a type's
+# `verify-copy-narrowing-its-twin` — A `//` copy that replaces a type's
 # `verify` keeps the `check`, witness and relation of the type it was copied from, so gen's engine read it
 # as that type: declared beside its twin, the copy's narrower verify was dropped and the value it rejects
 # was served, and beside nixpkgs' `enum` the verdict depended on which declaration came first. gen-merge

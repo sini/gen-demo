@@ -1,4 +1,4 @@
-# `attrs-serves-agreeing-definitions` — C195, den-hoag-t1j4z. Two modules setting one `attrs` key to
+# `attrs-serves-agreeing-definitions` — C195. Two modules setting one `attrs` key to
 # the same value serve it, unioned with the other keys; with the values disagreeing, the sibling
 # `weft` still reads and `warp` refuses catchably. DRIVEN RED: a fold refusing every shared key reds
 # `agreeing` and `siblingOfDisagreement`; one serving the last value reds `disagreementCaught`.

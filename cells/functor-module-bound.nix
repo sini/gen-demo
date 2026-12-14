@@ -1,4 +1,4 @@
-# `functor-module-bound` — C146, den-hoag-k5ohf. A nixpkgs `setFunctionArgs`-wrapped `{ myArg, ... }:`
+# `functor-module-bound` — C146. A nixpkgs `setFunctionArgs`-wrapped `{ myArg, ... }:`
 # module is a function module to nixpkgs (`lib.isFunction`), and gen-bind's `wrap` binds `myArg` into
 # it exactly as into the lambda it wraps: the wrapped module is marked wrapped, and nixpkgs' own
 # `lib.evalModules` reads the bound value from it, the value nixpkgs serves the unwrapped module from

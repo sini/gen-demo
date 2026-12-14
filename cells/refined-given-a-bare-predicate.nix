@@ -1,4 +1,4 @@
-# `refined-given-a-bare-predicate-refuses` — den-hoag-ub19x, ADR-0025 item 1. gen-schema's `refined` given
+# `refined-given-a-bare-predicate-refuses` — ADR-0025 item 1. gen-schema's `refined` given
 # a refinement that is not a `{ check; message; }` record (a bare predicate above all) refuses BY NAME at
 # formation, alone and inside a list, where it used to form and abort uncatchably at the first value
 # check. The record twins form and still enforce, so a `refined` refusing everything cannot pass. The

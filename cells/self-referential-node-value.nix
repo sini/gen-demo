@@ -1,4 +1,4 @@
-# `self-referential-node-value` — C66, den-hoag-5ahw. A node value that carries itself flows
+# `self-referential-node-value` — C66. A node value that carries itself flows
 # through the memo plane and evaluates. `genMemo`'s hash walk is bounded: a value whose walk does
 # not end hashes to `null`, which the plane reads as always-dirty, so the node is recomputed rather
 # than reused and the answer is the cold one. The walk used to be unbounded, and this value ended

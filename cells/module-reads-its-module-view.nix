@@ -1,4 +1,4 @@
-# `module-reads-its-module-view` — C154, den-hoag-eoka4. A loom's module reads `config._module`: the
+# `module-reads-its-module-view` — C154. A loom's module reads `config._module`: the
 # four keys nixpkgs' `internalModule` declares, whether or not any module sets `_module.args`; its
 # `check`, `false` where the caller passed `check = false`; its `freeformType`, `null` and then the
 # resolved type; its `specialArgs`, the caller's `shuttle`, mapped by a re-declaration's `apply`; and a

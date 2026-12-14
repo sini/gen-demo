@@ -1,4 +1,4 @@
-# `door-site-class-closure-is-lifted` — C202, den-hoag-p5k3k. A class closure written in a door's
+# `door-site-class-closure-is-lifted` — C202. A class closure written in a door's
 # output is lifted into a nested door node and fires at the address the door's scope names: `seam` (over
 # `bobbin` with the module arg `pkgs`) delivers `"seam-pewter-spool-P"`, `tack` (over the coordinate only)
 # `"tack-spool"`, and `hem` its nested closure's `"hem-spool"` and then its class value `"hem-class-spool"`, beside a wrapped

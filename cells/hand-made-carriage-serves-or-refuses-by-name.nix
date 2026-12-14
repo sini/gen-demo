@@ -1,4 +1,4 @@
-# `hand-made-carriage-serves-or-refuses-by-name` — den-hoag-l4bv5. A gen `attrsOf` copied with a `carries` stated by
+# `hand-made-carriage-serves-or-refuses-by-name` — A gen `attrsOf` copied with a `carries` stated by
 # hand, as the element of a gen `attrsOf`. Stating one alternative and no element, the copy does not forward: its own
 # substructure, which its fold reads, is its answer, and nixpkgs' `lib.evalModules` serves the twin's value. Stating a
 # `carries` that is no attribute set, it is refused by name, catchably, in gen's engine, where it has no answer of its

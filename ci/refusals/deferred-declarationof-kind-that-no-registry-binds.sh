@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 142 -- a deferred `declarationOf "<kind>"` that no registry binds is refused BY NAME,
-#    catchably, and so is a `setOf` of it (den-hoag-registry-types-outside-kind-d24lq; C87) ──
+#    catchably, and so is a `setOf` of it (C87) ──
 # C87's types on plain options with no `refs.<field>` binding: there is no scope to resolve a
 # reference in, so the value is refused rather than served raw. The unplanted arm binds the same type
 # through `mkInstanceRegistry` and asserts a STDOUT VALUE, the resolved declaration's field, so a

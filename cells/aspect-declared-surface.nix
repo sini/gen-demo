@@ -6,7 +6,7 @@
 # `schema.aspect` declaration moves BOTH planes together: `priority` appears in the value
 # (`aspects.svc.priority = 50`) and in the declared option set, and is absent from both without it.
 # Before, the value plane moved and the declaration plane read `[ ]` in both arms, which is what
-# made the two arms look like a class boundary (den-hoag-aspects-suboptions-invisible-getsuboptions-915wt).
+# made the two arms look like a class boundary.
 # `_freeformOptions` and `_module` are set aside BY NAME: nixpkgs' `getSubOptions` on a submodule
 # carries the engine's `_module` records, and on a freeform one the `_freeformOptions` pseudo-key, neither
 # an option an aspect declares, and gen-merge publishes nixpkgs' answer

@@ -1,4 +1,4 @@
-# `restricted-product-membership-index` — C59, den-hoag-bksu. The restricted product's member set,
+# `restricted-product-membership-index` — C59. The restricted product's member set,
 # its addressing (a member is a cell, a non-member is refused), and the membership index its
 # restriction record carries as a field: one attribute per declared pair, keyed by the cellId codec.
 # Red when the index is absent from the record (a gen-product before the index), or is a key list

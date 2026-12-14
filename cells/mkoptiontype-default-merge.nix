@@ -1,4 +1,4 @@
-# `mkoptiontype-default-merge` — C62, den-hoag-mkoptiontype-default-merge-ojxeh. A check-only
+# `mkoptiontype-default-merge` — C62. A check-only
 # `mkOptionType` (it states `name` and no fold) merges by nixpkgs' constructor default,
 # `merge ? mergeDefaultOption`: `heddle`, defined `[ "warp" ]` and `[ "weft" ]` in two files, reads
 # `[ "weft" "warp" ]`, as nixpkgs' `lib.evalModules` reads it, where gen-merge used to refuse the pair

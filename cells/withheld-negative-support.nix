@@ -1,4 +1,4 @@
-# `withheld-negative-support` — C96, den-hoag-ea3j4. At pass 1 (`complete = false`) the shirr atom
+# `withheld-negative-support` — C96. At pass 1 (`complete = false`) the shirr atom
 # is derived through `not smocked:damask`, and it reads `P` with `included` refusing (`tryEval`
 # fails) and `verdict` refusing too. Pass 2, handed pass 1's record as `prior`, adds
 # `smocked:damask` and answers it `T`, out; a pass 2 that drops pass 1's declarations is refused.

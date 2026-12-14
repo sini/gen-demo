@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── rows 75/76 -- a HAND-WRITTEN attrset where a gen-schema KIND VALUE belongs, at both of
-#    gen-select's kind-admission doors (ADR-0034, den-hoag-l0y) ──
+#    gen-select's kind-admission doors (ADR-0034) ──
 # Row 8 already plants a bare kind-name STRING, which the shape guard always caught. These plant the
 # value that guard ADMITTED: `{ kind = "thimble"; options = { }; }` satisfied `? kind && ? options`
 # exactly, matched, and was indistinguishable from a real kind under `selectorEq` -- a

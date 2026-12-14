@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 98 -- strict mode names the undeclared KEY, and its printed remedy is the one that works
-#    (den-hoag-0y9nr; ADR-0025 item 1) ──
+#    (ADR-0025 item 1) ──
 # A strict kind's freeform type is merged at the instance's level, so the refusal used to name the
 # INSTANCE (`instancePewter`) and print a remedy declaring an option of that name, which changed
 # nothing. The unplanted arm declares exactly what the planted arm's `Fix:` line prints and asserts

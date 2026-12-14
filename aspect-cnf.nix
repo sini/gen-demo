@@ -26,7 +26,7 @@
 # opens an UNGATED subtree, so the closure holds at the first level only: a typo below `placket`
 # still nests silently (`aspect-body-key-below-listed` pins that). Its node IDS (the entries holding
 # a `/`) declare C16's three placeholder nodes intended, which is what keeps `graphFacts`' dead-nested
-# warning silent over this corpus (den-hoag-l62pz); an id holds a `/`, which an ordinary attribute name
+# warning silent over this corpus; an id holds a `/`, which an ordinary attribute name
 # does not, so it exempts no such name at the gate (a body key spelled with that exact string would
 # match), and it silences that one node, never a same-named stray elsewhere. Hence `placket` and
 # `facing` are listed twice, once as the key the gate asks for and once as the node the warning asks for; `eyelet`,

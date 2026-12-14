@@ -1,4 +1,4 @@
-# `registry-split-key-refuses` — C4b, den-hoag-2vzn. Named for `registry` and not for `movement`,
+# `registry-split-key-refuses` — C4b. Named for `registry` and not for `movement`,
 # because `compositions.movement`'s key is a constant and cannot reach the spanning refusal at all.
 # `splitKeyed` reads the diamond's own residual admission state as its competition key, so the one
 # authored element at `grosgrain` survives under two keys and refuses catchably, by name — live

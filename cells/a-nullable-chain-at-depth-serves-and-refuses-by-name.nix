@@ -1,4 +1,4 @@
-# `a-nullable-chain-at-depth` — a-nullable-chain-at-depth-serves-and-refuses-by-name, den-hoag-t93en. `nullOr` nested
+# `a-nullable-chain-at-depth` — a-nullable-chain-at-depth-serves-and-refuses-by-name. `nullOr` nested
 # 64 deep over `int` holds one definition at the chain's bottom: the leaf `int` judges it there, under the whole
 # descent, and a refusal renders its option path there too. The chain serves 5 and refuses "s" catchably, at an
 # identifier path (`chain.deep`) and at a keyword path (`chain."if"`), the two arms of the path rendering (the

@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 94 -- a class crossing addressed where the class does not realize is refused BY NAME at
-#    gen-delivery's `realize` (C74; den-hoag-9vkq; ADR-0028's Rider) ──
+#    gen-delivery's `realize` (C74, ADR-0028's Rider) ──
 # `realize`'s extras are addressed `{ <class>.<node> = [ module ]; }` and supplement a realization
 # without creating one, so an address at a node with no declared content for the class used to be
 # dropped at exit 0. The planted arm addresses `smocking.ruche` (ruche carries quilting only); the

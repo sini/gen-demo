@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── a collection declaring a field outside its closed set is refused BY NAME, catchably
-#    (den-hoag-collection-declared-element-type-fwjez; gen-schema's closed collection field set) ──
+#    (gen-schema's closed collection field set) ──
 # A collection's declaration takes `default`, `identity`, `merge` and `type`, and nothing else. A
 # misspelt field was once served silently (the collection read as if the field were absent); it is
 # now refused through the shared closed-options check, naming the door and the collection. The

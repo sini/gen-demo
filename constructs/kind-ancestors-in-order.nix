@@ -1,4 +1,4 @@
-# `kind-ancestors-in-order` (den-hoag-w523e): a chain and a diamond declared in one tree, the
+# `kind-ancestors-in-order`: a chain and a diamond declared in one tree, the
 # subjects of gen-schema's `ancestorsForKind`.
 { genMerge, genSchema }:
 let

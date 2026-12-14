@@ -1,9 +1,9 @@
 # shellcheck shell=bash
 # ── row 124 -- a member missing from mkHostedTerminal's adapter carriage is refused by name,
-#    catchably (den-hoag-54al9; ADR-0025 item 1) ──
+#    catchably (ADR-0025 item 1) ──
 # gen-bind's `mkHostedTerminal(...).adapter` takes one closed carriage: `extent`, `extraModules`,
 # `peersOf`, `engine` and `readerId` required, `marksOf`, `passthrough` and `thunkBindings` optional
-# (the peer relation is lifted and resolved by the injected `engine`, den-hoag-gayc U2b). Its native
+# (the peer relation is lifted and resolved by the injected `engine`). Its native
 # required formal used to abort on a carriage without a required member, past `tryEval`. It is a closed `prelude.door` now: the missing member is
 # refused when the adapter is applied, naming the door, the field and the required set. The
 # unplanted arm is C22's carriage shape spelt whole and asserts the peer relation it builds, so a

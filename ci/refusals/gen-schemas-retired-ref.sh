@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── row 101 -- gen-schema's `ref` is renamed `declarationOf` (den-hoag-2zjg1; C87) ──
+# ── row 101 -- gen-schema's `ref` is renamed `declarationOf` (C87) ──
 # The type of a field holding a declaration is `declarationOf`; the old name is no published name
 # (den-hoag-ufv7b): the planted arm reaches it and meets the evaluator's missing-attribute error. The
 # unplanted arm builds the same field through `declarationOf` and asserts a STDOUT

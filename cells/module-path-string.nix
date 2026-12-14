@@ -1,4 +1,4 @@
-# `module-path-string` — C43, den-hoag-submodule-admits-path-string-uetyh. A nesting type admits
+# `module-path-string` — C43. A nesting type admits
 # what nixpkgs admits as a module: a string naming a module file is the module under `either
 # (submodule M) str`, so the union reads `{ key = "sateen"; }` where it used to answer the string,
 # and `lint` collects that string as the engine imports it, where it used to drop it with no

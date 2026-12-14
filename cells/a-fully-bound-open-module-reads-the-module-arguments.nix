@@ -1,4 +1,4 @@
-# `a-fully-bound-open-module-reads-the-module-arguments` — den-hoag-4uta7. A `{ host, ... }:` module whose
+# `a-fully-bound-open-module-reads-the-module-arguments` — A `{ host, ... }:` module whose
 # every named formal gen-bind binds still reads the module system's own arguments (`config`, `lib`,
 # `options`, a caller's `specialArgs`) under nixpkgs' `lib.evalModules`, as the unwrapped module does
 # when nixpkgs serves `host`. gen-bind called it with the bound `host` alone. The closed `{ host }:`

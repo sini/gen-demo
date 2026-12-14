@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── a stated key reaching an instance through a foreign join is refused by name, catchably
-#    (den-hoag-b7v1h; C29) ──
+#    (C29) ──
 # C29's `bobbin` instance type redeclared beside a nixpkgs `submoduleWith` whose `specialArgs` carry
 # the caller's args. The join is nixpkgs' record and carries no refused set, so another instance's
 # `config` planted there was served: the instance read `id_hash` of another. gen's relation now

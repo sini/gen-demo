@@ -7,7 +7,7 @@
 #  - `wrapped`: gen `listOf int`, the same wrapped by `addCheck` (rejecting 9), and a nixpkgs `listOf`
 #    partner (rejecting 7), in that order; [7] and [9] refused, [8] served.
 #  - `moduleSet`: nixpkgs' `addCheck` over a nixpkgs submodule (rejecting `a = 7`) beside a gen submodule, the
-#    module set nixpkgs' own rebuild erases the wrapper over (den-hoag-8ip0d); { a = 7; } refused, { a = 8; }
+#    module set nixpkgs' own rebuild erases the wrapper over; { a = 7; } refused, { a = 8; }
 #    served with both declarations' options.
 # Red where any step serves a value one declaration rejects (gen-merge before the meet refused these pairs
 # outright, so its `8`s read REFUSED and red too).

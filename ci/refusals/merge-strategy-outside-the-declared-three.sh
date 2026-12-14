@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 138 -- a merge strategy outside the declared three is refused by name at wrap's intake
-#    (den-hoag-bvpuo; ADR-0025 item 1) ──
+#    (ADR-0025 item 1) ──
 # gen-bind's `wrap` reads a merge strategy from caller data, and only "bind-wins", "system-wins" and
 # "error" are declared. It used to act on any other value as bind-wins, silently: a misspelt
 # `sytem-wins` served the binding where the caller asked for the module system's value. The door

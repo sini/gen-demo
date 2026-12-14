@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 128 -- a member whose `includes` is not a list is refused BY NAME, catchably, with its aspect
-#    and the key (den-hoag-rc4mb; ADR-0025 item 1) ──
+#    and the key (ADR-0025 item 1) ──
 # A directly-supplied registry bypasses the aspect type, so `graphFacts` reads a hand-built member's
 # `includes` as given; a string there aborted in a builtin past tryEval, in an error class the
 # evaluators did not agree on. The unplanted arm leaves `includes` out (the type's declared default)

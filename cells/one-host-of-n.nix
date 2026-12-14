@@ -1,4 +1,4 @@
-# `delivery-one-host` — one-host-of-n, den-hoag-ien5k. `spindle7`'s toplevel in a 16-spindle fleet is
+# `delivery-one-host` — one-host-of-n. `spindle7`'s toplevel in a 16-spindle fleet is
 # the same derivation as `spindle7` realized alone, so the fleet's other nodes contribute nothing to
 # one host's read. Red if a peer's projection leaks into a host's value (the drvPaths part). EXERCISE,
 # not an oracle for the change it accompanies: the corpus counts no thunks, and the cell is green on

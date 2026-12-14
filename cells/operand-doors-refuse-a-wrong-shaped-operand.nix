@@ -1,4 +1,4 @@
-# `operand-doors-refuse-a-wrong-shaped-operand` — C184, den-hoag-l3cwb. gen-program's
+# `operand-doors-refuse-a-wrong-shaped-operand` — C184. gen-program's
 # `ruleEdges` over a non-model, `adjudicate` over a solved record with an integer atom, and
 # `groundInstances` with a non-function `door` are each refused at the door; the same calls over
 # well-formed operands answer. What each refusal SAYS is refusals row 148.

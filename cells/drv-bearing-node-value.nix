@@ -1,4 +1,4 @@
-# `drv-bearing-node-value` — C124, den-hoag-c5cj. A node value that IS a package, overlaid with `//`,
+# `drv-bearing-node-value` — C124. A node value that IS a package, overlaid with `//`,
 # flows through the memo plane, hashes, and an edit to the overlay reaches its dependent. A `//`
 # overlay keeps the package's drvPath, and the plane used to hash a derivation on its drvPath alone,
 # so the edited producer read UNCHANGED and its dependent kept the stale overlay: the warm answer

@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 149 -- a fixpoint step that withdraws an edge the accumulator holds is refused BY NAME, even
-#    when it preserves the edge COUNT (gen-graph ba6d1df, den-hoag-acgy; ADR-0025 item 1) ──
+#    when it preserves the edge COUNT (gen-graph ba6d1df, ADR-0025 item 1) ──
 # `fixpoint`'s termination guard tests the subset order over edge content, where it used to test the
 # cardinality: a step that retracts `a → x` and asserts `a → y` leaves the count unchanged, so the
 # oscillation passed the guard and its walk was returned as a fixpoint. The planted step does exactly

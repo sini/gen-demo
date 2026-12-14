@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 51 -- a self-referential type's name is rendered within a budget, so its refusal returns
-#    (gen-types, den-hoag-ns1z9) ──
+#    (gen-types) ──
 # `r = union [ int (listOf r) ]` holds itself, and gen-types built a combinator's name by
 # interpolating its members' names, so rendering `r`'s name in a refusal needed its own value: the
 # option ACCEPTED a well-typed tree but aborted with `infinite recursion` (uncatchable) on an

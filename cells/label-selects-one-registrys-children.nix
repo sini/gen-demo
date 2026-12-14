@@ -1,4 +1,4 @@
-# `label-selects-one-registrys-children` — den-hoag-f77c8 U1b. Over U1a's two-label host (a `selvage`
+# `label-selects-one-registrys-children` — Over U1a's two-label host (a `selvage`
 # kind declaring two entries, `edging` and `trim`, both producing `picot`), gen-select's
 # `sel.containedAs "edging"` selects exactly the `edging` children, where `sel.kind` of the `picot`
 # kind selects both registries. The label is read through the scope context's `containedAs`

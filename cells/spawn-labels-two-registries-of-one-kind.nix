@@ -1,4 +1,4 @@
-# `spawn-labels-two-registries-of-one-kind` — den-hoag-f77c8 U1a. A `selvage` host declares two
+# `spawn-labels-two-registries-of-one-kind` — A `selvage` host declares two
 # spawn entries producing ONE kind, `picot`: `edging` and `trim`. gen-scope's query `containedAs`
 # answers each child the label of the entry that grew it, beside the `kind` both share; and over
 # gen-select's scope context `sel.kind` of the `picot` kind selects both. The query answers the root

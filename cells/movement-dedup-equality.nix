@@ -1,4 +1,4 @@
-# `movement-dedup-equality` — C4b, den-hoag-behm0. A dedup decides on the relation its own
+# `movement-dedup-equality` — C4b. A dedup decides on the relation its own
 # constructor DECLARES, never on an encoding of it: `dedups.byDatum` says "structural equality on
 # the datum itself", and structural equality in Nix is `==`. Two arms on `collisionGraph`'s shape,
 # differing in one token. The reference's three identical data collapse 3 → 1 and record two drops,

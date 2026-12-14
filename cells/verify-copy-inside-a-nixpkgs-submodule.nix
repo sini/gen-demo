@@ -1,4 +1,4 @@
-# `verify-copy-inside-a-nixpkgs-submodule` — den-hoag-dk6zg. A `//` copy that replaces a `spool` enum's
+# `verify-copy-inside-a-nixpkgs-submodule` — A `//` copy that replaces a `spool` enum's
 # `verify` keeps the enum's `check`, and a nixpkgs `submodule` evaluates its options with nixpkgs' own
 # option evaluation, which reads that `check` alone, so the value the copy's `verify` rejects was served
 # inside it, at any depth, under a nixpkgs `attrsOf`, as the member a nixpkgs `either` chooses, or below a

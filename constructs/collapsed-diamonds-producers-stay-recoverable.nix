@@ -1,4 +1,4 @@
-# ── C189 — A COLLAPSED DIAMOND'S PRODUCERS STAY RECOVERABLE (den-hoag-u528o) ──
+# ── C189 — A COLLAPSED DIAMOND'S PRODUCERS STAY RECOVERABLE ──
 # `mintStrata` collapses two emitters of one identifier into one node when their contributions agree
 # (a diamond: both reach the same minted fact). The node record is closed to `{ identity; kind;
 # content; }`, so which emitters produced it was unrecoverable; the result now carries a sibling

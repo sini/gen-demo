@@ -1,4 +1,4 @@
-# `warm-reused-tree-reports-its-orphan` — C32, den-hoag-warm-path-still-discards-mw5t6. C30's seam
+# `warm-reused-tree-reports-its-orphan` — C32. C30's seam
 # on the WARM path: a re-compose that reuses a leaf typed with gen-merge's nesting seam reports the
 # def its nested tree dropped, equal to a cold re-evaluation of the same modules. The leaf's
 # presence in `warmDecision.reused` is asserted, so a warm run that remerged it through the cold arm

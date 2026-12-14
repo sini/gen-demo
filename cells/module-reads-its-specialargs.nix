@@ -1,4 +1,4 @@
-# `module-reads-its-specialargs` — den-hoag-specialargs-module-arg-b01wy. A loom's module reads the module
+# `module-reads-its-specialargs` — A loom's module reads the module
 # argument `specialArgs`: as a formal while folding values, as a formal while choosing its `imports`, and from
 # the whole argument set (`args@{ ... }`); a `_module.args.specialArgs` definition does not reach it, a caller's
 # own `specialArgs.specialArgs` does, and a gen `submodule` child reads its own type's arguments, not its

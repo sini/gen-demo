@@ -2,7 +2,7 @@
 # ── a `verify` below nixpkgs' `uniq`, and at the meet of a door copy, is read on the settled value ──
 # A gen `submodule` copied with a `verify`, below `lib.types.uniq`, and the `mkOptionType` door over an `addCheck`
 # copy stating the same `verify`, declared before a plain `attrsOf`: a value the `verify` rejects is refused by the
-# `verify`'s own text (den-hoag-x7qe5; owner Ruling 8, ADR-0039). gen-merge served both values. The unplanted arm is
+# `verify`'s own text (owner Ruling 8, ADR-0039). gen-merge served both values. The unplanted arm is
 # the same declarations given a value the `verify` admits and prints it, so a fold refusing everything cannot pass;
 # the catchable arm holds that the refusal is a throw.
 row_a_verify_through_a_threaded_wrapper='let

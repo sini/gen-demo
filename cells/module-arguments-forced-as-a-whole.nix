@@ -1,4 +1,4 @@
-# `module-arguments-forced-as-a-whole` — den-hoag-b44rx. A loom forces its whole `_module.args` set, `mkForce
+# `module-arguments-forced-as-a-whole` — A loom forces its whole `_module.args` set, `mkForce
 # { shuttle = 1; }`, at the top in `treadle.nix` and in the module of a gen `submodule` option `bolt`, beside a
 # reader of `shuttle`. Each evaluation's `config._module.args` keys, the `shuttle` read and the `name` a module
 # finds through `config._module.args` must equal the same construction over nixpkgs' types and `evalModules`, which

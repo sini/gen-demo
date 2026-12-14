@@ -1,4 +1,4 @@
-# `tree-names-its-position` — C138, den-hoag-tree-type-no-name-arg-xy2r0. A gen module tree (`spool`,
+# `tree-names-its-position` — C138. A gen module tree (`spool`,
 # an `evalModuleTree` call's `.type`) whose module reads `name` is named as nixpkgs' `submoduleWith`
 # names it: the attribute name under `attrsOf`, mounted in nixpkgs' own `lib.evalModules` and in
 # gen-merge's `evalModuleTree`, and `‹name›` in its docs. The name is an overridable

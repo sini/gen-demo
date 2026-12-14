@@ -5,7 +5,7 @@
 # record's, read off the merge's result at that key only. A sibling whose key set reads the read
 # tree, an inner `mkIf` below the node, and siblings that add keys or are `mkIf` on another key's
 # tree all read nixpkgs' value, where they aborted uncatchably. A merge overridden to swap two
-# keys' trees serves nixpkgs' value (den-hoag-lif3n), where it was refused. One that decides the
+# keys' trees serves nixpkgs' value, where it was refused. One that decides the
 # swap on an element's value is refused, catchably, where it read an element the fold over the
 # definitions placed otherwise, never served a wrong value (the T5 row
 # `a-value-reading-merge-below-a-foreign-chain-node-is-refused-where-it-reads` says where).

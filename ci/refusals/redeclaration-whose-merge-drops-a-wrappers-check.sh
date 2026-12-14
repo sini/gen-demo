@@ -1,8 +1,8 @@
 # shellcheck shell=bash
-# ── row 129 -- a redeclaration whose merge drops a wrapper's check, BY NAME (C117, den-hoag-lsmnv) ──
+# ── row 129 -- a redeclaration whose merge drops a wrapper's check, BY NAME (C117) ──
 # `addCheck` over gen-merge's `int` keeps `int`'s name and relation, so declaring it beside plain `int`
 # joins to bare `int`, which would serve what the added check refuses. gen-merge meets the pair
-# (den-hoag-l1j4q, owner-ruled 2026-10-06): the planted arm defines `5`, which the added check
+# (owner-ruled 2026-10-06): the planted arm defines `5`, which the added check
 # rejects, and is refused by name. The unplanted arm declares the same pair and serves `2`, so a fold
 # refusing every redeclaration cannot pass.
 row_redeclaration_whose_merge_drops_a_wrappers_check='let

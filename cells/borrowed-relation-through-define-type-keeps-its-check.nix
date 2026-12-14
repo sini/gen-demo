@@ -1,4 +1,4 @@
-# `borrowed-relation-through-define-type-keeps-its-check` — den-hoag-23u3j. A caller's nixpkgs record that borrows gen's
+# `borrowed-relation-through-define-type-keeps-its-check` — A caller's nixpkgs record that borrows gen's
 # own `int` relation over a narrower check of its own is still the caller's record: the published `types.defineType`
 # returns it as itself, as it returns every record it did not complete, so its check stands wherever it is declared.
 # The door completed it, because it read a completion from the relation alone, and published a `check` from gen's words,

@@ -1,4 +1,4 @@
-# `declaration-of-unbound-refused` — C87, den-hoag-registry-types-outside-kind-d24lq. The C87 types,
+# `declaration-of-unbound-refused` — C87. The C87 types,
 # declared on plain options that no registry binds: `tip` given the identifier "gilt", and `spares`
 # given `gilt gilt`, and `cords` (an `attrsOf`) given `a = "gilt"`. With no binding there is no scope to resolve a reference in, so each is refused
 # catchably rather than served as the raw identifier and the undeduplicated list. A gen-schema that

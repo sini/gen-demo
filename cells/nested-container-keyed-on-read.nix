@@ -1,4 +1,4 @@
-# `nested-container-keyed-on-read` — C156, den-hoag-mda6f. A gen `attrsOf` or `listOf` whose element
+# `nested-container-keyed-on-read` — C156. A gen `attrsOf` or `listOf` whose element
 # is gen's own `attrsOf` or `listOf` of a gen submodule, in gen-merge's own `evalModuleTree`, gives
 # nixpkgs' value for the same construction over its own types at an element beside a sibling that
 # is outside the inner container's domain, beside a sibling whose own element throws, and beside a

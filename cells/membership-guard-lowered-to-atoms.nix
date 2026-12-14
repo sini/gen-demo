@@ -1,4 +1,4 @@
-# `membership-guard-lowered-to-atoms` — C105, den-hoag-fuci. Three settled shapes (a negated
+# `membership-guard-lowered-to-atoms` — C105. Three settled shapes (a negated
 # present aspect, an unconditionally excluded one, a two-guard chain) all admit, with `yoke` and
 # `placket` out and `collar` in. Adding one exclude cycle with no negation written at the guard —
 # `dart` enters through `welt-held` and unpicks `welt` — reds the pass: `dart` is `U`, `included`

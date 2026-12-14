@@ -1,10 +1,10 @@
-# `identity-regimes` — C56, den-hoag-3f39. gen-algebra's intensional identity under ADR-0034,
+# `identity-regimes` — C56. gen-algebra's intensional identity under ADR-0034,
 # composed with the hub's ONE mint (`substrate.identity.hashIdentity`) rather than a stub: the
 # encoder `mkIntensional` over a `basting` registry and `conservativeEq`.
 #
 # The six `checks` items (the two throw-refusals, `revision` required and a lambda in `args`, are
 # `ci/refusals/intensional-encoders-two-throw-refusals.sh`):
-#   1. a registered construction DECIDES ONE TYPE AND KEYS NOTHING (den-hoag-6orb8 U1; den-hoag-hhki8):
+#   1. a registered construction DECIDES ONE TYPE AND KEYS NOTHING:
 #      it carries no exact identity (no digest, so no key site keys on it), and its declared
 #      comparison subject carries the relation, not the name — one coordinate built twice is one
 #      value, differing `args` are two, and the two carry EQUAL names;
@@ -16,7 +16,7 @@
 #      identity demand is gen-types' `idOf`, den-hoag-6orb8 A1), so a refusal under `__id` surfaces,
 #      catchably, exactly as one under an ordinary key does, beside inert controls that decide both
 #      ways. A self-referential payload aborts the evaluator uncatchably and no cell can hold it;
-#   4. the search runner is RETIRED (den-hoag-b7u1v): gen-algebra publishes no `search`, so no key
+#   4. the search runner is RETIRED: gen-algebra publishes no `search`, so no key
 #      site reads the regime outside the regime's own readers;
 #   5. the UNMIGRATED regime decides on content, not the name — one program point, one shared `fn`,
 #      differing inert `closure` ⇒ unequal, while an equal closure still identifies. It is the
@@ -105,7 +105,7 @@ in
     && !(decides (sealedEq { zz = throw "plain"; } { zz = throw "plain"; }))
     && sealedEq { zz = "v"; } { zz = "v"; }
     && !(sealedEq { zz = "v"; } { zz = "w"; })
-    # 4 — the search runner is retired (den-hoag-b7u1v): no key site outside the regime readers
+    # 4 — the search runner is retired: no key site outside the regime readers
     && !(genAlgebra ? search)
     # 5 — the unmigrated regime: same name, differing closure, unequal
     && regimeTagOf (identityOf unmigrated) == "u"

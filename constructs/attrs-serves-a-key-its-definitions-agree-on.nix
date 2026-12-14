@@ -1,4 +1,4 @@
-# ── C195 — `attrs` SERVES A KEY ITS DEFINITIONS AGREE ON (den-hoag-t1j4z, ADR-0039). C23's fold
+# ── C195 — `attrs` SERVES A KEY ITS DEFINITIONS AGREE ON (ADR-0039). C23's fold
 # unions disjoint keys; two modules that set ONE key refused whatever their values, so two hands
 # writing the same `warp = "flax"` were told they collided. Equal values lose nothing, so the key
 # serves nixpkgs' value; different values refuse, and refuse only where that key is read: the

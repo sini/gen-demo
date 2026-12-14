@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 137 -- an engine-owned `_module.<k>` re-declared takes nixpkgs' value or a named refusal
-#    (den-hoag-module-decl-shapes-parity-wv300; ADR-0025 item 1) ──
+#    (ADR-0025 item 1) ──
 # nixpkgs merges its own `_module` options with a module's declarations. A `submodule`-typed
 # `options._module` takes every `_module.<x>` the engine does not own, and an `apply` on `args` inside
 # it maps the merged set; gen-merge refused the leaf as a single option. An owned key re-declared with

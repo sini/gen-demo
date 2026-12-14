@@ -1,4 +1,4 @@
-# `foreign-consumer-mounted-at-root` — C144, den-hoag-threadedforeign-parity-residue-0hew4. A
+# `foreign-consumer-mounted-at-root` — C144. A
 # foreign record outside the six that declares a gen nesting element reaches gen-merge's threaded
 # channel. Where its rebuild threads, at any depth, it serves nixpkgs' value: nixpkgs' `uniq` over
 # `attrsOf bolt`, two containers in. Where its rebuild CONSUMES the handed list as its own modules

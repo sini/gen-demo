@@ -1,4 +1,4 @@
-# `foreign-lazy-container-mount` — C125, den-hoag-lazyattrsof-nested-defs-abort-o3oz5. nixpkgs' own
+# `foreign-lazy-container-mount` — C125. nixpkgs' own
 # `lib.evalModules` mounts gen's `lazyAttrsOf (attrsOf spool)` and `lazyAttrsOf (listOf spool)`,
 # where `spool` is a gen submodule. Each spool is one root evaluation, so the foreign eval reads
 # `sateen` through it, which is nixpkgs' value for the same construction over its own types.

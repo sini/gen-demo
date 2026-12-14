@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── one-host-of-n -- content with no terminal at the LAST host of a fleet is refused BY NAME on
-#    ANOTHER host's read (den-hoag-ien5k; ADR-0028's Rider) ──
+#    ANOTHER host's read (ADR-0028's Rider) ──
 # The key set is content-decided, so `realize`'s content check reads every node's class set at the
 # realization's root: a read of `spindle0` alone still refuses `spindle15`'s `gusset` content, which no
 # terminal realizes. The unplanted arm reads the same value and asserts it (`spindle0`'s hostName), so

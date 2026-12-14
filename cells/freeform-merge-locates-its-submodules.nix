@@ -1,4 +1,4 @@
-# `freeform-merge-locates-its-submodules` — den-hoag-htwjd. A loom whose freeform type is defined by
+# `freeform-merge-locates-its-submodules` — A loom whose freeform type is defined by
 # three modules, each an `attrsOf` submodule declaring one sub-option and two declaring the same one,
 # reads the merged freeform type's sub-option `declarations`: each names the file that defined it, in
 # nixpkgs' module order, where gen-merge read `<unknown-file>`. nixpkgs' `optionType.merge` rebuilds a

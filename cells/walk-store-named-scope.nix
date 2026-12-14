@@ -1,4 +1,4 @@
-# `walk-store-named-scope` — C46, den-hoag-u9k7j. A caller's node names are keyed by their text, so
+# `walk-store-named-scope` — C46. A caller's node names are keyed by their text, so
 # an evaluated scope over `pewter` and two scopes named `baseNameOf` of `hello` and `jq` is walked
 # `contains*` from `pewter` by gen-scope's `resolve`: it answers all three nodes, the deepest
 # witness path ends at the `jq` scope, the answered names keep their context, and the same edges as

@@ -4,7 +4,7 @@
 # Row 79: nixpkgs refuses a v2 type whose `check` is replaced by `//` (its merge computes the verdict
 # from the check it shipped), and gen-merge used to accept it. Row 80: on a submodule-bearing v2 type
 # nixpkgs erases the override without a word when it rebuilds the type; gen-merge enforces it as a
-# check, so a value the override rejects is refused by name (den-hoag-ukitj).
+# check, so a value the override rejects is refused by name.
 # Each unplanted arm is the same option with the plant removed and prints the value.
 row_ad_hoc_check_override_of_a_nixpkgs_v2_type='let
   flake = builtins.getFlake (toString ./.);

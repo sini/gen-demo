@@ -1,4 +1,4 @@
-# `kind-inheritance-resolves-a-value` — C26, den-hoag-0pk67. The corpus's `dart` kind declares
+# `kind-inheritance-resolves-a-value` — C26. The corpus's `dart` kind declares
 # `inherits = [ "notch" ]` and no `grade` option of its own; `darts.chambray` sets only `bevel`, so
 # a resolved `grade == "waxed"` on the real corpus is the relocated pass composing by NAME (ADR-0016
 # ruling 7), not two defaults agreeing. A mirrored fixture with the same shape and `inherits`

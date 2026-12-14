@@ -1,4 +1,4 @@
-# `inspect-walks-the-corpus-graph` — C25, den-hoag-graph-viz-viy69. `faille` is the node no declared
+# `inspect-walks-the-corpus-graph` — C25. `faille` is the node no declared
 # edge reaches, which is this corpus's own stated fact about itself and what makes C5's dynamic edge
 # observable elsewhere. The WALK is asked rather than the edge list — one step per label, resolved by
 # gen-scope's calculus over the IR's lifted scope: the IR's `perLabel` is an attrset of accessors and

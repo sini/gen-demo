@@ -1,4 +1,4 @@
-# `boundary-mark-withholds-through-every-walk` — C190, den-hoag-4or0a U1. `selvage` carries a mark
+# `boundary-mark-withholds-through-every-walk` — C190. `selvage` carries a mark
 # admitting no label, so the `parent` edge to `bolt` and the `imports` edge to `warp` are withheld,
 # and every walk from it answers what `resolve` answers: nothing inherited, nothing collected.
 # `weft`, unsealed, reads both through the same walks.

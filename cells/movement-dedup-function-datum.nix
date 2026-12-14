@@ -1,4 +1,4 @@
-# `movement-dedup-function-datum` — C38, den-hoag-eunp3. A NixOS module is a function, and
+# `movement-dedup-function-datum` — C38. A NixOS module is a function, and
 # `dedups.byDatum` used to address a datum with `toJSON`, which aborts on a lambda where `tryEval`
 # cannot hold it. Step 8 now gives every lambda one tag in the bucket address and leaves the
 # decision to `==`: `cambricModule`, one binding at `grosgrain` and `faille`, collapses, while a

@@ -1,4 +1,4 @@
-# `submodule-verify-copy-through-each-door` — den-hoag-d74w0. A gen `submodule` copied with a `verify`, alone and
+# `submodule-verify-copy-through-each-door` — A gen `submodule` copied with a `verify`, alone and
 # beside an ad-hoc check override, completed through `types.defineType` and `mkOptionType`, is used as an option's
 # type, bare and as `attrsOf`'s element. Its `verify` reads the member (`v.a`, which the submodule defaults) and a
 # relation across definitions (`a = 1` needs `b = 1`), so it holds of the merged value of a split and of no

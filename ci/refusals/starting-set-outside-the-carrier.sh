@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 150 -- a starting set outside the carrier is refused BY NAME at both arm heads
-#    (gen-scope da163680, den-hoag-qy84y; ADR-0025 item 1) ──
+#    (gen-scope da163680, ADR-0025 item 1) ──
 # `leastModel seed program` takes a set of ground atoms: an attribute set whose every value is `true`.
 # A seed carrying a payload was served by the closure arm (which reads the member's NAME and rebuilds
 # canonically) and carried through by the round arm, so the two arms computed different things about a

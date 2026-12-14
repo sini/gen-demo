@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 163 -- a functor-form module function at an aspect position is refused BY NAME, where it was
-#    read as config and the class value came back null (den-hoag-a3eys) ──
+#    read as config and the class value came back null ──
 # `lib.setFunctionArgs` builds `{ __functionArgs; __functor; }`, an attrset, so a submodule reads it as
 # CONFIG: its two keys landed in the aspect's freeform slot and `nixos` stayed null with no error. The
 # planted arm writes that shape at an aspect; the unplanted arm writes its lambda twin, which is served,

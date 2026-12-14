@@ -1,4 +1,4 @@
-# `include-closure-delivers-split` — C113, den-hoag-5q36i. `probe` lists only `interfacing`, which
+# `include-closure-delivers-split` — C113. `probe` lists only `interfacing`, which
 # has no `nixos` of its own in `corpus.nix`, includes `selvage`, and has a second definition that is
 # a `{ config, ... }:` function (`gen-modules/interfacing.nix`). It receives exactly two `nixos`
 # modules: `selvage`'s, through the include, and the function part's. Before delivery followed

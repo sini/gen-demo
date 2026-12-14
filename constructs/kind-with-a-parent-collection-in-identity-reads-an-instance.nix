@@ -1,5 +1,5 @@
 # ── A KIND WITH A PARENT, ITS COLLECTION LEFT IN THE IDENTITY, HOLDS A VALUE THAT READS AN INSTANCE ──
-# (den-hoag-9zyp7 OQ2; den#719's shape, undeclared, on a kind that composes a parent.) A `berth` kind
+# (den#719's shape, undeclared, on a kind that composes a parent.) A `berth` kind
 # inherits `dock`, and its `waivers` collection holds a note whose value reads the instance `kelp`. A kind
 # that composes a parent is a keyed module: its graph node is its declaration node, read before
 # composition, and its mark key is read only where another occurrence of its name meets it; so importing

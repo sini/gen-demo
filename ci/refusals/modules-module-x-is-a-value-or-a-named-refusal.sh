@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── row 133 -- a module's `_module.<x>` is a value or a named refusal, never a silent drop (den-hoag-lnleu) ──
+# ── row 133 -- a module's `_module.<x>` is a value or a named refusal, never a silent drop ──
 # gen-merge read only `_module.args` and `_module.freeformType` and dropped every other `_module`
 # definition unread. An unknown sub-key is an option that does not exist (absorbed under a
 # `freeformType`), and `specialArgs` is set by `evalModuleTree`'s caller, never by a module: each is a

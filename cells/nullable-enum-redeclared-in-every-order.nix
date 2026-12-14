@@ -1,4 +1,4 @@
-# `nullable-enum-redeclared-in-every-order` — den-hoag-kbiu2. One option is declared three times by
+# `nullable-enum-redeclared-in-every-order` — One option is declared three times by
 # nixpkgs' `nullOr (enum [ … ])`, one member each. nixpkgs joins the declarations to the nullable union
 # of the members. Under the meet gen's engine owed each declaration's check whole, because it read an
 # operand's parameters at the top constructor only, so it refused every member but the one all three

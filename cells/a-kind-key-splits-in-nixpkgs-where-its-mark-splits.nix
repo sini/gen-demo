@@ -1,4 +1,4 @@
-# `a-kind-key-splits-in-nixpkgs-where-its-mark-splits` — den-hoag-y9j03. One declaration literal of a kind `gusset` under two schemas that differ in one
+# `a-kind-key-splits-in-nixpkgs-where-its-mark-splits` — One declaration literal of a kind `gusset` under two schemas that differ in one
 # construction parameter is one declaration node, and nixpkgs' `lib.evalModules` keeps one module per
 # reference key, so each pair reads how many constructions nixpkgs kept: two where the marks differ, one
 # where they agree. The key reads the base and the mixins as the def they resolve to, a sealed parameter

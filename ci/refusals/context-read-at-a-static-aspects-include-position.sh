@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 147 -- a context read at a STATIC aspect's include position is refused BY NAME, catchably
-#    (den-hoag-ekq31; ADR-0025 item 1; first-order rules design: `always ⇒ readCtx` is `unsafe-read`) ──
+#    (ADR-0025 item 1, first-order rules design: `always ⇒ readCtx` is `unsafe-read`) ──
 # The aspect type stamps a key on a term written at `includes`, so the include-site classifier took it
 # for inline CONTENT with no sites and the read vanished at rc 0. The unplanted arm names an aspect at the
 # same position and asserts a STDOUT VALUE, the local site, so a classifier that refused every include

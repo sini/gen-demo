@@ -1,4 +1,4 @@
-# `trace-distinct-nodes` — C98, den-hoag-g1qy0. Distinct nodes stay distinct in every record the
+# `trace-distinct-nodes` — C98. Distinct nodes stay distinct in every record the
 # trace cluster keeps; only a display may render two alike. A derivation standing where a scope name
 # belongs is Nix-distinct from the store path it coerces to. The trace refuses it where the
 # entry is minted, and the sort key refuses it by name over a hand-built entry, where it used to

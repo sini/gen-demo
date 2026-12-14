@@ -1,4 +1,4 @@
-# `warm-over-a-refused-prior-equals-cold` — den-hoag-genonly-attrs-serve-past-check-khk2v. A warm evaluation over a
+# `warm-over-a-refused-prior-equals-cold` — A warm evaluation over a
 # prior that refuses runs through the prior's own continuation, never through its refusal: over a hearth whose
 # undeclared `ember` the edit declares, and over a hearth whose `_module.check` defaults to an uncatchable `abort` the
 # edit overrides, the warm evaluation is admitted warm and its `config` and `provenance` equal the cold evaluation's.

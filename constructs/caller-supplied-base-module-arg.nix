@@ -1,4 +1,4 @@
-# ── C29 — A KIND'S MODULES RECEIVE A CALLER-SUPPLIED BASE MODULE ARG (den-hoag-jyiji) ──
+# ── C29 — A KIND'S MODULES RECEIVE A CALLER-SUPPLIED BASE MODULE ARG ──
 # `denful/den#687`: a module that forces an argument WHILE DECLARING AN OPTION cannot be
 # served from `_module.args`, because reading that forces the config fixpoint the module is
 # part of. The abort is an INFINITE RECURSION naming neither the module nor the argument,

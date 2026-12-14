@@ -1,4 +1,4 @@
-# `number-redeclared-either-order` — den-hoag-kawe8. One option is declared by nixpkgs' `number`,
+# `number-redeclared-either-order` — One option is declared by nixpkgs' `number`,
 # which IS `either int float`, and by gen-merge's `number`, one gen-types leaf. With no row for it,
 # gen's `number` published its own name with no payload, so the pair refused in both orders on both
 # engines. gen-merge now publishes it under nixpkgs' `either` over its own `int` and `float`

@@ -7,7 +7,7 @@
 # different bodies written in one file under one origin, are refused by name at MERGE. Bindings a
 # `mapAttrs` built carry no position, so two such bodies under one origin cannot show they are one
 # declaration and refuse too. A binding without an origin is refused at registration. One factory
-# site called with two bodies under one origin still collapses (den-hoag-yqz1j, with the owner).
+# site called with two bodies under one origin still collapses (with the owner).
 {
   asserts,
   genBind,

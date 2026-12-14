@@ -1,4 +1,4 @@
-# `codomain-seam-guard` — C81, den-hoag-vznda. A body may not acquire a node record through
+# `codomain-seam-guard` — C81. A body may not acquire a node record through
 # `self.node` across an edge its node did not declare (gen-scope's codomain contract, R§2.6.3). Two
 # sibling bolts under one `loom` read each other's `ply`, once through an ordinary synthesized body
 # and once through a circular attribute's step, which reaches the substrate by a different path. On

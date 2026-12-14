@@ -4,8 +4,8 @@
 # gen-types' checkers are `checkedListOf`/`checkedAttrsOf`/`checkedOption` (gen-merge keeps
 # `listOf`/`attrsOf` for its option types), gen-select's disjunction is `anyOf` (gen-prelude
 # keeps `any`), gen-product's addressing doors are `nodeAt`/`nodeCoordinates` and its display helper is
-# `show.node`, a nested export (den-hoag-o6b81). The old names are no
-# published names (den-hoag-ufv7b): each planted arm reaches one and meets the evaluator's
+# `show.node`, a nested export. The old names are no
+# published names: each planted arm reaches one and meets the evaluator's
 # missing-attribute error, not a library refusal. The unplanted arm builds through every successor and asserts a STDOUT
 # VALUE (each arm's value is a string, as `nix eval --raw` coerces it), so a library that refused
 # everything cannot pass it. Every addressing is bound in the prelude: a `}` inside a

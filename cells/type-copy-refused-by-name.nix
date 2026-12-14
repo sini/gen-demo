@@ -1,4 +1,4 @@
-# `type-copy-refused-by-name` — C168, den-hoag-6orb8 U1b. A type's identity is a claim about the
+# `type-copy-refused-by-name` — C168. A type's identity is a claim about the
 # record its constructor completed. A `//` that replaces the `verify` of a `spool` type keeps the
 # mark while admitting every value, so comparing it with the type it was copied from is refused by
 # name, never answered `true`; declared as an option it is still served, and declaring the true type

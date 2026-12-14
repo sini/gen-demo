@@ -1,5 +1,5 @@
 # ── A KIND'S COLLECTION, LEFT IN THE IDENTITY, HOLDS A VALUE THAT READS AN INSTANCE OF THE KIND ──
-# (den-hoag-9zyp7; den#719's shape, undeclared.) A `berth` kind's `waivers` collection holds a note whose
+# (den#719's shape, undeclared.) A `berth` kind's `waivers` collection holds a note whose
 # value reads the instance `kelp`, and the schema does NOT declare `waivers` `identity = false`, so its
 # contents stay in the kind's mark. Importing the kind into `kelp` reads only the cells the import
 # consumes, never the identity, so the instance and the identity are both values. A `//` copy that

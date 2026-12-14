@@ -1,4 +1,4 @@
-# `extent-peer-bounded` — C22, den-hoag-gcr8x. `grommet` carries the `batting` mark, which admits no
+# `extent-peer-bounded` — C22. `grommet` carries the `batting` mark, which admits no
 # label, so its handed `specialArgs.nodes` is bounded to empty; `bodkin` and `awl` carry no mark and
 # are handed the whole class, including themselves (the relation carries self-loops). The withheld
 # half is read straight off the adapter — bypassing `realize` — because ADR-0026's one stated

@@ -1,4 +1,4 @@
-# `functor-module-args-applied` — C135, den-hoag-genmerge-functor-module-application-u6lf8. A
+# `functor-module-args-applied` — C135. A
 # nixpkgs `setFunctionArgs`-wrapped `{ myArg, ... }:` module, the wrapper a lowering puts around a
 # module function, is a function module to nixpkgs: it is applied by its published `__functionArgs`,
 # and `myArg` is served from `_module.args`. Through gen-merge's `evalModuleTree` it reads the value

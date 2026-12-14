@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 162 -- a def that carries the resolver's `_file` for a declared parent does not make the plain-tree
-#    desugar skip that parent: the label is a claim, the value is what counts (den-hoag-5n8ey; ADR-0025 item 1) ──
+#    desugar skip that parent: the label is a claim, the value is what counts (ADR-0025 item 1) ──
 # Row 123's `notch`/`dart` pair on a plain `mkSchemaOption` tree. A user module may set `_file` to the
 # string `evalSchema`'s pass writes for `dart` inheriting `notch`; gen-schema counts that string as the
 # resolver's only on a def whose value is exactly one import, so a def with that string and its own

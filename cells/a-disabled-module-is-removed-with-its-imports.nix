@@ -1,4 +1,4 @@
-# `a-disabled-module-is-removed-with-its-imports` — den-hoag-7o7i9. A module may name others in
+# `a-disabled-module-is-removed-with-its-imports` — A module may name others in
 # `disabledModules`, and the collection drops each named module with its imports, as nixpkgs'
 # `collectModules` does: a path module named by its path takes the module it imports with it, and a keyed
 # module is named by its `key`. Both engines read `[ "kept" ]`. The discriminator is the same modules

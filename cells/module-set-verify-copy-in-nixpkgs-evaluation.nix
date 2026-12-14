@@ -1,4 +1,4 @@
-# `module-set-verify-copy-in-nixpkgs-evaluation` — den-hoag-olrmz. A gen `submodule`, and a gen `attrsOf` of one,
+# `module-set-verify-copy-in-nixpkgs-evaluation` — A gen `submodule`, and a gen `attrsOf` of one,
 # copied with a `verify` that reads a member and completed through `types.defineType` or `mkOptionType` (once, or
 # with the door's output re-entered through `mkOptionType`), is declared in nixpkgs' own `lib.evalModules`. nixpkgs
 # reads the record's `merge` and the rebuild it calls at the option's fixup, so the copy states its `verify` there:

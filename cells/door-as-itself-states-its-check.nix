@@ -1,4 +1,4 @@
-# `door-as-itself-states-its-check` — a-door-returned-as-itself-states-its-check, den-hoag-v4cw1.
+# `door-as-itself-states-its-check` — a-door-returned-as-itself-states-its-check.
 # A door that returns a record as itself publishes that record's `check` and `merge` unchanged. A `//` copy whose check
 # is marked coherent, as nixpkgs' `addCheck` marks its own, over a merge that does not state it, is read by nixpkgs'
 # `lib.evalModules` through `merge.v2`'s `headError` alone, so gen-merge served a value the check rejects: a gen

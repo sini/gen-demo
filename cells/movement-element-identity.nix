@@ -1,4 +1,4 @@
-# `movement-element-identity` — C4b, den-hoag-2vzn. `diamondMoved`'s two-route arrival to
+# `movement-element-identity` — C4b. `diamondMoved`'s two-route arrival to
 # `grosgrain` mints exactly ONE element (`value == [ "cambric" ]`, no refusal under `tieSet =
 # refuse`); `collisionMoved`'s three declarations of identical content — two authored at
 # `grosgrain`, one at `faille` — mint three, because element identity is the declaration coordinate

@@ -1,6 +1,6 @@
 # `caller-check-on-a-door-return-re-doored` — a-caller-check-laid-on-a-door-return-survives-a-second-door,
 # den-hoag-1b55t. A door's return is closed under its rebuilds over the check its caller handed it (den-hoag-d61ws), and
-# a second door re-completes it from gen data those rebuilds closed (den-hoag-dyagb). A caller may lay a further check
+# a second door re-completes it from gen data those rebuilds closed. A caller may lay a further check
 # on the return with nixpkgs' `addCheck` before handing it on: `mkOptionType (addCheck (mkOptionType X) q)`. The
 # return's rebuilds, and the gen data the second door completes from, ride into the `addCheck` copy closed over the
 # first check only, so the second door's `typeMerge` (declared twice) and its `substSubModules` (a module set,

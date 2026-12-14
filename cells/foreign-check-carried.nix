@@ -1,4 +1,4 @@
-# `foreign-check-carried` — C110, den-hoag-4ifgb. A check nixpkgs states over a gen record is carried
+# `foreign-check-carried` — C110. A check nixpkgs states over a gen record is carried
 # through gen-merge's fold: `addCheck` over gen-merge's own `int` refuses what its added check refuses,
 # and nixpkgs' `nonEmptyListOf` over a gen `submodule`, which gen-merge re-homes as its own `listOf`,
 # still refuses `[ ]`. gen-merge used to serve both, reading only the gen record's own domain. Each

@@ -1,4 +1,4 @@
-# `self-referential-checked-container-crosses-both-doors` — den-hoag-zwqq2. A gen-types checked list whose
+# `self-referential-checked-container-crosses-both-doors` — A gen-types checked list whose
 # element is itself, re-completed through gen-merge's two doors that take a caller's record, `mkOptionType`
 # and `types.defineType`, has a value and is a usable type: it admits `[ [ ] [ [ ] ] ]` and refuses `[ 1 ]`.
 # The doors decided whether to return the record as it is by comparing its name, which renders its element,

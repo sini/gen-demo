@@ -1,4 +1,4 @@
-# `inspect-renders-the-corpus-graph` — C25, den-hoag-0w06f. The picture of this corpus's graph reads back
+# `inspect-renders-the-corpus-graph` — C25. The picture of this corpus's graph reads back
 # as that graph: every node line binds its own handle, so no two nodes merge, and the label each
 # carries decodes to its id. The seam head `seam:<thimble>:<bobbin>` is the corpus's own id with `:` in
 # it, which is what a handle that spells the id has to get right.

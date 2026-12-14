@@ -1,4 +1,4 @@
-# `mixed-union-redeclared-record` — C179, den-hoag-zcufn. One option is declared by a nixpkgs
+# `mixed-union-redeclared-record` — C179. One option is declared by a nixpkgs
 # `either int bool` (or `oneOf [ int bool (listOf int) ]`) in one module and by its gen-merge twin in
 # the other. nixpkgs' `either` states its relation in an overridden `typeMerge`, so its functor does
 # not carry it: nixpkgs' engine refused the pair when nixpkgs' declaration came first, and gen's

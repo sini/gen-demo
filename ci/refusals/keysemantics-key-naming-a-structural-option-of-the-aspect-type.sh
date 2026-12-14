@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── keysemantics-key-naming-a-structural-option-of-the-aspect-type -- a keySemantics key spelled as
-#    one of the aspect type's six structural options, BY NAME at the cnf door (gen-aspects, den-hoag-erq8j) ──
+#    one of the aspect type's six structural options, BY NAME at the cnf door (gen-aspects) ──
 # Each keySemantics key becomes an option of the aspect type beside `name`, `description`, `key`,
 # `id_hash`, `meta` and `includes`, and one spelled as a structural option REPLACED it while
 # `keyCategory` still answered "structural". ★ WHAT THE PLANTED ARM DID BEFORE THE DOOR, measured in
@@ -9,7 +9,7 @@
 # blaming a write nobody made. ★ THE UNPLANTED ARM declares the same channel under an ordinary name
 # and reads the corpus channel `welt` beside the aspect's identity key, so a door that refused every
 # added key cannot pass it.
-# ★ THE ENGINE ARMS (gen-aspects, den-hoag-jbddy): the same door refuses a keySemantics key naming a
+# ★ THE ENGINE ARMS (gen-aspects): the same door refuses a keySemantics key naming a
 # key the module engine owns in every aspect's option tree, `_module` and `_freeformOptions`, read off
 # gen-merge at the aspect's own freeform shape. Measured in this corpus before that door, at the hub's
 # gen-aspects b7760e8: both forced the schema to exit 0 (`SERVED`); a channel `_module` then made every

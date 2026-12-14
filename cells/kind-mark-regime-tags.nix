@@ -10,7 +10,7 @@
 # function module pulled in through `require`, reads an instance's `name` are refused BY NAME at
 # `modules`. A predicate built from a REGISTERED constructor (`between`) is a term, not a lambda: it is
 # COMPARED by its declared subject and never minted, so two `selvage` kinds differing only in its
-# bounds share a mark and `kindEq` decides them `false` with no refusal (den-hoag-6orb8 U1). Before (c+) every pair minted one mark and nothing
+# bounds share a mark and `kindEq` decides them `false` with no refusal. Before (c+) every pair minted one mark and nothing
 # refused. The refusal's wording is `refusals` row 82. A field typed by two constructions of one
 # check-only `mkOptionType` whose `description` carries a back-edge is refused by name (den-hoag-6b5ia:
 # the sealed type is compared closures-first; before, `==` walked the cyclic records until the
@@ -127,7 +127,7 @@ in
     && !(schema.kindEq endsInt endsStr)
     && endsTcp.__mint.minted != endsPos.__mint.minted
     && !(schema.kindEq endsTcp endsPos)
-    # the registered arm: a term is COMPARED, never minted (den-hoag-6orb8 U1) — a pair differing only
+    # the registered arm: a term is COMPARED, never minted — a pair differing only
     # in the term shares a mark and is decided `false` by its declared subject, never refused; a pair
     # whose messages differ separates by mark
     && rangeWide.__mint.minted == rangeLow.__mint.minted

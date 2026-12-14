@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── row 127 -- an aspect body's undeclared key, BY NAME, with the aspect (C111, den-hoag-661s2) ──
+# ── row 127 -- an aspect body's undeclared key, BY NAME, with the aspect (C111) ──
 # C111's cell holds that the misspelling is caught; tryEval cannot read which throw it caught, so the
 # key and the aspect are read here. The unplanted arm spells the class right and serves a value, so a
 # gate that refused every body key cannot pass it.

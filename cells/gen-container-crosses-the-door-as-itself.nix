@@ -1,4 +1,4 @@
-# `gen-container-crosses-the-door-as-itself` — den-hoag-we9fu. A container gen-merge itself completed,
+# `gen-container-crosses-the-door-as-itself` — A container gen-merge itself completed,
 # over a gen `submodule`, crosses gen-merge's `mkOptionType` door as itself, where the door refused it
 # at construction. Through the door, gen's `nullOr` and `attrsOf` over `S` read what nixpkgs' own
 # `lib.evalModules` reads on the same record, and so does the door handed its own output. A copy of

@@ -1,4 +1,4 @@
-# `wrapped-check-recompleted-redeclared` — den-hoag-59gnz. `wrapped-check-redeclared`'s value, nixpkgs
+# `wrapped-check-recompleted-redeclared` — `wrapped-check-redeclared`'s value, nixpkgs
 # `addCheck` over gen-merge's `int` admitting `n < 3`, re-completed through gen-merge's two doors that
 # take a caller's record, `types.defineType` and `mkOptionType`. Each re-completion keeps the witnesses
 # the wrapped value arrived with: declared alone, twice, and beside plain `int` in either order it

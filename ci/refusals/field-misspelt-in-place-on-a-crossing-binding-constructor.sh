@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 115 -- a field misspelt IN PLACE on a crossing binding constructor is refused by name,
-#    catchably (den-hoag-ekum1; ADR-0025 item 1) ──
+#    catchably (ADR-0025 item 1) ──
 # gen-bind's `crossing.binding.plain` takes one open data record, `{ value; mark; }`, every field
 # required (R5). Its native closed formal used to abort on `{ vaule; mark; }` (`called without
 # required argument 'value'`), past `tryEval`. It is a `prelude.door` now: the misspelling leaves

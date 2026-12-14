@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 90 -- a non-node coordinate under gen-product's DEFAULT codec is refused BY NAME, catchably,
-#    at `cell` (den-hoag-i25f; ADR-0025 item 1) ──
+#    at `cell` (ADR-0025 item 1) ──
 # A factor spec that gives neither `key` nor `entryOf` takes gen-product's defaults: `key` reads
 # `id_hash`, `entryOf` is the graph's `nodeData`. Over gen-graph's `fromRegistry` that lookup is
 # total (`{ }` on an unknown id), so a non-node used to abort inside the default `key`

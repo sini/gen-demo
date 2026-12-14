@@ -9,7 +9,7 @@
 # UNPIPED: a piped `$?` reports the last stage of the pipe, not nix's.
 #
 # THE ROWS ARE FILES. Every `ci/refusals/*.sh` is one row (or one group of rows sharing a prelude),
-# named for the row (den-hoag-nv8fd) and sourced below in file-name order; this script holds only the `check`
+# named for the row and sourced below in file-name order; this script holds only the `check`
 # function, the engines, the cross-row control and the exit. A new row lands by adding one file --
 # see README.md, "Adding a construct, a cell or a refusal row".
 #
@@ -417,7 +417,7 @@ else
 fi
 
 # ── control: grammar-l5-renamed-node-kinds' cnf refusal is the door's PLAIN unknown-option text. The row's
-# required substring holds the text; this holds that it does not say "retired" (no retired-key entry, den-hoag-ufv7b).
+# required substring holds the text; this holds that it does not say "retired" (no retired-key entry).
 if [ ! -f "$tmpdir/grammar-l5-renamed-node-kinds-red.err" ]; then
   echo "FAIL control: grammar-l5-renamed-node-kinds's planted stderr was never written -- the row did not run"
   fail=1

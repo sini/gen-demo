@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 110 -- an unknown option on gen-graph's `mkGraph` door is refused BY NAME, catchably
-#    (den-hoag-7gp66 P1, the uniform door grammar; ADR-0025 item 1) ──
+#    (the uniform door grammar, ADR-0025 item 1) ──
 # Before P1, `mkGraph`'s native closed formal (`{ edges ? [ ], parents ? [ ], nodeData ? { } }:`)
 # aborted UNCATCHABLY on an argument outside that set, in Nix's words and not the door's. The door
 # now takes a bare formal and applies gen-prelude's `checkOptions`, so the same violation names the

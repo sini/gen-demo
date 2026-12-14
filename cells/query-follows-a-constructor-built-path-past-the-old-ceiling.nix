@@ -6,7 +6,7 @@
 # deriving it used to abort near 417 levels. Both aborts are ones `tryEval` cannot catch. Each
 # node's key and nullability are now forced when the node is built, and a tall term's derivative
 # is memoised bottom-up, so the query answers. Two more follows share their subterms, which the
-# derivative used to walk once per path (den-hoag-naalo): `shared` parses `tacks` then thirty nested
+# derivative used to walk once per path: `shared` parses `tacks` then thirty nested
 # `(…?)+` around `tacks?`, where `plus` holds its argument twice at every level, and `fan` folds a
 # 64-way alternation four levels deep by the constructors, each branch holding the level below.
 # Both mean one or more `tacks` on this graph, and both used to not return. A term that unfolds past

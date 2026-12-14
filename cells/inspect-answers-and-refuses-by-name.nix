@@ -1,4 +1,4 @@
-# `inspect-answers-and-refuses-by-name` — C25, den-hoag-graph-viz-viy69. The query surface answers
+# `inspect-answers-and-refuses-by-name` — C25. The query surface answers
 # over this graph AND the door refuses a name it does not carry, and the pair is the assertion
 # rather than either half. Against a raw row source an unknown table yields `[ ]` at exit 0,
 # indistinguishable from "no such edge", so a refusal alone proves nothing without an answer beside

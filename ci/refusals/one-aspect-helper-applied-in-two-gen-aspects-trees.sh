@@ -1,7 +1,7 @@
 # shellcheck shell=bash
 # ── row 141 -- one aspect helper applied in two gen-aspects trees: an acyclic chain through its two
 #    applications is refused by a text that names both readings and the remedy, and with the remedy it
-#    composes (den-hoag-4i0o5; ADR-0025 item 1) ──
+#    composes (ADR-0025 item 1) ──
 # The topology is C166's third tree (`kind-subsumption-across-trees`): framework <- consumer <- site,
 # the consumer and the site each one application of a layer helper re-declaring `warp`. Untagged, the
 # two applications share a content witness (the name, the source position, the parent names and the

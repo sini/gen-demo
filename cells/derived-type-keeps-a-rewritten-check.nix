@@ -1,4 +1,4 @@
-# `derived-type-keeps-a-rewritten-check` — den-hoag-vtfqp. `np.addCheck` over a gen module-set type
+# `derived-type-keeps-a-rewritten-check` — `np.addCheck` over a gen module-set type
 # states a check on a record whose checked fold is the plain one: the rewritten check lives in the
 # `check` field and nowhere else. gen-merge's `deriveType` over it cut that field, and the derivation
 # served the value its base refuses. Here `deriveType` over `addCheck` of an `attrsOf` of a gen

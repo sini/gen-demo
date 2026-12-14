@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── a guard carrier holding a module function's applied element has no term identity, refused BY NAME
-#    (den-hoag-47cn; ADR-0034's sealed limb) ──
+#    (ADR-0034's sealed limb) ──
 # A carrier's term identity is the one mint over its fragments. A module function's applied element is
 # sealed, so a carrier holding one has none, and `guardKey` refuses naming the carrier's declared path;
 # before, it keyed by source position (`guard-loc:…`). The plant mirrors `a-guard-carrier-carried-by-value`'s

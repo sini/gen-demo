@@ -1,4 +1,4 @@
-# `schema-option-redeclaration` — C78, den-hoag-bfc0k. The schema option declared
+# `schema-option-redeclaration` — C78. The schema option declared
 # twice merges exactly when its two entry types are one construction. `mkSchemaOption` builds its
 # entry type inside its submodule's module function, so even one `loom` value declared in two files
 # meets two fresh `schemaKindEntry` records; they are one construction (lib/default.nix

@@ -1,4 +1,4 @@
-# `container-over-type-copy-refused-by-name` — den-hoag-6d5r3. A container's identity is minted over
+# `container-over-type-copy-refused-by-name` — A container's identity is minted over
 # its members' identities, so a container over a `//` copy of a type can carry no more identity than
 # the copy does. `spool // { verify = _: null; }` keeps `spool`'s mark while admitting every value, and
 # its own identity is refused (`type-copy-refused-by-name`); a `listOf`, `attrsOf` or `nullOr` over it,

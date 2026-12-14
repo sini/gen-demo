@@ -1,4 +1,4 @@
-# ── C87 — A FIELD HOLDING A DECLARATION, WRITTEN EITHER WAY (den-hoag-2zjg1) ──
+# ── C87 — A FIELD HOLDING A DECLARATION, WRITTEN EITHER WAY ──
 # gen-schema's `declarationOf <kind>` types a field whose value is a declaration: written as a
 # reference (the target's identifier) or as the declaration itself (the registry instance), it
 # resolves to the instance either way (Néron et al. 2015: a reference resolves to a declaration).
@@ -11,7 +11,7 @@
 # `c87Lacets.byValue` hands over the declaration values.
 #
 # `c87Unbound` declares the same three types on plain options that no registry binds, given `"gilt"`,
-# `[ "gilt" "gilt" ]` and `{ a = "gilt"; }` (den-hoag-registry-types-outside-kind-d24lq): with no binding there is no
+# `[ "gilt" "gilt" ]` and `{ a = "gilt"; }`: with no binding there is no
 # scope to resolve them in, so both are refused by name rather than served raw.
 { genMerge, inputs }:
 let

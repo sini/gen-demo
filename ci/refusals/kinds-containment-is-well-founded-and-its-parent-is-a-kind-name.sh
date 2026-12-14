@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 99 -- a kind's containment is WELL-FOUNDED and its `parent` is a kind NAME, both refused BY
-#    NAME, catchably (den-hoag-4bqim, den-hoag-jvcgq; ADR-0025 item 1) ──
+#    NAME, catchably (ADR-0025 item 1) ──
 # A kind that is its own ancestor was admitted SILENTLY: `frame` and `heddle` parenting each other
 # read `_roots` = ["loom"] with exit 0, both kinds missing from `_roots` and `_leaves` and nothing
 # said. A `parent` that is not a string aborted with an interpreter error that `tryEval` cannot

@@ -1,4 +1,4 @@
-# `injection-payload-price` — C24, den-hoag-9ivu. ADR-0023 (b)'s declared interim, read from the
+# `injection-payload-price` — C24. ADR-0023 (b)'s declared interim, read from the
 # side that pays for it. gen-bind's `injectAdapter` states that substrate-built values carrying
 # genuine functions cross into the target's `_module.args`, inert only because the consuming module
 # system never type-walks that position; this cell is the consumer confirming it on its OWN composed

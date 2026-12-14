@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 157 -- a closure in the result of a module function that a closure returned is refused BY NAME
-#    at the gen-rules door (mirrors C199's `closure-returning-a-module-function`; den-hoag-zm0gu) ──
+#    at the gen-rules door (mirrors C199's `closure-returning-a-module-function`) ──
 # The module system applies the returned function downstream, under arguments the door never holds, so a
 # closure its result writes can be neither registered nor scoped. The planted arm writes a class closure
 # over `bobbin` in that result, which base delivered without its guard; the unplanted arm writes none and

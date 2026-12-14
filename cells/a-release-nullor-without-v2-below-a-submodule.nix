@@ -1,4 +1,4 @@
-# `a-release-nullor-without-v2-below-a-submodule` — den-hoag-wsbgz. Whether nixpkgs' `nullOr` ships a v2 merge depends
+# `a-release-nullor-without-v2-below-a-submodule` — Whether nixpkgs' `nullOr` ships a v2 merge depends
 # on the release: nixos-26.05's does not. Its stock `nullOr` (lib/types.nix at 26f4107e47e3, copied over this lib's
 # `nullOr` functor, since `elemTypeFunctor` is not exported) is declared below a stock `submodule`, over a gen `int`
 # copy whose `verify` rejects 7. gen's engine walks the element and refuses 7 by name, as it does over this release's

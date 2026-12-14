@@ -1,4 +1,4 @@
-# `spelled-stand-in-node-value` — C124, den-hoag-x67vn. A node value whose data spells the stand-in
+# `spelled-stand-in-node-value` — C124. A node value whose data spells the stand-in
 # the memo plane writes for `outPath` flows through the plane, and an edit between the two spellings
 # reaches its dependent. The plane blinds `outPath` to `__outPath` so that `toJSON` does not read the
 # record as that string alone, and before its keys were escaped a literal `__outPath` hashed the

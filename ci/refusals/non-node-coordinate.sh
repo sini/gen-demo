@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 91 -- a non-node coordinate is refused BY NAME, catchably, at gen-product's `fiber` and `slice`
-#    (den-hoag-qfcs3; ADR-0025 item 1) ──
+#    (ADR-0025 item 1) ──
 # `fiber` and `slice` checked that the DIMENSION was free but never that the fixed COORDINATE was a
 # node, so a stale or mistyped coordinate read as a clean empty fiber (`[ ]` at exit 0). They now pass
 # it through the same pointwise not-a-node door as `cell`. The unplanted arm fibers on a registry

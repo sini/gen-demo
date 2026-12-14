@@ -1,4 +1,4 @@
-# ── C202 — a class closure a door's output writes is lifted and fires (gen-rules door; den-hoag-p5k3k).
+# ── C202 — a class closure a door's output writes is lifted and fires (gen-rules door).
 # Under C197's mounted cnf, a load-time closure over `thimble` returns an attrset output that writes a
 # class closure over `bobbin` at `nixos`: `seam` with a module arg (`pkgs`), `tack` over the coordinate
 # only, and `hem` beside its own nested closure in a wrapped `includes = mkIf true [ … ]`. The door

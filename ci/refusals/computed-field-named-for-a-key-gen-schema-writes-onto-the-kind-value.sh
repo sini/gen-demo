@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 83 -- a computed field named for a key gen-schema writes onto the kind value, refused by
-#    name (den-hoag-ciu4r; ADR-0025) ──
+#    name (ADR-0025) ──
 # The computed fields are applied over the kind record `mkSchemaEntryType` writes, so a computed
 # `options` replaced the published option plane: `selvage.options` read back as the computed value,
 # at exit 0. The door reads the whole written key set; the message names the field and the set. The

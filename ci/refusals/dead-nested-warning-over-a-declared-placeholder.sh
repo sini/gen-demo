@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── row 153 -- the dead-nested warning over a declared placeholder, under `abort-on-warn` (den-hoag-l62pz) ──
+# ── row 153 -- the dead-nested warning over a declared placeholder, under `abort-on-warn` ──
 # `graphFacts` warns for a dead nested node whose id the cnf does not list in `freeformKeys`, and
 # `builtins.warn` under `abort-on-warn` makes that warning fatal and uncatchable: a warning that fires
 # on a CORRECT declaration therefore aborts the evaluation. `aspect-cnf.nix` lists C16's three

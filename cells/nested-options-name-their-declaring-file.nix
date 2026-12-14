@@ -1,4 +1,4 @@
-# `nested-options-name-their-declaring-file` — den-hoag-fhggb, den-hoag-5q139. A loom declared in `heddle.nix` states
+# `nested-options-name-their-declaring-file` — A loom declared in `heddle.nix` states
 # a `bolt` option of a nixpkgs `submodule` whose module states no `_file` and reads its own `options` argument
 # (`seen = options.warp.declarations`), and a `shuttle` option declared first untyped in `beam.nix`, then with that
 # type in `heddle.nix`. `bolt.seen`, `shuttle.seen` and the `shuttle` sub-option's `declarations`, read through the

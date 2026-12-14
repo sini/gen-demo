@@ -1,8 +1,8 @@
 # shellcheck shell=bash
-# ── a shadow over a live value is refused by name in the published `types` link (den-hoag-y9vzt) ──
+# ── a shadow over a live value is refused by name in the published `types` link ──
 # gen-merge's `types` is gen-types' vocabulary linked under gen-merge's own strategies, and the link
 # keeps no record of what it shadows, so it admits a shadow only over a value that refuses when
-# reached. The shipped gen-types publishes nothing at `attrs` (den-hoag-ufv7b), so gen-merge's fold
+# reached. The shipped gen-types publishes nothing at `attrs`, so gen-merge's fold
 # answers there and its allowlist is empty. The planted arm hands the same library a vocabulary
 # serving a LIVE checker there (gen-types' own `checkedAttrs`), and the shared name is refused by
 # name as an undeclared collision rather than shadowed silently. The unplanted arm reads

@@ -1,4 +1,4 @@
-# `configuration-in-options-refused-by-name` — den-hoag-eb4kj. An evaluated configuration placed
+# `configuration-in-options-refused-by-name` — An evaluated configuration placed
 # where an option declaration belongs (nixpkgs modules.sh `options-type-error-configuration.nix`:
 # `options.result = evalModules { … }`) is refused by name, catchable, as nixpkgs' `evalModules`
 # refuses it. gen-merge used to walk into the configuration as though it were a group of

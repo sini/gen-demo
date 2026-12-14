@@ -1,4 +1,4 @@
-# `a-derivation-in-a-kept-collection-has-no-identity` — den-hoag-5x8xu. nixpkgs' `lib.toDerivation` builds a
+# `a-derivation-in-a-kept-collection-has-no-identity` — nixpkgs' `lib.toDerivation` builds a
 # derivation with `type = "derivation"` and `outPath` and no `drvPath`, which Nix `==` compares by `outPath` alone.
 # The hub's one mint refuses it by name, directly and inside a list, without forcing `outPath`. A kind holding it in
 # a kept collection, at the collection's seed and away from it, still has a mark (the refused value is sealed in

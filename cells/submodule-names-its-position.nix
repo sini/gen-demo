@@ -1,4 +1,4 @@
-# `submodule-names-its-position` — C143, den-hoag-fpxsd. A gen `submodule` (`bobbin`) whose module
+# `submodule-names-its-position` — C143. A gen `submodule` (`bobbin`) whose module
 # reads `name`, under gen `attrsOf`, is named as nixpkgs' `submoduleWith` names it: the position's
 # name is an overridable `_module.args.name` definition, so a module's `mkForce` wins, a caller's
 # `name` handed through `withArgs` outranks both, and the docs read `‹name›`. Each must equal the

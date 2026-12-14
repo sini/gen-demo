@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 161 -- a class-key closure under an override or order wrapper is refused BY NAME at the gen-rules
-#    loader (mirrors C201's `wrapped-closure-is-lowered-as-unwrapped`; den-hoag-crk5e) ──
+#    loader (mirrors C201's `wrapped-closure-is-lowered-as-unwrapped`) ──
 # The lift moves a class-key closure into `includes`, so a rank written on it (`mkForce`, `mkBefore`, …)
 # would rank it against other definitions than the ones it was written beside. The planted arm writes
 # `nixos = mkForce <closure over bobbin>`, which base delivered with its guard dropped; the unplanted arm

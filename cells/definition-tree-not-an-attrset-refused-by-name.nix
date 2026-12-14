@@ -1,4 +1,4 @@
-# `definition-tree-not-an-attrset-refused-by-name` — den-hoag-410ri. A module whose `config` is a
+# `definition-tree-not-an-attrset-refused-by-name` — A module whose `config` is a
 # property over a value that is not an attrset (`mkIf true true`, nixpkgs modules.sh
 # `test-push-down-non-attrs.nix`), and a declared option group defined as a plain value, are refused
 # by name, catchable, as nixpkgs' `evalModules` refuses both. gen-merge used to abort uncatchably

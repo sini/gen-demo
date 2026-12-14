@@ -6,7 +6,7 @@
 # only term that separates them, and a registry without one is refused at construction rather than
 # defaulted. Row 78: a lambda in `args` is ADR-0034's excluded population -- its collapse is replaced
 # by a refusal, never by a structural identity. A registered construction is compared by its declared
-# subject and never minted (den-hoag-6orb8 U1), so the refusal lands where two constructions are
+# subject and never minted, so the refusal lands where two constructions are
 # compared: two `typedef`s over the term are refused by name, where inert args decide one type. Both reach
 # the encoder through the hub's `genAlgebra` with the hub's one mint injected. Each unplanted arm is
 # the same construction with the plant removed, and asserts the answer; the catchable arm is row

@@ -1,13 +1,13 @@
 # shellcheck shell=bash
 # ── row 96 -- an include element taken from ANOTHER tree is refused BY NAME, catchably, apart from
-#    inline content (den-hoag-ykt9t; ADR-0025 item 1) ──
+#    inline content (ADR-0025 item 1) ──
 # `graphFacts.unresolvedIncludesOf` published a by-value aspect whose key names no node of this tree
 # at the same position list as inline content, so a broken reference read exactly like content. Every
 # arm defines `app.includes` TWICE: an inline element's merge position is numbered per definition, so
 # a library comparing it to the merged index refuses the unplanted arm, and a library publishing
 # every element as content admits the planted one. The unplanted arm asserts a STDOUT VALUE, the
 # edges of `app` in declared order: each inline element is an anonymous declaration keyed by its own
-# definition's module (`a:2`, `a:3`; den-hoag-8hlo3), the member at 1 a reference, so a library
+# definition's module (`a:2`, `a:3`), the member at 1 a reference, so a library
 # refusing every element, or keying both literals by one position, cannot pass it. Every
 # addressing is bound in the prelude: a `}` inside a `${row_include_element_taken_from_another_tree/BODY/...}` replacement would end the
 # expansion early.

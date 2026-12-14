@@ -1,4 +1,4 @@
-# `kind-value-swap-refused` — C129, den-hoag-1a4f6. A kind value is a completed record whose mark is a
+# `kind-value-swap-refused` — C129. A kind value is a completed record whose mark is a
 # claim about that value, and `//` copies the mark with every slot it does not override. The kind
 # carries a completion stamp, so `grommet // { options = { }; }` is refused where the mark decides:
 # compared with `grommet` (in either order, and carried through `types.anything`), inherited by a

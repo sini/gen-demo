@@ -1,5 +1,5 @@
 # ── A KIND WHOSE PARENT KEEPS A COLLECTION IN ITS IDENTITY, HOLDING A VALUE THAT READS AN INSTANCE ──
-# (den-hoag-c2836; den#719's shape, undeclared, one level up.) `dock` keeps its `waivers` collection in
+# (den#719's shape, undeclared, one level up.) `dock` keeps its `waivers` collection in
 # its identity and holds a note whose value reads `kelp`, an instance of `berth`, which inherits `dock`.
 # The berth composes the dock by the construction it is, its stamp slot and its content cells, and reads
 # no mark to do it; so the instance, the dock's and the berth's marks, the instance's `id_hash` and the

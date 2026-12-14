@@ -1,4 +1,4 @@
-# ── C19 — the discrete/monotone separation (den-hoag-0hwn; ADR-0019, ADR-0020, ADR-0012)
+# ── C19 — the discrete/monotone separation (ADR-0019, ADR-0020, ADR-0012)
 #
 # Arntzenius & Krishnaswami (2016) split a typing context into a discrete ∆ and a monotone
 # Γ, and type every non-monotone operation (¬, =, a caller-supplied function) under a

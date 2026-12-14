@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── a gen-typed declaration reading config at declaration time is refused by name (den-hoag-2tna3) ──
+# ── a gen-typed declaration reading config at declaration time is refused by name ──
 # ADR-0033's stratum refusal yields to a nixpkgs-grammar declaration in a module not declared gen
 # grammar, which reads `config` while the declarations are folded as nixpkgs' fold lets it; a
 # declaration whose own top type constructor is gen's keeps the refusal. The unplanted arm is the

@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 95 -- a non-type in an ELEMENT position is refused BY NAME, catchably, where a fold demands
-#    the element (den-hoag-m074d; ADR-0025 item 1) ──
+#    the element (ADR-0025 item 1) ──
 # `types.enum` left bare is a constructor, not a type. As a container's element (`attrsOf types.enum`)
 # it was accepted silently and every definition returned unchecked: `bolts.warp` read `sateen`
 # whatever the "type" said. The unplanted arm applies the same constructor and asserts a STDOUT VALUE,

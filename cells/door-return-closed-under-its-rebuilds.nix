@@ -1,4 +1,4 @@
-# `door-return-closed-under-its-rebuilds` — a-doors-return-keeps-its-check-through-every-rebuild, den-hoag-d61ws.
+# `door-return-closed-under-its-rebuilds` — a-doors-return-keeps-its-check-through-every-rebuild.
 # `mkOptionType` over nixpkgs `addCheck` of a nixpkgs `nullOr` holding a gen `submodule`, or of a nixpkgs `listOf`,
 # returns gen's own record carrying the check. nixpkgs' `lib.evalModules` re-derives a declared type through the
 # record's rebuilds: `substSubModules` when it mounts the option, and the later declaration's `typeMerge` when the option

@@ -4,7 +4,7 @@
 # on the marker, a call nixpkgs never makes; `coercedTo`'s own rebuild passes the leaf through
 # unrebuilt. The container threads and the value is nixpkgs', a module definition reading `twill` and an
 # `int` coerced to `coerced`. gen-merge used to make that call, which aborted uncatchably on
-# `null // { … }` (den-hoag-87nvk). The control is the same type over nixpkgs' own submodule in
+# `null // { … }`. The control is the same type over nixpkgs' own submodule in
 # nixpkgs' engine, which reads the same two.
 {
   asserts,

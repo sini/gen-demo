@@ -1,4 +1,4 @@
-# `options-first-composes-settings` — C91, den-hoag-7gp66 P2 L5. The same law as
+# `options-first-composes-settings` — C91. The same law as
 # `options-first-composes`, at gen-settings and gen-aspects. `resolve` is gen-settings' `resolveOne`
 # with its options stated once (`strict = false`) and its schema supplied, then mapped over two layer
 # stacks, the subject, last: each stack's stray `weft` is admitted, where the same door under `{ }`
@@ -8,7 +8,7 @@
 # (`__contract`, which carries no retired list), and four refusals are caught at the options
 # application: an unknown option, the unmigrated one-record calls of `resolveOne` and `instanceOf`
 # (`layers`, `aspect` are no options), and `classes`, a `cnf` key the library no longer reads (a class
-# is a `keySemantics` entry), refused as any unknown key (den-hoag-c54n4).
+# is a `keySemantics` entry), refused as any unknown key.
 {
   asserts,
   genSettings,

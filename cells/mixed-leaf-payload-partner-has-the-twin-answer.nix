@@ -1,4 +1,4 @@
-# `mixed-leaf-payload-partner-has-the-twin-answer` — den-hoag-1t2p5. One option is declared by a
+# `mixed-leaf-payload-partner-has-the-twin-answer` — One option is declared by a
 # gen-merge LEAF (`int`, `bool`; bare, and under `listOf`) in one module and, in the other, by a raw
 # foreign type keyed the same that STATES A PAYLOAD. nixpkgs asks only the later declaration's relation,
 # and the mixed pair has its nixpkgs twin's outcome in each order, except where THE MEET (ADR-0039,

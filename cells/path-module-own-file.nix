@@ -1,4 +1,4 @@
-# `path-module-own-file` — C169, den-hoag-6fqay. A module imported by path is named by the `_file` its
+# `path-module-own-file` — C169. A module imported by path is named by the `_file` its
 # own content sets, else by its path (nixpkgs' `unifyModuleSyntax`: `toString m._file or file`). A
 # gen-merge definition from a path module that sets `_file` reports that file in `provenance`, whether
 # the module is a tree's own entry, imported by another module or named by an absolute string, each

@@ -1,4 +1,4 @@
-# `corpus-stamp-no-inherit-discriminator` — C21, den-hoag-ppv0z. A CONTROL: `c21NoInheritKind` is
+# `corpus-stamp-no-inherit-discriminator` — C21. A CONTROL: `c21NoInheritKind` is
 # built through the explicit staged `evalSchema` pass with the parent omitted outright
 # (`c21RelocatedSchema { }`). What it controls for: that the identity-key-set equality the SIBLING cell
 # (`corpus-stamp-relocation-invariant`) asserts is non-vacuous. The PERTURBATION half. The same

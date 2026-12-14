@@ -1,4 +1,4 @@
-# `deep-list-redeclared-beside-a-checked-twin` — den-hoag-redeclaration-beside-foreign-slope-vhcac. One option is declared
+# `deep-list-redeclared-beside-a-checked-twin` — One option is declared
 # N = 3 and 4 times: gen's `attrsOf`, and gen's `listOf`, over nixpkgs' `listOf (listOf int)`, beside a nixpkgs partner of
 # the same outer container whose ELEMENT (`listOf (listOf int)`) is nixpkgs' `addCheck` rejecting `[ [ 7 ] ]`, placed raw
 # and through each door (`genMerge.mkOptionType`, `genMerge.types.mkOptionType`), in the orders G…GP, PG…G, GPG… and

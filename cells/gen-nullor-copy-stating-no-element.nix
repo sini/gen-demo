@@ -1,4 +1,4 @@
-# `gen-nullor-copy-stating-no-element` — den-hoag-i3kma. A `//` copy of gen's `nullOr` over a gen submodule whose
+# `gen-nullor-copy-stating-no-element` — A `//` copy of gen's `nullOr` over a gen submodule whose
 # `carries` states no element (or names an unknown role), and gen's `nullOr` renamed, under gen's `attrsOf`, nixpkgs'
 # `attrsOf` and gen's `lazyAttrsOf`. gen's engine serves the value nixpkgs' engine serves its all-nixpkgs twin. The
 # walk keys such a copy where it is read, a container node, while the fold's mark excluded every record named

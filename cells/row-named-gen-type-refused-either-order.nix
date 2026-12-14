@@ -1,4 +1,4 @@
-# `row-named-gen-type-refused-either-order` — den-hoag-n8cpq. One option is declared by a gen type
+# `row-named-gen-type-refused-either-order` — One option is declared by a gen type
 # whose caller-chosen NAME is an embedding row's (`enum "path"`, a `defineType` named `string`) and
 # by that row's nixpkgs type. gen-merge reached its embedding rows by the type's name, so the gen
 # type borrowed the row: `enum "path" [ "/selvage" ]` beside nixpkgs' `path` served `"/bobbin"` with

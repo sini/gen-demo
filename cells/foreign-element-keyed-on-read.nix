@@ -1,4 +1,4 @@
-# `foreign-element-keyed-on-read` — C147, den-hoag-i2xjs.
+# `foreign-element-keyed-on-read` — C147.
 # A gen `attrsOf` whose element is a nixpkgs `coercedTo` or `uniq` wrapper of a gen submodule, in
 # gen-merge's own `evalModuleTree`, gives nixpkgs' value for the same construction over its own
 # types at a key holding a tree, while a sibling key's definitions are outside the wrapper's domain

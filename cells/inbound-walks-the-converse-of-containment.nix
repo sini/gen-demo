@@ -1,4 +1,4 @@
-# `inbound-walks-the-converse-of-containment` — den-hoag-gayc U2e. A view whose alphabet carries the
+# `inbound-walks-the-converse-of-containment` — A view whose alphabet carries the
 # containment letter `parent` walks inbound through the one calculus: from a scope, the converse of
 # `parent` steps to every scope whose parent it is (the scopes it contains).
 #

@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 111 -- a primitive's refusal reached through gen-graph's `cycles` door names the DOOR,
-#    catchably (den-hoag-7gp66 P1, R6 "a primitive refusal naming the door"; ADR-0025 item 1) ──
+#    catchably (R6 "a primitive refusal naming the door", ADR-0025 item 1) ──
 # `cycles` reaches the shared `lowlink` primitive, whose list check refuses an accessor whose
 # `edges` returns something other than a list of node ids. Before P1 that refusal carried the
 # primitive's name, which the caller never called; it now reads `gen-graph.cycles: … (in lowlink)`,

@@ -1,11 +1,11 @@
-# `module-reads-its-engine-option-records` — den-hoag-a67l3, den-hoag-pm14k. A loom's module reads its
+# `module-reads-its-engine-option-records` — A loom's module reads its
 # own `options._module.<k>` records, the four nixpkgs' `internalModule` declares: their types
 # (`unspecified` and `nullOr optionType` among them), whether each is defined, and the values of
 # `check`, `freeformType` (two `attrsOf` freeform definitions, merged) and `specialArgs`; an untyped
 # option's record states `unspecified`; a gen `submodule` child reads its own. Each must equal the same
 # construction over nixpkgs' `evalModules`, where gen-merge's module aborted on `attribute '_module'
 # missing` and the untyped record on `attribute 'type' missing`. `args` is compared on every name,
-# `moduleType` among them (den-hoag-d2o0g).
+# `moduleType` among them.
 
 {
   asserts,

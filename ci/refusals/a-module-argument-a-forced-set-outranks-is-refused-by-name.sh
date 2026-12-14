@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── a module argument a whole forced `_module.args` set outranks is refused by name (den-hoag-b44rx) ──
+# ── a module argument a whole forced `_module.args` set outranks is refused by name ──
 # nixpkgs' option `_module.args` runs its override pass over each module's whole definition, the engine's
 # own among them, so `_module.args = mkForce { … }` outranks a nested evaluation's position `name`, which
 # is then undefined. The unplanted arm states no force, and `name` is the position's; the planted arm

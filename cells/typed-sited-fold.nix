@@ -1,4 +1,4 @@
-# `typed-sited-fold` — den-hoag-bluqd. A kind's resource fold is handed its contributor edges
+# `typed-sited-fold` — A kind's resource fold is handed its contributor edges
 # `[ { site; value; } ]`, so a typed fold refuses an ill-typed fragment naming the claim it came
 # from. The kind declares `foldFragments = folds.typed int folds.same` over gen-types' `int`
 # (reached through the hub, `inputs.gen.lib.modules.types`), and two claims in one dedup group are

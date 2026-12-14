@@ -4,7 +4,7 @@
 # `reachableFrom`, `canReach`, `selfReachable` and the hoisted `reachableVia`/`selfReachableVia` made
 # every target an accessor returned a `genericClosure` key, and the closure's comparison of a set
 # with a string aborted past `tryEval`. They now send every target through `identifier`, which
-# refuses anything but a string by the door's name -- a set, list, function or null (den-hoag-3w9e7)
+# refuses anything but a string by the door's name -- a set, list, function or null
 # and, since OQ13 closed the scalar residue (arm a, 2026-09-26: a node id is a string), an int, bool
 # or float target too, the same way. The unplanted arm walks a string graph and asserts a STDOUT
 # VALUE, so a door that refused everything cannot pass it. Every addressing is bound in the prelude:

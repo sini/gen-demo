@@ -1,4 +1,4 @@
-# ── C191 — a boundary mark withholds at every one-hop edge read (den-hoag-4or0a U2). gen-scope's
+# ── C191 — a boundary mark withholds at every one-hop edge read. gen-scope's
 # one-hop reads (`collectionAttr`'s `"imports"` and `"label:"`, `collectImports`, `collectByLabel`,
 # `followEdge`) are each the resolution `wf = l`, so a mark at a scope withholds the edge it does not
 # admit through them exactly as through `resolve` (ADR-0026, the node's fail-closed floor). `shed`

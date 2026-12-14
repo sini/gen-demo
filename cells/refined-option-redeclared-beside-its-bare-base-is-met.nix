@@ -1,4 +1,4 @@
-# `refined-option-redeclared-beside-its-bare-base-is-met` — den-hoag-pbble. One option declared once as a `refined` type
+# `refined-option-redeclared-beside-its-bare-base-is-met` — One option declared once as a `refined` type
 # and once as that type's own BARE base is the meet, `{v:B | e} ⊓ B = {v:B | e}` (ADR-0039, the meet): a value every
 # declaration accepts is served, a value the refinement rejects and a value the base rejects are refused. Each form, both
 # orders:

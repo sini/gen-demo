@@ -1,4 +1,4 @@
-# ── A SUBMODULE OPTION WHOSE MODULE SET READS ITS OWN REGISTRY COMPOSES (den-hoag-dqw5z) ──
+# ── A SUBMODULE OPTION WHOSE MODULE SET READS ITS OWN REGISTRY COMPOSES ──
 # A kind's option is typed by a submodule whose imports are a function of every instance's value in
 # the registry being built: each passant declares one `loop-<name>` option per passant, defaulting to
 # that passant's `braid`. The instance's completion stamp compares the kind's `refs` at the first

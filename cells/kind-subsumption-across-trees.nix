@@ -8,7 +8,7 @@
 # row hold the framework VALUE, and over one registry context `sel.subkind` of the framework kind
 # matches both nodes while `sel.kind` matches only the framework's. The refused twins (a consumer
 # schema omitting the framework's class, and a `//` copy of the framework kind) are red here by
-# `tryEval` and by name in `refusals` row 140. A THIRD tree (den-hoag-4i0o5): the consumer's `aspect` is
+# `tryEval` and by name in `refusals` row 140. A THIRD tree: the consumer's `aspect` is
 # re-layered through one helper that tags each application with its own module `_file`, applied as
 # framework <- consumer <- site; the site's options are the union. Without the tag the two applications
 # share a content witness, and the chain is refused by a text naming both readings and the remedy

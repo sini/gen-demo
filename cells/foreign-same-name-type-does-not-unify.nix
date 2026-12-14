@@ -1,4 +1,4 @@
-# `foreign-same-name-type-does-not-unify` — C80, den-hoag-hc755. A nixpkgs option type's `name` and
+# `foreign-same-name-type-does-not-unify` — C80. A nixpkgs option type's `name` and
 # `nestedTypes` do not determine what it accepts: an `addCheck`'d `int` installed at `types.int` by
 # `lib.extend`, a gen-merge `mkOptionType` named `int`, and nixpkgs' own `nonEmptyListOf str` (whose
 # name is `listOf`) all carry another type's name and structure with a different check. The hub's

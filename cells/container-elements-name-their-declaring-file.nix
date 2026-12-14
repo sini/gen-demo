@@ -1,4 +1,4 @@
-# `container-elements-name-their-declaring-file` — den-hoag-kjcpb. A loom declared in `heddle.nix` states a `bolts`
+# `container-elements-name-their-declaring-file` — A loom declared in `heddle.nix` states a `bolts`
 # option of a gen-merge `attrsOf` and a `pins` option of a gen-merge `listOf`, each over a nixpkgs `submodule` whose
 # module states no `_file` and reads its own `options` argument (`seen = options.warp.declarations`), and a `shuttles`
 # option declared first untyped in `beam.nix`, then as a gen-merge `attrsOf` of that submodule in `heddle.nix`. Each

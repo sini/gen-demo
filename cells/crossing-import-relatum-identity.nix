@@ -1,4 +1,4 @@
-# `crossing-import-relatum-identity` — C67 (number assigned at landing), den-hoag-bme8i. A
+# `crossing-import-relatum-identity` — C67 (number assigned at landing). A
 # crossing's IMPORT relatum is the import node's IDENTITY, never its identifier (ADR-0016 ruling
 # 4), read through gen-bind's crossing operation set with the hub's ONE mint injected
 # (`substrate.identity.hashIdentity`), never a stub.

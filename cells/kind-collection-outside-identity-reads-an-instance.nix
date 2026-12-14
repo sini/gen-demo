@@ -1,4 +1,4 @@
-# `kind-collection-outside-identity-reads-an-instance` — den-hoag-ux9xg, den#719. Red at the hub
+# `kind-collection-outside-identity-reads-an-instance` — den#719. Red at the hub
 # before the landing: the plain arm recurses on Nix and Determinate (the import stamp), the other two
 # on all three evaluators (the module key; the parent's mark read by value).
 {

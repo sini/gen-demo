@@ -1,4 +1,4 @@
-# `empty-nesting-reads-its-reference` — C42, den-hoag-9f4bn. A nesting option whose every definition
+# `empty-nesting-reads-its-reference` — C42. A nesting option whose every definition
 # was discharged reads what nixpkgs reads. A `submodule` defined only under `mkIf false` is its
 # module set over no definitions, so `weft` reads its default `plain`, where it used to abort
 # uncatchably. A strict `attrsOf` drops the discharged element, so `bolts` has no `linen`. The

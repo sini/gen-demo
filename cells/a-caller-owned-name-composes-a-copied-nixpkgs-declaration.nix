@@ -1,4 +1,4 @@
-# `a-caller-owned-name-composes-a-copied-nixpkgs-declaration` — den-hoag-kztoq. gen-schema's
+# `a-caller-owned-name-composes-a-copied-nixpkgs-declaration` — gen-schema's
 # `nameOption = "caller"`: an instance type built with it declares no `name` option, so a module
 # copied from a nixpkgs submodule (`options.name` with `default = name` and a description) is the only
 # declaration. The registry serves it at the id Schema's own declaration mints, and reflects the

@@ -13,7 +13,7 @@
 # the same violating commit is refused, a clean one lands, and an unstaged edit survives both
 # byte-identical -- the stash the old shim ran would have rewritten it inside the commit's window).
 #
-# The same instrument holds the `cells-root` hook (`ci/flake.nix`, den-hoag-6p8v8): a staged red
+# The same instrument holds the `cells-root` hook (`ci/flake.nix`): a staged red
 # cell is refused naming it, a green one lands, a deleted attributing cell or index entry is
 # refused, a red cell already at HEAD does not refuse a commit touching another cell (the
 # evaluation is restricted to the touched names), and with the hook disabled the red cell lands.
@@ -110,12 +110,12 @@ mv "$tmpdir/pre-commit.hidden" "$hook"
 # ── unplanted: the installed hook judges the staged tree of each linked worktree.
 check_worktree "unplanted violating (staged red -> commit refuses)" \
   wt-red 1 stage_bad "files were modified by this hook"
-# Also the `cells-root` none arm (den-hoag-6p8v8): no cells/ or index/ path staged, so the hook's
+# Also the `cells-root` none arm: no cells/ or index/ path staged, so the hook's
 # entry runs one `git diff` and no evaluation, and says so.
 check_worktree "unplanted clean (staged green -> commit lands; cells-root: no eval)" \
   wt-green 0 stage_clean "cells-root: no cells/ or index/ file touched; no eval"
 
-# ── cells-root (den-hoag-6p8v8): the root-plane checks of the cells/ and index/ files a commit
+# ── cells-root: the root-plane checks of the cells/ and index/ files a commit
 # touches. The planted cell is nixfmt-clean, so `treefmt` passes it and the planted arm below is
 # the control that the red arm's refusal is `cells-root`'s.
 red_cell='z6p8v8-planted-red'

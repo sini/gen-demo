@@ -1,4 +1,4 @@
-# `door-returned-container-beside-its-bare-twin` — a-door-return-redeclared-beside-its-bare-type-serves, den-hoag-bkmiz.
+# `door-returned-container-beside-its-bare-twin` — a-door-return-redeclared-beside-its-bare-type-serves.
 # A container returned by the `mkOptionType` door whose stated relation gen cannot read whole (an `attrsWith` or
 # `deferredModuleWith` payload, parameters beside the element) is joined in that relation, so a redeclaration beside
 # the bare type serves nixpkgs' value where it was refused. Two things stay as nixpkgs has them: a door return whose

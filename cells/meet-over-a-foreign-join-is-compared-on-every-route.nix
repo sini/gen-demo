@@ -1,4 +1,4 @@
-# `meet-over-a-foreign-join-is-compared-on-every-route` — den-hoag-k4f4g arm (c). An option declared twice with nixpkgs'
+# `meet-over-a-foreign-join-is-compared-on-every-route` — An option declared twice with nixpkgs'
 # own types, once wrapped by a nixpkgs `addCheck`, is met over a FOREIGN join, and that met record takes one regime,
 # COMPARED, whichever route builds it: the leaf meet (`int`), the meet a union hides a module set in (`either str
 # submodule`), and the record carried at the bare module-set join. On every route it is not minted, it is one type with

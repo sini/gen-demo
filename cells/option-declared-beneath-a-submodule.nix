@@ -1,4 +1,4 @@
-# `option-declared-beneath-a-submodule` — den-hoag-3pnlv. One module declares `nix.settings` as a
+# `option-declared-beneath-a-submodule` — One module declares `nix.settings` as a
 # freeform `submodule` with one typed option; another declares `nix.settings.sandbox` beneath it, the
 # NixOS shape. nixpkgs reads the second declaration as one more module of the submodule
 # (`optionTreeToOption`), so the option set is both; gen-merge's engine reads the same set, in both

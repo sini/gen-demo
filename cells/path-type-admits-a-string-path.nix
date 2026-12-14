@@ -1,4 +1,4 @@
-# `path-type-admits-a-string-path` — C157, den-hoag-fyx6m. nixpkgs' `types.path` is `pathWith {
+# `path-type-admits-a-string-path` — C157. nixpkgs' `types.path` is `pathWith {
 # absolute = true; }`: a string naming an absolute path, an interpolated store path and a `__toString`
 # set are paths to it, the shapes `"${inputs.x}/file"` and a coercible value take. A gen-merge option
 # of type `path` defined as each is served and reads what the same definition reads under nixpkgs,

@@ -1,5 +1,5 @@
 # ── A KIND'S COLLECTION, DECLARED `identity = false`, HOLDS A VALUE THAT READS AN INSTANCE OF THE KIND ──
-# (den-hoag-ux9xg; den#719's shape.) A `berth` kind's `waivers` collection holds a note whose value
+# (den#719's shape.) A `berth` kind's `waivers` collection holds a note whose value
 # reads the instance `kelp`. The schema declares `waivers` `identity = false`, so its contents enter
 # no mark, no sealed subject and no module key, and importing the kind into `kelp` reads none of it.
 # Three arms, one per read that took the contents through the mark at the hub before: the import's

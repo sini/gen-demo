@@ -1,4 +1,4 @@
-# `nullable-refuses-null-beside-a-value` — C162, den-hoag-azdne. A gen `nullOr` defined null in one
+# `nullable-refuses-null-beside-a-value` — C162. A gen `nullOr` defined null in one
 # module and a value in another is refused catchably, as nixpkgs' `nullOr` refuses the same two
 # definitions ("defined both null and not null"). The controls serve on both engines alike: every
 # definition null, a null out-prioritised by `mkDefault`, and a null discharged by `mkIf false`.

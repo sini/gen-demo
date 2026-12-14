@@ -1,4 +1,4 @@
-# ── C190 — a boundary mark withholds through every walk (den-hoag-4or0a U1). gen-scope's collection
+# ── C190 — a boundary mark withholds through every walk. gen-scope's collection
 # walks are resolutions of the one calculus, so a mark at a scope withholds the edges leaving it
 # through each of them exactly as it does through `resolve` and `inherit'` (ADR-0026, the node's
 # fail-closed floor). `selvage` is sealed by a mark admitting no label; `weft`, its unsealed sibling

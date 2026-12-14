@@ -1,4 +1,4 @@
-# `wrapped-closure-is-lowered-as-unwrapped` — C201, den-hoag-crk5e. A closure under `mkIf` is lowered
+# `wrapped-closure-is-lowered-as-unwrapped` — C201. A closure under `mkIf` is lowered
 # exactly as the same closure unwrapped, wherever it is written: in `includes = mkIf true [ … ]` (`hem`),
 # under a module's `config = mkIf true { … }` (`pleat`), and at the class key `nixos = mkIf true …`
 # (`seam`). Each equals its control in condition and firing; `seam` keeps its `has bobbin` guard and is

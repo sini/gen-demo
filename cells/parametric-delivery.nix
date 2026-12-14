@@ -9,10 +9,10 @@
 #      refuses (a parametric aspect is never dropped).
 #   D3 the instantiation edge is checked: a view whose `instantiates` points `warp`'s instance at
 #      another declaration refuses, where reading the edge list alone would deliver it.
-#   D4 a FALSE condition is no edge (den-hoag-n8wb5): `bobbin` reaches `nap`, which reads `shuttle`.
+#   D4 a FALSE condition is no edge: `bobbin` reaches `nap`, which reads `shuttle`.
 #      `plain` has no shuttle (a declared coordinate, so its absence is FALSE), the relation publishes
 #      `nap` as declined there, and `plain` receives `bobbin` alone at rc 0; `twill`, whose loom
-#      contains the shuttle `boat` (`containment`, den-hoag-8g2rn), receives `nap`.
+#      contains the shuttle `boat` (`containment`), receives `nap`.
 #   D5 an undecided reach refuses: `loose` was handed a scope without `frame`, so the relation never
 #      walked `selvage` there and neither lists nor declines it; the reach refuses rather than read as
 #      declined, while `warp` delivers.

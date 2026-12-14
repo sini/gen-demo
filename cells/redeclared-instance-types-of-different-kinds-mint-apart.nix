@@ -1,4 +1,4 @@
-# `redeclared-instance-types-of-different-kinds-mint-apart` — den-hoag-2vtgj. An embedding option declared
+# `redeclared-instance-types-of-different-kinds-mint-apart` — An embedding option declared
 # twice, or redeclared beside a plain submodule, is a join
 # gen-merge constructs from its two declarations, so its type is identified by them, each by its mark: a `fichu`
 # whose `trim` is declared twice over a `quilling` instance and one declared twice over a `furbelow` instance, in

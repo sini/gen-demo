@@ -1,4 +1,4 @@
-# `cycle-witness-and-domain` — C52, den-hoag-90k1b. gen-graph's cycle surfaces read off the
+# `cycle-witness-and-domain` — C52. gen-graph's cycle surfaces read off the
 # `lowlink` partition. {hem, seam, yoke} holds two simple cycles through `hem`; `cyclePaths` returns
 # the one a depth-first search from `hem`'s first successor finds (`seam → yoke → hem`), not the
 # shorter `seam → hem`. `tag` is cyclic by its self-loop alone; `cuff` lies on no cycle. And an edge

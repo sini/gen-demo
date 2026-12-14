@@ -1,4 +1,4 @@
-# `corpus-stamp-relocation-invariant` — C21, den-hoag-ppv0z, den-hoag-8c8pr. A `thimble` declaring
+# `corpus-stamp-relocation-invariant` — C21. A `thimble` declaring
 # `inherits = [ "hank" ]` on a plain module tree, desugared by the kind entry onto the `hank` read off
 # that tree, IS the `thimble` composed the RELOCATED way (`inherits = [ "hank" ]`, resolved by
 # gen-schema's staged `evalSchema` pass), over the corpus's

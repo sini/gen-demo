@@ -1,4 +1,4 @@
-# `door-join-over-a-self-rebuilding-ad-hoc-override` — den-hoag-kr84r. A nixpkgs v2 record with an ad-hoc `check`,
+# `door-join-over-a-self-rebuilding-ad-hoc-override` — A nixpkgs v2 record with an ad-hoc `check`,
 # imported through `mkOptionType` and declared after a gen container, is judged at the join nixpkgs' engine asks the
 # door for. `tangle`'s functor rebuilds the override at every payload, so its join is the override again and the option
 # is refused, as the all-nixpkgs twin refuses it, in nixpkgs' `lib.evalModules` and in gen's own evaluation; declared

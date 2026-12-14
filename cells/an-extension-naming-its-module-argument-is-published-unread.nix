@@ -1,4 +1,4 @@
-# `an-extension-naming-its-module-argument-is-published-unread` — den-hoag-stage3-own-holds-deep-eq-p16jh.
+# `an-extension-naming-its-module-argument-is-published-unread` —
 # home-manager's misc/specialisation.nix types an option by
 # `(extendModules { modules = [ { _module.args.name = mkForce name; … } ]; }).type` where the top level defines no `name`.
 # Publishing that type's module set reads nothing of the extension's values in nixpkgs. gen-merge decided whether the

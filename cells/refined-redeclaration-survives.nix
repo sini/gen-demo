@@ -1,4 +1,4 @@
-# `refined-redeclaration-survives` — C37, den-hoag-refined-inherits-base-mint-oqrvg. `bobbin.picks`
+# `refined-redeclaration-survives` — C37. `bobbin.picks`
 # is declared in two modules of the staged pass with one let-bound refined type, and the kind's
 # `refinements.picks` carries exactly one message. The kind's `.options` is not a read path (C17
 # pins it empty). Two different refinements of one base are `refusals` row 30.

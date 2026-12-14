@@ -1,4 +1,4 @@
-# `foreign-type-check` — C41, den-hoag-foreign-leaf-check-unenforced-v4h7k. A type stated in the
+# `foreign-type-check` — C41. A type stated in the
 # foreign protocol has its `check` applied to every definition before gen-merge's own fold, as
 # nixpkgs' `mergeDefinitions` does. `spool` typed `lib.types.str` used to accept `1`; it is now
 # refused, beside the same option reading `sateen`; the message is `refusals` row 36's.

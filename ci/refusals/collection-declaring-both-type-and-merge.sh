@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── a collection declaring both `type` and a custom `merge` is refused BY NAME, catchably
-#    (den-hoag-collection-declared-element-type-fwjez; gen-schema's declared collection type) ──
+#    (gen-schema's declared collection type) ──
 # A declared type merges its own definitions, so a `merge` beside it would be a second fold of the
 # same definitions; gen-schema refuses the pair rather than choosing one silently. The unplanted arm
 # declares the type alone and asserts a STDOUT VALUE, so a schema refusing every typed collection

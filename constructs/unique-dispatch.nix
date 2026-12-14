@@ -1,4 +1,4 @@
-# ── gen-dispatch's `unique` option (den-hoag-ro5cu): a group in which exactly one rule survives
+# ── gen-dispatch's `unique` option: a group in which exactly one rule survives
 # the exclusive filter is served; a second rule surviving beside it refuses the read of that
 # group's actions, naming the group and both rules, rather than firing the tie additively.
 { genDispatch }:

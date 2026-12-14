@@ -1,4 +1,4 @@
-# `rucheRefinedPleats` — refined-submodule-option-reading-its-own-registry-composes, den-hoag-60hql. A
+# `rucheRefinedPleats` — refined-submodule-option-reading-its-own-registry-composes. A
 # kind option's `refined` submodule imports one option per registry instance; the defined `attrsOf`
 # element, the lazily refined field and the kind's `refs` all read. Red: gen-merge's import door reads
 # the `refined` copy's `nestedTypes`, its own module set evaluated, and the read aborts uncatchably

@@ -1,4 +1,4 @@
-# `options-first-composes-schema` — C91, den-hoag-7gp66 P2 L4. The same law as
+# `options-first-composes-schema` — C91. The same law as
 # `options-first-composes`, at gen-schema and gen-class. `described` is gen-schema's
 # `mkInstanceRegistry` with its description stated once, then mapped over two kinds: each registry
 # carries it, where the same door under `{ }` names the kind. `kinds` is `evalSchema { }` applied
@@ -66,7 +66,7 @@ in
       ]
     && genClass.applyCoreFixed.__contract.optional == [ "engineArgs" ]
     && refuses (genSchema.mkInstanceRegistry { bobbin = 1; })
-    # the pre-L4 kind-first call, the kind from a closed evaluation (den-hoag-ht5ar)
+    # the pre-L4 kind-first call, the kind from a closed evaluation
     && refuses (genSchema.mkInstanceRegistry kinds.bobbin)
     && refuses (genSchema.evalSchema { modules = [ ]; })
     && refuses (

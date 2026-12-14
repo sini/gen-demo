@@ -1,4 +1,4 @@
-# `mkoptiontype-samename-redeclaration` — C79, den-hoag-bfc0k. Two check-only
+# `mkoptiontype-samename-redeclaration` — C79. Two check-only
 # `mkOptionType "tension"` declarations for one option merge only when they are one construction.
 # Before, the later declaration won with its own check: `tension<10` then `tension>100` refused 5 and
 # accepted 500, and swapping the files swapped the answer. Both orders are now refused catchably, and

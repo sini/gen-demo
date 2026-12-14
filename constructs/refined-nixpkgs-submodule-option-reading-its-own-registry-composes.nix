@@ -1,4 +1,4 @@
-# ── A REFINED NIXPKGS SUBMODULE OPTION WHOSE MODULE SET READS ITS OWN REGISTRY COMPOSES (den-hoag-60hql) ──
+# ── A REFINED NIXPKGS SUBMODULE OPTION WHOSE MODULE SET READS ITS OWN REGISTRY COMPOSES ──
 # The twin of `refined-submodule-option-reading-its-own-registry-composes` with the submodule spelled
 # by nixpkgs (`lib.types.submodule`, `lib.mkOption`) and handed to gen-schema's `refined` raw: each
 # ruche declares one `pleat-<name>` option per ruche, defaulting to that ruche's `gather`. `refined`

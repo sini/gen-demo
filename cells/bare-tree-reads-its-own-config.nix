@@ -1,4 +1,4 @@
-# `bare-tree-reads-its-own-config` — C47, den-hoag-tgj54. A `check = true` tree typed bare whose
+# `bare-tree-reads-its-own-config` — C47. A `check = true` tree typed bare whose
 # leaf `sub` is another tree, defined `sub = mkIf config.bolt.flag { k = "s"; }`, reads `sub.k =
 # "s"`, where the orphan gate forced the config the `mkIf` reads and the evaluation aborted with
 # infinite recursion. An undeclared `sub.bogus` is refused when read deep and is a value at a

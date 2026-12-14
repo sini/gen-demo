@@ -1,4 +1,4 @@
-# `submodule-withargs-shared-lib` — C77, den-hoag-5xio7. One nixpkgs `lib`, handed to a submodule
+# `submodule-withargs-shared-lib` — C77. One nixpkgs `lib`, handed to a submodule
 # through `withArgs` by two declarations of one option, merges on Nix, Determinate and Lix alike,
 # where Nix and Determinate threw on a removed nixpkgs alias the comparison forced. The `lib` is the
 # flake's own, reaching each declaring module as a `specialArgs` formal, and a module inside the

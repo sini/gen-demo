@@ -1,4 +1,4 @@
-# `a-kind-mark-tells-an-empty-record-from-an-empty-list` — den-hoag-0pwbu. One declaration literal of a kind
+# `a-kind-mark-tells-an-empty-record-from-an-empty-list` — One declaration literal of a kind
 # `gusset` under two schema evaluations, holding `{ }` in one and `[ ]` in the other at a kept collection, is two
 # values, so it is two kinds: two marks, `kindEq` false, and nixpkgs' `lib.evalModules`, which keeps one module per
 # reference key, keeps both constructions, so the option `fold` both declare is declared twice and refused. Two

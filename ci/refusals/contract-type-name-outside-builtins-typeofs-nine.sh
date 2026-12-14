@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 139 -- a contract type name outside builtins.typeOf's nine is refused by name when the
-#    contract is formed (den-hoag-9kj1f; ADR-0025 item 1) ──
+#    contract is formed (ADR-0025 item 1) ──
 # gen-bind's `contract.isType type` asserts `builtins.typeOf value == type`, so `type` has a closed
 # codomain: the nine names `typeOf` returns. It used to form for any other value: a misspelt or
 # foreign `attrset` matched no value and blamed every value checked against it, and a non-string

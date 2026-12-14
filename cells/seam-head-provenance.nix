@@ -1,4 +1,4 @@
-# `seam-head-provenance` — C12c, den-hoag-eh6x8. Owner-overridden standing guard: the other Oracle 3
+# `seam-head-provenance` — C12c. Owner-overridden standing guard: the other Oracle 3
 # rows guard a VALUE a cell already reads, and a value assertion cannot tell "`seamHead` computed
 # from `seamCoords`" apart from "`seamHead` restated as the same literal" — both evaluate to
 # `"seam:pewter:grosgrain"`. This cell reads no value; it reads the source of `constructs/derived-product-graph-policy-stratum-promotion.nix`

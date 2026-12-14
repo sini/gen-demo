@@ -1,4 +1,4 @@
-# `guard-first-order-terms` — C141, den-hoag-lwbb1 unit 2. `c141Tuck` fires `tuck-pewter` where
+# `guard-first-order-terms` — C141. `c141Tuck` fires `tuck-pewter` where
 # `thimble` is present, and under a declared set that lacks it at the context it answers `null`, not
 # a refusal. `c141Pleat`'s inner guard survives the outer's firing as a guard and fires at its own:
 # `pleat` at `nixos`, `null` at `darwin`. `c141DoorNode` fires through `instanceOf`, which carries the

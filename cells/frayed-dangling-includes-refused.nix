@@ -1,4 +1,4 @@
-# `frayed-dangling-includes-refused` — den-hoag-lk06. A local includes entry naming a key absent
+# `frayed-dangling-includes-refused` — A local includes entry naming a key absent
 # from the registry is refused by gen-link's `rewrite.originStamp`, catchably, rather than aborting
 # past `tryEval` as an interpreter "attribute missing". gen-aspects synthesizes a key for any bare
 # attrset placed in `includes` regardless of what the author wrote there, so an anonymous entry and
@@ -7,7 +7,7 @@
 #
 # A local includes entry naming a key absent from BOTH `nodesByKey` and
 # `refByToken` is refused by gen-link's `rewrite.originStamp`, catchably
-# (den-hoag-lk06, ADR-0016 ruling 5). gen-aspects synthesizes a key for any bare
+# (ADR-0016 ruling 5). gen-aspects synthesizes a key for any bare
 # attrset placed in `includes` regardless of what the author wrote there, so an
 # anonymous entry and a named-but-wrong-key one are one class; `frayed` links
 # ALONE — never joining `federated`'s sources above — for the isolation reason

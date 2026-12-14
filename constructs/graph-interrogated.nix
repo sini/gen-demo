@@ -1,5 +1,5 @@
 # ── C25 — THE GRAPH INTERROGATED, THROUGH THE HUB'S PUBLISHED FRAMEWORK BUCKET
-# (den-hoag-graph-viz-viy69, ADR-0015). gen-inspect is the roster's 22nd member and the
+# (ADR-0015). gen-inspect is the roster's 22nd member and the
 # newest at `framework`: it materializes an assembled graph into ONE named IR and answers
 # questions about it — which nodes exist and of what kind, which edges are declared, which a
 # policy program produced and why, what reaches what. This corpus is a consumer of that

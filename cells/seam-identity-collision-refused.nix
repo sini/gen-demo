@@ -1,5 +1,5 @@
 # `seam-identity-collision-refused` — C27. Two intensional functions sharing the program-point name
-# `notchGuard` (ADR-0034, den-hoag-t6iy2): the substrate mints no handle from that name, so neither
+# `notchGuard` (ADR-0034): the substrate mints no handle from that name, so neither
 # rule collapses onto the other's `overridden` entry; the no-override arm still fires both, and
 # overriding either one now throws `compose.nix`'s existing "cannot override anonymous rule" refusal
 # by name instead of silently replacing whichever rule the substrate saw last.

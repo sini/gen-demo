@@ -1,4 +1,4 @@
-# ── C200 — a conditional include whose condition reads the graph (gen-rules; den-hoag-1wdng). Under
+# ── C200 — a conditional include whose condition reads the graph (gen-rules). Under
 # C197's mounted cnf, `hem` is a module function holding a closure over `thimble`, and `trim` includes
 # `{ description = "trimmed"; }` only when `hem`'s door node fires to `"hem-pewter"` at
 # `thimble = "pewter"`, read through the one root table and door inside the same evaluation. Reading

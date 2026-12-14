@@ -1,4 +1,4 @@
-# `door-copy-declared-first-keeps-its-verify` — den-hoag-s1um3. A gen `int` with a replaced `verify`, handed through
+# `door-copy-declared-first-keeps-its-verify` — A gen `int` with a replaced `verify`, handed through
 # `types.defineType` and through `mkOptionType`, is declared FIRST and the plain gen `int` later, under nixpkgs' own
 # `evalModules`. nixpkgs merges the two by calling the later declaration's relation on the earlier one's functor, and
 # that relation is gen's: the copy's functor names the copy as the declaration beside its completion, and the relation

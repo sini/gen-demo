@@ -1,4 +1,4 @@
-# ── C160 — a Merge Strategy serves the value its warning describes (den-hoag-34i06). One binding,
+# ── C160 — a Merge Strategy serves the value its warning describes. One binding,
 # `spool = "cotton"`, under a caller's Merge Strategy, wrapped over a module reading `spool`; nixpkgs'
 # own `lib.evalModules` supplies `spool = "linen"` through `config._module.args`. `shape` is the
 # module's: `partial` leaves `config` unbound, `full` binds every formal.

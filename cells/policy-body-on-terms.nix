@@ -1,4 +1,4 @@
-# `policy-body-on-terms` — C140, den-hoag-lwbb1 unit 3. C105's guards written as `when` terms lower
+# `policy-body-on-terms` — C140. C105's guards written as `when` terms lower
 # to the same literals and the pass reads C105's answers: `yoke` out (its negative literal holds
 # `gusset-held` away), `collar` in. A policy body on terms derives its codomain without firing, fires
 # both clauses at a silk spool and only the member at a cotton one, fires nothing where the spool is

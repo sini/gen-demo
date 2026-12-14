@@ -1,4 +1,4 @@
-# ── A NIXPKGS RENAME ONTO A DECLARATION READ UNDER `with` AN ARGUMENT (den-hoag-8tmd5 OQ2) ─────────
+# ── A NIXPKGS RENAME ONTO A DECLARATION READ UNDER `with` AN ARGUMENT ─────────
 # `warp`'s module declares it under `with loom;`, the module argument `loom` that another module
 # defines through `_module.args` (NixOS `systemd.nix` under `with utils;`), and stock
 # `lib.mkRenamedOptionModule` renames `weft` onto it. No other rename is pending, so the alias's only

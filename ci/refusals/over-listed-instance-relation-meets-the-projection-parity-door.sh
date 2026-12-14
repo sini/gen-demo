@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 154 -- an over-listed instance relation meets the projection-parity door, BY NAME
-#    (mirrors C181's `parametric-delivery`; den-hoag-htfv3-stage-c-graph-query-xm29n) ──
+#    (mirrors C181's `parametric-delivery`) ──
 # `project` walks the declared include sites for membership and order, and the receiver-rooted query
 # over the same relation certifies that membership by refusal. The plant hands `warp` an edge to
 # `twill`'s `nap` instance, which `warp`'s include sites never reach: the walk alone ignores it and

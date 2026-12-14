@@ -1,4 +1,4 @@
-# `nested-list-redeclared-beside-its-twin-through-both-doors` — den-hoag-redeclaration-beside-foreign-slope-vhcac. One
+# `nested-list-redeclared-beside-its-twin-through-both-doors` — One
 # option is declared N = 2..4 times: gen's `attrsOf` over nixpkgs' `listOf (listOf int)`, beside that type's nixpkgs twin
 # placed through each door (`genMerge.mkOptionType`, `genMerge.types.mkOptionType`) and raw, every declaration
 # (N − 1 gen, one partner) in both orders. gen-merge's meet compares the operands' parameter trees once per step and reads

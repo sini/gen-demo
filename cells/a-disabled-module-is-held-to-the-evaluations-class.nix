@@ -1,4 +1,4 @@
-# `a-disabled-module-is-held-to-the-evaluations-class` — den-hoag-zchgl. A module named in
+# `a-disabled-module-is-held-to-the-evaluations-class` — A module named in
 # `disabledModules` is still loaded, so it is still held to the evaluation's `class`, as nixpkgs'
 # `checkModule` holds it. A caller's `specialArgs._class` is the `_class` argument a module reads, never
 # the class it is held to: under `class = "nixos"` and a caller's `"darwin"`, a disabled nixos module is

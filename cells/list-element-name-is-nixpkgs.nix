@@ -1,4 +1,4 @@
-# `list-element-name-is-nixpkgs` — C127, den-hoag-listof-element-name-parity-26thl. A gen `listOf` of a
+# `list-element-name-is-nixpkgs` — C127. A gen `listOf` of a
 # gen submodule reading `name` names each element as nixpkgs' `listOf` does, `[definition n-entry m]`:
 # `n` the definition's ordinal, `m` the element's index within it, taken before a discharged element
 # is dropped. Two definitions, the second holding a discharged `spool` before its survivor, so the

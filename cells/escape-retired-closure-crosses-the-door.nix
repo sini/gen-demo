@@ -1,5 +1,5 @@
-# `escape-retired-closure-crosses-the-door` — C159, den-hoag-lwbb1 unit 3 U3r. gen-program publishes
-# no escape (den-hoag-ufv7b); the escape-era record handed to `admit` is not the normal form and is
+# `escape-retired-closure-crosses-the-door` — C159. gen-program publishes
+# no escape; the escape-era record handed to `admit` is not the normal form and is
 # refused `policy-body/skeleton-malformed`; the same closure, lowered at a rule position, fires
 # through the gen-rules door within its contract.
 {

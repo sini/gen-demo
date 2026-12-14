@@ -1,4 +1,4 @@
-# `lappetKnob` — instance-names-deciding-their-kind-compose-on-both-constructs, den-hoag-2vo1m. Both constructs
+# `lappetKnob` — instance-names-deciding-their-kind-compose-on-both-constructs. Both constructs
 # answer both composing knob shapes with the same instance. Red: a registry whose name set is read off
 # its apply pipeline aborts the `byNames` arm uncatchably, which reds the whole check evaluation.
 { asserts, lappetKnob }:

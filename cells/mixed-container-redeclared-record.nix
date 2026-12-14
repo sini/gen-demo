@@ -1,4 +1,4 @@
-# `mixed-container-redeclared-record` — C170, den-hoag-zvidt. One option is declared by a nixpkgs
+# `mixed-container-redeclared-record` — C170. One option is declared by a nixpkgs
 # `listOf` (or `nullOr (listOf …)`) in one module and by its gen-merge twin in the other. The value
 # was nixpkgs' in every order; the declared TYPE was not: its record was gen's or nixpkgs' by which
 # declaration came first (a gen record states `typeMergeRel`, a nixpkgs one does not). The partner's own

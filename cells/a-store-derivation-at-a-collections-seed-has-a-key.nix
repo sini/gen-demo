@@ -1,4 +1,4 @@
-# `a-store-derivation-at-a-collections-seed-has-a-key` — den-hoag-1gb0t. A kind whose kept collection holds nixpkgs'
+# `a-store-derivation-at-a-collections-seed-has-a-key` — A kind whose kept collection holds nixpkgs'
 # `lib.toDerivation` value at the collection's seed (the seed and the value two DISTINCT `toDerivation` values, at the
 # top, in a list and in a record) has a foreign key under pure evaluation, and nixpkgs' `lib.evalModules` keeps one of
 # a twin by it. Before, the key decided "at the seed" by `==`, which forced `outPath` and so `builtins.storePath`,

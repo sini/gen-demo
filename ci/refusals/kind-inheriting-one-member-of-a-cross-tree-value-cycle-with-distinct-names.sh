@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 143 -- a kind inheriting one member of a cross-tree value cycle with distinct names is
-#    refused by the member's name, catchably (den-hoag-1o0o1; ADR-0025 item 1) ──
+#    refused by the member's name, catchably (ADR-0025 item 1) ──
 # Two plain trees: `a` in one inherits `b` of the other by value, and `b` inherits `a`. A kind `k` of
 # a third tree inherits `a`. `k` is not on the cycle, so its own walk answers nothing; it composes
 # `a`, whose walk meets `a`'s witness, and refuses under `a`'s name. Before den-hoag-1o0o1 `k`'s

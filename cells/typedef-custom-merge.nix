@@ -1,4 +1,4 @@
-# `typedef-custom-merge` — den-hoag-6orb8 U3. A `typedef` states its own fold, options first:
+# `typedef-custom-merge` — A `typedef` states its own fold, options first:
 # `typedef { merge = m; } "tally" isInt`, `m` the foreign protocol's `loc: defs: value`.
 #   1. two definitions of a `tally` fold to their sum, in gen-merge's evaluation and mounted in nixpkgs'
 #      own `lib.evalModules`, as `mkOptionType` with the same `merge` does (the control);

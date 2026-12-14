@@ -1,4 +1,4 @@
-# `a-checked-door-return-beside-gen-lists-under-nixpkgs-evaluation` — den-hoag-redeclaration-beside-foreign-slope-vhcac. One
+# `a-checked-door-return-beside-gen-lists-under-nixpkgs-evaluation` — One
 # option is declared N = 2, 4 and 8 times under nixpkgs' `evalModules`: first a door return (`genMerge.mkOptionType`) over
 # nixpkgs' `addCheck (listOf (enum [ "a" ]))` admitting lists shorter than two, then N − 1 gen `listOf (enum [ "b" ])`.
 # nixpkgs folds the declarations by asking each accumulated type's `typeMerge`, so from the third declaration on it asks a

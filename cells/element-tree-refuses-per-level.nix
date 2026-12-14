@@ -1,11 +1,11 @@
-# `element-tree-refuses-per-level` — C44, den-hoag-0s6zi. A `check = false` nested tree used as an
+# `element-tree-refuses-per-level` — C44. A `check = false` nested tree used as an
 # `attrsOf` element has no undeclared report, and a key its level does not declare used to vanish at
 # exit 0. It is now refused by name when the level holding it is read, one level down as well, while
 # an unread level decides nothing; the same tree typed bare still reports the key rather than
 # refusing it. The message is `refusals` row 37's.
 #
 # C44 — a nested tree used as a container element refuses, level by level, the
-# key it cannot report (ADR-0025 item 1, den-hoag-0s6zi). C30's tree typed BARE
+# key it cannot report (ADR-0025 item 1). C30's tree typed BARE
 # reports its orphan; the same seam as an `attrsOf` ELEMENT has no report channel,
 # and the key used to vanish at exit 0. It is refused by name when the level that
 # holds it is read, and a level not read decides nothing, as nixpkgs refuses per

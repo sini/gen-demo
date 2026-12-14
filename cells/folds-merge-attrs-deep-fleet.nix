@@ -1,4 +1,4 @@
-# `folds-merge-attrs-deep-fleet` — den-hoag-izo7a. Three fleet fragments, two hosts writing
+# `folds-merge-attrs-deep-fleet` — Three fleet fragments, two hosts writing
 # `nixosConfigurations.<h>`, `deploy.nodes.<h>.hostname` and `colmena.<h>`, and a third repeating
 # one equal leaf, join under `folds.mergeAttrsDeep` into one record at every depth; the equal leaf
 # collapses, and a lone contributor is never forced.

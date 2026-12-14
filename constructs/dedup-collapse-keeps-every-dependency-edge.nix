@@ -2,7 +2,7 @@
 # with all its outputs; `unsafeDiscardOutputDependency` of it names the same `.drv` file alone.
 # The two strings are EQUAL -- Nix `==` ignores context -- and carry DIFFERENT contexts, so
 # `byDatum` collapses them into one, and the kept datum carries the union of the two contexts
-# (den-hoag-kunjm, the quotient rule), as Nix's own concatenation would.
+# (the quotient rule), as Nix's own concatenation would.
 {
   collisionDedupOn,
   pkgs,

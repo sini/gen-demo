@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 116 -- a field outside composeWith's closed layer is refused by name, catchably: the
-#    closure oracle (den-hoag-ekum1; ADR-0025 item 1) ──
+#    closure oracle (ADR-0025 item 1) ──
 # gen-bind's `composeWith` layer is a CLOSED record whose four fields are all optional, so a
 # misspelling there is an extra field, and only closure refuses it. The native closed formal used to
 # abort on one (`called with unexpected argument`), past `tryEval`. The layer is a `prelude.door`

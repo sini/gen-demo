@@ -1,4 +1,4 @@
-# `a-nixpkgs-declaration-reading-config-is-served` — den-hoag-2tna3. A declaration in nixpkgs' grammar
+# `a-nixpkgs-declaration-reading-config-is-served` — A declaration in nixpkgs' grammar
 # whose default is chosen by reading `config` while the declarations are folded (grav's
 # `mkPackageOption`, kubernetes' `mkKubeConfigOptions`) is served as nixpkgs' `evalModules` serves it,
 # in a module not declared gen grammar. The same declaration with a gen type keeps ADR-0033's stratum

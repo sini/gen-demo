@@ -1,4 +1,4 @@
-# `a-parentless-kind-reached-twice-composes-once` — den-hoag-obd03. A parentless kind `ground` reached by
+# `a-parentless-kind-reached-twice-composes-once` — A parentless kind `ground` reached by
 # `twill` directly and through `satin` (a diamond) is one construction, so it composes once in gen's engine
 # and in nixpkgs' `lib.evalModules` alike: `selvedge` holds each kind's entry once. Every kind is keyed by its
 # declaration node (gen) and by its reference key (nixpkgs dedups by it). It used to compose twice in both.

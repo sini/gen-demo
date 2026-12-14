@@ -1,4 +1,4 @@
-# `visible-order-parts-at-the-scope` — C2 and C4, den-hoag-vvu9r. C2's graph with `faille` UNMARKED:
+# `visible-order-parts-at-the-scope` — C2 and C4. C2's graph with `faille` UNMARKED:
 # `hem —tacks→ pewter` and `hem —tacks→ faille —tacks→ grosgrain` take one label into different
 # scopes and part there, so van Antwerpen 2018 Fig. 1's visibility order leaves them unordered and
 # `pewter` and `grosgrain` are BOTH visible; `damask`, over the higher-ranked `gathers`, is the one

@@ -1,4 +1,4 @@
-# `callable-door-refuses-an-unapplicable-functor` — den-hoag-b6nyh. One definition of callability:
+# `callable-door-refuses-an-unapplicable-functor` — One definition of callability:
 # every door that applies a caller's value asks gen-prelude's `isApplicable` (the fuelled
 # `__functor` walk), and a door that reads the value's pattern reads it on the function the
 # argument meets (`applicablePatternOf`). Driven at an apply-only door, gen-graph `reachableWhere`'s

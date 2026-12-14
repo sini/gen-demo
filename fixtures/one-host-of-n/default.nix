@@ -1,4 +1,4 @@
-# `delivery-one-host` (den-hoag-ien5k) — a fleet of `spindle`s, an invented kind, composed through the
+# `delivery-one-host` — a fleet of `spindle`s, an invented kind, composed through the
 # hub's own `flakeModule` as a consumer's flake is: every spindle a member of `ply`, which carries the
 # corpus's `stitch` system body, and each its own `hostName`, read from the node binding. Shared by
 # `cells/one-host-of-n.nix` and the `ci/refusals/` row of the same name.

@@ -1,4 +1,4 @@
-# `a-check-only-door-copy-is-enforced-in-nixpkgs-evaluation` — den-hoag-exported-typemerge-drops-on-nixpkgs-engine-alnjf.
+# `a-check-only-door-copy-is-enforced-in-nixpkgs-evaluation` —
 # Two options are declared under nixpkgs' `evalModules`, in every order of their declarations. `weave`: gen
 # `enum "weave" [ "sateen" "twill" ]`, the same enum through `genMerge.mkOptionType` as a copy whose check admits `twill`
 # alone, and gen `enum "loom" [ "satin" ]`. `count`: gen `int` beside gen `int` through both doors as a copy whose check

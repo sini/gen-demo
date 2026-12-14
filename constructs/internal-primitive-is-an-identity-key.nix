@@ -1,4 +1,4 @@
-# ── C60 — AN `internal` PRIMITIVE IS AN IDENTITY KEY (den-hoag-udh9m) ──
+# ── C60 — AN `internal` PRIMITIVE IS AN IDENTITY KEY ──
 # `internal = true` is presentation only (hidden from generated docs). Among a kind's primitive
 # options the declared `identity = false` is the one exclusion channel, so a system-owned field —
 # `internal`, `readOnly`, a registry number — enters the identity like any other primitive.

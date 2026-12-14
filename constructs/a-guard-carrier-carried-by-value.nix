@@ -1,10 +1,10 @@
-# ── a guard carrier carried by value (gen-aspects + gen-rules; den-hoag-dmdou). Under C197's mounted cnf,
+# ── a guard carrier carried by value (gen-aspects + gen-rules). Under C197's mounted cnf,
 # `pocket` is a guard carrier: the closure `tuck`, a door node, beside a module function including the
 # closure `hem`. `coat` includes `pocket`'s merged value. gen-aspects passes a carrier value through at
 # an aspect position, re-stamped with that position, and gen-rules looks its closures up through the
 # element's own view, so `coat` serves what `pocket` serves. Before, the carrier reached the guard-record
 # arm, which read a `condition` a carrier does not have, and aborted uncatchably.
-# A carrier's TERM identity is the one mint over its fragments (den-hoag-47cn): `tippet`, a first-order
+# A carrier's TERM identity is the one mint over its fragments: `tippet`, a first-order
 # guard beside a plain definition, keys `guard-carrier:…`; `pocket` holds a module function's applied
 # element, which is sealed, so its term has no identity and `guardKey` refuses by name, catchably (the
 # message is `ci/refusals/` row `a-guard-carrier-holding-a-module-function-has-no-term-identity`).

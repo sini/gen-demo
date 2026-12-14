@@ -1,4 +1,4 @@
-# `module-graph-identity` — C95, den-hoag-470xp. Module imports are graph edges and a module is a
+# `module-graph-identity` — C95. Module imports are graph edges and a module is a
 # node, identified by nixpkgs' key rule: two modules keyed `heddle` are one node, so `threads` reads
 # `[ "twill" ]`, and `reed.nix` imported by two modules is one node with two import edges into it, so
 # it reads `[ "reed" ]`. Both used to contribute twice. An anonymous module imported by two parents

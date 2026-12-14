@@ -1,4 +1,4 @@
-# `a-function-body-nothing-defined-reads-the-record-as-written` — den-hoag-kc84t. Below a root whose fix-up
+# `a-function-body-nothing-defined-reads-the-record-as-written` — Below a root whose fix-up
 # rebuilds nothing (`either`, `oneOf`), nixpkgs' `functionTo` merges a function body nothing defined against the
 # element record written there, so the body reads that record's own `emptyValue`, its `//` honoured, also through a
 # foreign wrapper between `functionTo` and the record. Each row is read on gen-merge and on nixpkgs' `evalModules`;

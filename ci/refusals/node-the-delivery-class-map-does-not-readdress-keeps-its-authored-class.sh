@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 131 -- a node the delivery-class map does not readdress keeps its authored class, and with no
-#    terminal for that class it is refused BY NAME at gen-delivery's `realize` (C118; den-hoag-htfv3) ──
+#    terminal for that class it is refused BY NAME at gen-delivery's `realize` (C118) ──
 # C118's cell holds that the realization refuses; tryEval cannot read which refusal it caught, so the
 # node and the class are read here. The planted arm omits `ruffle`'s entry; the unplanted arm carries
 # it and asserts a STDOUT VALUE -- ruffle realized under `couching-organza` -- so a `project` or

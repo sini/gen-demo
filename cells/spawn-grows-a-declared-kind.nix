@@ -1,4 +1,4 @@
-# `spawn-grows-a-declared-kind` — C112, den-hoag-39b95. gen-scope's `spawns` grows a node set by
+# `spawn-grows-a-declared-kind` — C112. gen-scope's `spawns` grows a node set by
 # one rank of the declared kind order: a `selvage` host's `picot` spawn reads the host's own
 # declarations through the spawn handle (`self.node`, never an evaluated attribute) and returns
 # children keyed by identity with no `id`, `kind` or `parent` — the substrate stamps all three, the

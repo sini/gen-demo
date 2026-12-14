@@ -1,4 +1,4 @@
-# `copy-through-mk-option-type-is-served` — den-hoag-r23mj. A `//` copy of a completed gen type handed to
+# `copy-through-mk-option-type-is-served` — A `//` copy of a completed gen type handed to
 # `mkOptionType` was imported as a record of its own, unminted, its relation rebuilt from the copy's functor, so
 # beside a widening gen `enum` the value both declarations admit was refused in both orders, and beside nixpkgs'
 # `enum` the copy's own member was refused in one order, where nixpkgs' engine serves each. The door now returns

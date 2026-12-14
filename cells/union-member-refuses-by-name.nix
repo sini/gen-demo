@@ -1,4 +1,4 @@
-# `union-member-refuses-by-name` — C48, den-hoag-cyiuz. gen-types' combinators refuse a member that
+# `union-member-refuses-by-name` — C48. gen-types' combinators refuse a member that
 # is not a checker by name: a union over C39's `keyed` submodule and `str`, given `{ key = "sateen";
 # }`, is refused catchably, where it aborted with `attribute 'verify' missing`. The checker-only
 # `union [ str int ]` given `"sateen"` answers it, so a union refusing everything cannot pass. The

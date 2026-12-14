@@ -1,4 +1,4 @@
-# `cyclic-type-spine` — C163, den-hoag-iaram. A gen-merge type cycled through containers alone,
+# `cyclic-type-spine` — C163. A gen-merge type cycled through containers alone,
 # `bobbin = nullOr (listOf bobbin)`, is contractive: its values check and merge. Mounted through gen's
 # own `evalModuleTree` it serves `[ null [ null ] ]`. Mounted through nixpkgs' `lib.evalModules`,
 # whose `fixupOptionType` reads the type's `getSubModules` on every option, the read refuses by name

@@ -1,4 +1,4 @@
-# `mint-sites-collapsed-diamond` — C189, den-hoag-u528o. Two emitters of one identifier that agree
+# `mint-sites-collapsed-diamond` — C189. Two emitters of one identifier that agree
 # collapse to ONE node, and the result's `sites` names BOTH producers in the merge's order; an
 # identifier emitted once names its one. The node record stays the closed `{ content; identity; kind; }`
 # (the sites ride beside it, not on it). Turns red if `mintStrata` stops publishing `sites`, drops the

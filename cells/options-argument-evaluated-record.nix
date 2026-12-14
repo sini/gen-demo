@@ -1,4 +1,4 @@
-# `options-argument-evaluated-record` — den-hoag-ixcxl. A module that reads its own `options` argument
+# `options-argument-evaluated-record` — A module that reads its own `options` argument
 # gets nixpkgs' evaluated option record: `options.warp.isDefined` gates a definition (`mkIf`, nixpkgs'
 # commonest idiom) and `options.warp.definitions` reads the definitions the merge took, each equal to
 # what nixpkgs' own `lib.evalModules` answers for the same modules, where gen-merge's argument lacked

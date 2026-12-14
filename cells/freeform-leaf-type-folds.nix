@@ -1,4 +1,4 @@
-# `freeform-leaf-type-folds` — C76, den-hoag-hgi8v. A LEAF type used as a tree's `freeformType`
+# `freeform-leaf-type-folds` — C76. A LEAF type used as a tree's `freeformType`
 # folds the undeclared definitions by that leaf's own fold, as nixpkgs' `lib.evalModules` folds them
 # (`freeformType.merge prefix defs`): one file defining `selvage` reads `"twill"` under `types.str`
 # and under a bare `defineType` leaf, where gen-merge used to abort uncatchably at the freeform fold.

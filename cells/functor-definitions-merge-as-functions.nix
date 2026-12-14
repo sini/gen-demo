@@ -1,4 +1,4 @@
-# `functor-definitions-merge-as-functions` — C145, den-hoag-1ypox. Two nixpkgs `setFunctionArgs`
+# `functor-definitions-merge-as-functions` — C145. Two nixpkgs `setFunctionArgs`
 # wrappers defined at one default-merged position are functions to nixpkgs' `lib.isFunction`, so
 # gen-merge's shape-directed law takes its function arm for them, as nixpkgs' `mergeDefaultOption`
 # does: the merged value is a function, and applied it merges both results pointwise, where gen-merge

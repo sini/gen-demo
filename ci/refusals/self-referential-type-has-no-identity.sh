@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 52 -- a self-referential type has no identity, so redeclaring it refuses by name
-#    (gen-types, den-hoag-z3nrc) ──
+#    (gen-types) ──
 # Row 51's `r = union [ int (listOf r) ]`, now DECLARED TWICE: merging two declarations of one
 # option asks gen-merge's parametric relation whether the two types are one, and that relation
 # reads each type's minted identity. `r`'s identity re-entered `r`'s own mint, an uncatchable

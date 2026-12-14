@@ -1,4 +1,4 @@
-# `mixed-leaf-redeclared-record` — C183, den-hoag-x4j3w. One option is declared by a nixpkgs LEAF
+# `mixed-leaf-redeclared-record` — C183. One option is declared by a nixpkgs LEAF
 # (`int`, `bool`, `float`, `raw`, `anything`; bare, and under `listOf`) in one module and by its
 # gen-merge twin in the other. The value was nixpkgs' in every order; the declared TYPE was not: its
 # record was gen's or nixpkgs' by which declaration came first (a gen record states `typeMergeRel`, a

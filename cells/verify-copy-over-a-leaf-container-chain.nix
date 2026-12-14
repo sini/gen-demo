@@ -1,4 +1,4 @@
-# `verify-copy-over-a-leaf-container-chain` — den-hoag-c922w. A gen `attrsOf (listOf (nullOr int))` copied with a
+# `verify-copy-over-a-leaf-container-chain` — A gen `attrsOf (listOf (nullOr int))` copied with a
 # `verify` is used raw as an option's type. Its `verify` judges the merged value: a split is served whole, and a value
 # holding a 1 is refused by name. Each element still takes the fold's three passes where a definition carries a
 # property, at every level of the chain: an element's `mkIf false` is dropped, an element's `mkForce` is discharged,

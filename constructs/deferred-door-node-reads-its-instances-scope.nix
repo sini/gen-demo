@@ -1,4 +1,4 @@
-# ── C174 — an instance carries its instantiation scope (gen-aspects; den-hoag-ohvjc). Two closure
+# ── C174 — an instance carries its instantiation scope (gen-aspects). Two closure
 # aspects lowered by gen-rules' `defunctionalize`: `selvage { thimble }` includes a closure reading
 # `bobbin`, and `warp { thimble }` includes one reading only `thimble`, which includes one reading
 # `bobbin`. Each is minted through `instancesFor` at a thimble-only scope, so the `bobbin` closure is

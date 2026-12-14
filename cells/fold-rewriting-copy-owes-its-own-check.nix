@@ -1,4 +1,4 @@
-# `fold-rewriting-copy-owes-its-own-check` — den-hoag-u5jwx, ADR-0025 item 1. A `//` copy of a gen `attrsOf`
+# `fold-rewriting-copy-owes-its-own-check` — ADR-0025 item 1. A `//` copy of a gen `attrsOf`
 # that takes `listOf`'s fold (`split`, `mergeDefs`, `merge`) keeps `attrsOf`'s own `check`, and the fold it took
 # carries the check witness of the record it was completed with, so the two disagree and the copy's own check
 # is owed: a list definition is refused by name, naming the copy's own type, where the copy used to serve the

@@ -4,7 +4,7 @@
 # the step its functors state: a sibling whose key set reads the read tree, or an alias of it, is no
 # longer forced to key it, so the read serves nixpkgs' value where it aborted uncatchably. A merge
 # overridden to move a key's tree to another key serves nixpkgs' value: the moved tree is the
-# evaluation's own child, read where the merge put it (den-hoag-lif3n).
+# evaluation's own child, read where the merge put it.
 
 {
   asserts,

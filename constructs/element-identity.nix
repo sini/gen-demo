@@ -1,5 +1,5 @@
 # ── C4b — element identity: a diamond is one element, a collision is two, and a key that
-# splits an element refuses by name (ADR-0024 arm F, den-hoag-2vzn) ──
+# splits an element refuses by name (ADR-0024 arm F) ──
 #
 # ★★ ONE CELL CANNOT CARRY BOTH, MEASURED AT THE BINDING. `compositions.movement` fixes its
 # key to a constant (`a: _: a.channel`), so a movement declaration reaches the one-group case
@@ -150,7 +150,7 @@ let
     graph = collisionGraph;
   };
 
-  # ── THE DEDUP DECIDES ON THE DECLARED RELATION, NEVER ON ITS ENCODING (den-hoag-behm0) ──
+  # ── THE DEDUP DECIDES ON THE DECLARED RELATION, NEVER ON ITS ENCODING ──
   # `dedups.byDatum` declares "structural equality on the datum itself", so SAME is Nix `==`.
   # Step 8 addresses its index by `builtins.toJSON`; deciding by that encoding instead records
   # a drop asserting a duplicate that does not exist, because `toJSON` serialises an
@@ -230,7 +230,7 @@ let
     }
   ];
 
-  # ── A FUNCTION-BEARING DATUM IS DEDUPED BY `==`, NEVER ABORTED ON (den-hoag-eunp3) ──
+  # ── A FUNCTION-BEARING DATUM IS DEDUPED BY `==`, NEVER ABORTED ON ──
   # A NixOS module is a function. `cambricModule` is ONE binding authored at two scopes, so
   # Nix `==` calls the two `[ cambricModule ]` data equal; a second literal of the same text is
   # a second closure, which `==` calls distinct. Three declarations on `collisionGraph`'s

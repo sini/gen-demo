@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 109 -- an unknown option on gen-schema's `mkMixin` door is refused BY NAME, catchably
-#    (den-hoag-7gp66 P1; ADR-0025 item 1) ──
+#    (ADR-0025 item 1) ──
 # Before P1, `mkMixin`'s native closed formal (`{ define, requires ? [], provides ? [], kinds ?
 # null, name ? null }:`) aborted UNCATCHABLY on an argument outside that set -- not even
 # `builtins.tryEval` could see it. After P2 L4 the options are one closed `prelude.door` set, first

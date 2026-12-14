@@ -1,7 +1,7 @@
 # C45 -- a scope named after a package. `baseNameOf pkgs.hello` carries string context;
 # gen-view keys it by its text, so the datum filed there is read back, and the entry's
 # scope and datum keep their context. A non-walking read: a view over store-named scopes
-# still aborts in gen-graph (den-hoag-u9k7j).
+# still aborts in gen-graph.
 {
   diamondCarrier,
   genView,

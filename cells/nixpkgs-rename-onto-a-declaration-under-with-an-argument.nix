@@ -1,4 +1,4 @@
-# `withArgumentRename` — nixpkgs-rename-onto-a-declaration-under-with-an-argument, den-hoag-8tmd5 OQ2.
+# `withArgumentRename` — nixpkgs-rename-onto-a-declaration-under-with-an-argument.
 # `weft` is defined through its alias onto `warp`, declared under `with loom;`, with no other rename
 # pending.
 # Red: the declaration guard refuses the alias leaf by the argument's name (`a module read the module

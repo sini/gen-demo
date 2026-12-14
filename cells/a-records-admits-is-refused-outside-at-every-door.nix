@@ -1,4 +1,4 @@
-# `a-records-admits-is-refused-outside-at-every-door` — den-hoag-gxybe. A record stating gen's `admits` and no
+# `a-records-admits-is-refused-outside-at-every-door` — A record stating gen's `admits` and no
 # `verify` is refused outside it wherever the fold gen's engine runs carries no witness of a guard of that `admits`:
 # through `types.mkType`, `types.defineType`, `mkOptionType` and raw; as a `//` copy taking a fold of its own over a
 # completed record, re-entered through a door; as a raw record spelling `_type`; and as a copy of gen's `attrs` taking a

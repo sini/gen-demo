@@ -52,7 +52,7 @@ let
     in
     lib.intersectLists (rowsCarrying arms "planted") (rowsCarrying arms "unplanted");
 
-  # A row is its NAME (den-hoag-nv8fd), and a name two files both use would merge their arms in the
+  # A row is its NAME, and a name two files both use would merge their arms in the
   # population above (one file's planted arm passing for the other's missing unplanted one), so the
   # ids are counted per file. `idsIn` reads every labelled id, including the rows that carry no `T5`
   # word.
@@ -93,7 +93,7 @@ in
         # instead of manufacturing a spurious one-sided row.
         plantedOnly = [ "forged-registry-refuses-catchably" ];
         unplantedOnly = [ ];
-        # `mintattachmentid-parseparent`/`single-parent-id-stability` (den-hoag-4kh.53.13) carry no `T5`/planted/unplanted label by design — they
+        # `mintattachmentid-parseparent`/`single-parent-id-stability` carry no `T5`/planted/unplanted label by design — they
         # assert an id's stability, not a refusal — so their file carries no pair.
         filesWithoutAPair = [ "mintattachmentid-parseparent.sh" ];
         duplicateIds = [ ];

@@ -1,11 +1,11 @@
-# `options-first-composes` — C91, den-hoag-7gp66 P2. A door that takes options takes them FIRST, in
+# `options-first-composes` — C91. A door that takes options takes them FIRST, in
 # one closed set, so the partially applied `door opts` is a value a caller composes. `upTo3` is
 # gen-graph's `pathsBetween` with its depth cap stated once, then mapped over three ends with one
 # accessor record: the walk to `heddle` returns and the walk to `reed`, one hop past the cap, is
 # refused. The same door under `{ }` walks to `reed` too, so the cap is carried by the partial
 # application, not dropped. The published contracts are read AS DATA (`__contract`): `pathsBetween`'s
 # names `maxDepth`, and its record step is also published WITHOUT application, nested in the first
-# step's contract (`__contract.next`, den-hoag-ak8va; OQ16 "nest"), and that nest is the contract the
+# step's contract (`__contract.next`, OQ16 "nest"), and that nest is the contract the
 # applied step answers with. `ancestorsOf` takes no options, so it has no options step: its first
 # step is the accessor record, whose contract names `parent`, and it maps over the same record.
 {

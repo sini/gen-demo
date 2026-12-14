@@ -1,4 +1,4 @@
-# `terminal-less-class-refused` — C109, den-hoag-xtrxn. `bobbinet`'s `sashiko` content addresses a
+# `terminal-less-class-refused` — C109. `bobbinet`'s `sashiko` content addresses a
 # class with no terminal: reading the realized `crewel` set refuses, catchably, where it used to
 # return crewel's artifact with sashiko's content silently gone, and so does reading `sashiko` itself
 # with a fallback — the `realized.<class> or …` shape a consumer's output mapping uses. The control

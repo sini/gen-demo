@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 117 -- a product COORDINATE of a sealed-only kind collision, refused by name at
-#    `adapters.product.coord` (den-hoag-8hqx0; ADR-0034) ──
+#    `adapters.product.coord` (ADR-0034) ──
 # Row 89's pair moved onto coordinates. Row 82's two `selvage` kinds (differing only in a refinement
 # predicate, a caller lambda, so the field is sealed) mint ONE mark, so one `bolt` instance of each,
 # at equal keys, carries ONE stamp. A coordinate decides an entity identity at one position, so

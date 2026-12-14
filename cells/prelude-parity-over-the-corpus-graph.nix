@@ -1,4 +1,4 @@
-# `prelude-parity-over-the-corpus-graph` — den-hoag-pl8cq. gen-prelude's nixpkgs-parity primitives,
+# `prelude-parity-over-the-corpus-graph` — gen-prelude's nixpkgs-parity primitives,
 # reached through the hub's `substrate.prelude` bucket, project the walked node set (`tacked`, the
 # `tacks*` then `piping*` query over the evaluated scope) and the composed node records. Red if any
 # of the seven names is missing from the hub's prelude or departs from nixpkgs lib's answer.

@@ -8,7 +8,7 @@
 # The cold arm (design §4 cell 1, the direct-member domain): each parametric P a loom lists becomes
 # the static `P-<loom>`, P applied at that loom's tuple through gen-aspects' own `instanceOf`, named
 # in P's place. `flounce` is kept out of it: it reaches `fringe` by fan-out, one sibling per tassel
-# its loom contains (`containment`, den-hoag-8g2rn), under its own projection.
+# its loom contains (`containment`), under its own projection.
 {
   genAlgebra,
   genAspects,

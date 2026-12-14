@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 125 -- declared content addressed to a class with no terminal is refused BY NAME at
-#    gen-delivery's `realize` (C109; den-hoag-xtrxn; ADR-0025 item 1) ──
+#    gen-delivery's `realize` (C109, ADR-0025 item 1) ──
 # A node's declared content for a class addresses that class's terminal, as an extra does, so a class
 # with content and no terminal used to be dropped at exit 0 while an extra addressed there was
 # refused. The planted arm realizes `crewel` only and reads `sashiko` with a fallback, the shape a

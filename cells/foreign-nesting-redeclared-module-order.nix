@@ -1,4 +1,4 @@
-# `foreign-nesting-redeclared-module-order` — C173, den-hoag-z75vj. One option is declared three
+# `foreign-nesting-redeclared-module-order` — C173. One option is declared three
 # times, by a nixpkgs nesting type and two gen-merge ones, in every order, each nested module
 # defining the same list; once as `submodule`s and once as module trees (a tree and a `submodule`
 # do not join: their shorthand settings conflict, as in C167). The nested module set of the

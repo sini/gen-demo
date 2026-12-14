@@ -1,4 +1,4 @@
-# `a-refused-evaluation-serves-no-definition-value` — den-hoag-genonly-attrs-serve-past-check-khk2v. A hearth whose
+# `a-refused-evaluation-serves-no-definition-value` — A hearth whose
 # `kindling` is declared and whose `ember = 7` is not, under the default check, and a freeform hearth whose own
 # `_module.check` throws: each refuses its `config`, and so refuses the gen-only attributes carrying a definition
 # value (`optionDefs`, `freeformConfig`, `warmDecision.uncheckedConfig`), as nixpkgs refuses `options` and `config`.

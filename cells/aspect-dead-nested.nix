@@ -1,7 +1,7 @@
-# `aspect-dead-nested` — C16, den-hoag-ouuwg. `graphFacts` publishes `deadNested`, the nested
+# `aspect-dead-nested` — C16. `graphFacts` publishes `deadNested`, the nested
 # aspects whose subtree delivers nothing (no declared class content, no includes, no delivering
 # child), and warns once per forced record when a dead node's id is not listed in the cnf's
-# `freeformKeys` (den-hoag-l62pz). Over this corpus the view names C16's three placeholder nodes,
+# `freeformKeys`. Over this corpus the view names C16's three placeholder nodes,
 # which are intended taxonomy: `hemline/placket` is still an include target (`bartack`), so
 # "delivers nothing" holds and "dead" is the view's name, not a defect here. `aspect-cnf.nix` lists
 # each of the three by id, which declares it intended, so the record warns nothing over this corpus

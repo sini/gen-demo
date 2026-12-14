@@ -9,7 +9,7 @@
     # ★ THE SIBLING `gen-bind` INPUT C22 CARRIED IS GONE, AND ITS OWN DROP CONDITION IS WHY. It
     # existed because the hub's `gen-bind` pin sat behind den-hoag-gcr8x's extent peer-read shape,
     # and it said to drop it "once the hub's own `gen-bind` pin reaches or passes gcr8x's landed
-    # sha". Measured BY NODE PATH at the drop (den-hoag-c22-sibling-exception-vacuous-2upv0), and a
+    # sha". Measured BY NODE PATH at the drop, and a
     # clone's HEAD is not a source: `27860c87…` reads identically in the hub's own lock at the
     # revision this flake pins, in the `gen-bind` node of THIS lock, and at the hub's `main`. The
     # exception had stopped discriminating, so it was carrying nothing but the appearance of a

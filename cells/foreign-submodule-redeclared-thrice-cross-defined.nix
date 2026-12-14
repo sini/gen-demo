@@ -1,4 +1,4 @@
-# `foreign-submodule-redeclared-thrice-cross-defined` — den-hoag-stage3-rolesmet-nestedtypes-xr243. A
+# `foreign-submodule-redeclared-thrice-cross-defined` — A
 # stock nixpkgs `attrsOf (submodule …)` option is declared three times: one declaration's submodule
 # declares `base`, the next only defines it, the third declares a sibling (home-manager's
 # `accounts.email.accounts` shape). The declaration fold's intermediate join holds the definer without

@@ -3,7 +3,7 @@
 # at the target (one module per path). Red if `forward` is absent (gen-demo main's pins), if the group is
 # wrapped per item (`A\nB\nR`) or delivered twice (`B\nA\nB\nA\nR`), if equal content collapses (`A\nR`), or if
 # the receiver's own normal value stops beating the group's mkDefault, or if a route carrying an undeclared key
-# (a closure `guard`) is admitted rather than refused (den-hoag-lrnaw).
+# (a closure `guard`) is admitted rather than refused.
 { asserts, forwardNested }:
 {
   construct = [ "forwarded-occurrence-reaches-a-nested-receiver" ];

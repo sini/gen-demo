@@ -3,7 +3,7 @@
 #    (gen-link bkdkg U4; ADR-0025 item 1) ──
 # `renderOrigin` takes an origin (a list of strings; [ ] renders as "self"). A string or a record
 # handed there used to abort inside `concatStringsSep`. The unplanted arm is the live control.
-# The origin renders as ONE escaped segment (den-hoag-gywcg), so the rendering is injective: the
+# The origin renders as ONE escaped segment, so the rendering is injective: the
 # two-segment `[ "bolt" "selvage" ]` and the one-segment `[ "bolt/selvage" ]` rendered alike before.
 row_origin_that_is_not_a_list_of_strings='let
   genLink = (builtins.getFlake (toString ./.)).inputs.gen.lib.aspects.link;

@@ -1,4 +1,4 @@
-# `enum-redeclaration-unions` — C90, den-hoag-gen-types-read-surface-nqhoa. Two modules declare
+# `enum-redeclaration-unions` — C90. Two modules declare
 # `weave` as a gen `enum "weave"` over different value sets. gen-merge reads both constructions back
 # through gen-types' certifying `payloadOf` and merges them to the enum of their ordered union, which
 # is nixpkgs' own `enum` functor `binOp`: `weave = "sateen"` reads `sateen`, and a value outside both

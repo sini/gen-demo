@@ -1,4 +1,4 @@
-# `quotient-representative` — C89, den-hoag-q8pwl. A quotient carrier converges on a class
+# `quotient-representative` — C89. A quotient carrier converges on a class
 # representative, not a fixed point of its step, and gen-scope's evaluator says so (ADR-0020
 # never-silence, ADR-0008 §3). `loom`'s `weave` ascends under key-set inclusion — a quotient, whose
 # raw values keep churning inside the class — and `getRepresentative` answers it tagged

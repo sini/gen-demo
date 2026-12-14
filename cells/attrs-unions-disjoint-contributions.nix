@@ -1,4 +1,4 @@
-# `attrs-unions-disjoint-contributions` — C23, den-hoag-241d7. Two modules contributing disjoint
+# `attrs-unions-disjoint-contributions` — C23. Two modules contributing disjoint
 # keys to one `attrs` option both survive. The empty value alone does not buy this — a type can
 # state an empty and still state no fold — so this is the container strategy's second half and not a
 # restatement of the cell above.

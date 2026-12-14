@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 88 -- a module function whose result is not a module is refused BY NAME, catchably, at
-#    gen-merge's module reader (den-hoag-w1k40; ADR-0025 item 1; nixpkgs `unifyModuleSyntax` parity) ──
+#    gen-merge's module reader (ADR-0025 item 1, nixpkgs `unifyModuleSyntax` parity) ──
 # A module function applied to the module arguments must return the module itself. One returning a
 # function (here, itself) used to abort inside gen-merge (`expected a set but found a function`, which
 # `tryEval` cannot contain), where nixpkgs refuses it catchably (`does not look like a module`). The

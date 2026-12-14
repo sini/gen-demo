@@ -1,4 +1,4 @@
-# `merge-strategy-serves-what-it-warns` — C160, den-hoag-34i06. Under gen-bind's `system-wins`, nixpkgs'
+# `merge-strategy-serves-what-it-warns` — C160. Under gen-bind's `system-wins`, nixpkgs'
 # own `lib.evalModules` serves the module the value the hosted module system supplies for the bound
 # name (here from `_module.args`), and the merge validator's warning says the binding was dropped.
 # gen-bind served the binding while warning that it had dropped it. `bind-wins` over the same

@@ -1,4 +1,4 @@
-# `freeform-check-override-accepted` — C82, den-hoag-foreign-leaf-check-unenforced-v4h7k. A nixpkgs
+# `freeform-check-override-accepted` — C82. A nixpkgs
 # type given `// { check = _: false; }` and used as a tree's `freeformType` folds the undeclared plane
 # by its raw `merge`, as nixpkgs' `lib.evalModules` does (`freeformType.merge prefix defs`, no check):
 # `picks = 1` reads `{ picks = 1; }` under the v2 `attrsOf int` and the non-v2 `attrs`, where gen-merge

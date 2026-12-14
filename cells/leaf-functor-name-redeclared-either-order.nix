@@ -1,4 +1,4 @@
-# `leaf-functor-name-redeclared-either-order` — den-hoag-46zga. One option is declared by a nixpkgs
+# `leaf-functor-name-redeclared-either-order` — One option is declared by a nixpkgs
 # leaf and by its gen-merge twin, which publishes another functor name or payload: gen-types'
 # `string` is nixpkgs' `str`, and gen `path` is nixpkgs' `pathWith { absolute = true; }`. nixpkgs
 # keys a redeclaration on the functor name and asserts the two payloads agree on null-ness, so the

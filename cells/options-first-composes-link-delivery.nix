@@ -1,4 +1,4 @@
-# `options-first-composes-link-delivery` — C91, den-hoag-7gp66 P2 L6. The same law as
+# `options-first-composes-link-delivery` — C91. The same law as
 # `options-first-composes`, at gen-link and gen-delivery. `federate` is gen-link's `link` with its
 # `edges` option stated once, then applied to C11's mill and loom sources in both orders, the
 # subject, last: each binds `loom/braid`, where the same door under `{ }` refuses the unwired hole.

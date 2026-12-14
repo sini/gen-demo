@@ -1,4 +1,4 @@
-# `an-empty-key-below-a-union-reads-the-record-as-written` — den-hoag-vy14u. nixpkgs' `fixupOptionType`
+# `an-empty-key-below-a-union-reads-the-record-as-written` — nixpkgs' `fixupOptionType`
 # rebuilds a declared option's record only where the option's type states a module set, which a union (`either`,
 # `oneOf`) or a nulled copy does not, so below one the record written there is the one read: a discharged key of a
 # lazy container reads that record's own `emptyValue`, its `//` honoured. Each row is read on gen-merge and on

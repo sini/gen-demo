@@ -1,4 +1,4 @@
-# ── A REFINED SUBMODULE OPTION WHOSE MODULE SET READS ITS OWN REGISTRY COMPOSES (den-hoag-60hql) ──
+# ── A REFINED SUBMODULE OPTION WHOSE MODULE SET READS ITS OWN REGISTRY COMPOSES ──
 # The dqw5z knot (`passantLoops`) with the submodule under gen-schema's `refined`: each ruche declares
 # one `pleat-<name>` option per ruche, defaulting to that ruche's `gather`. `refined` builds its record
 # as a `//` copy of the submodule's and re-enters gen-merge's `mkOptionType`; the copy keeps

@@ -5,7 +5,7 @@
 # reaches. The aspects are declared in the corpus's own grammar as first-order guards reading their
 # coordinates (den-hoag-lwbb1 stage 2b: a context closure crosses the gen-rules door). Two entity kinds, `loom` (a scope's
 # own) and `shuttle` (a descendant's), and one argument, `tension`, supplied by a gen-scope
-# `argumentBinding` (K1). The entity graph's containment (den-hoag-8g2rn) is `loft` ⊃ `jacquard` ⊃
+# `argumentBinding` (K1). The entity graph's containment is `loft` ⊃ `jacquard` ⊃
 # `fly`, `boat`, `rapier` and `loft` ⊃ `dobby`: `tension` is declared once, in `loft`'s record's
 # `bindings`, and inherited down it; `dobby` re-declares it in its own record, which SHADOWS the
 # inherited binding for `dobby` (K-c, amended: a new binding id). So `warpA` and `warpB` (on
@@ -27,7 +27,7 @@
 #       none;
 #   B-2 the inherited binding is one id at both scopes that inherit it, and the shadowing one another,
 #       so `temper` is one instance across `warpA` and `warpB` and another at `warpC`;
-#   I-9 (den-hoag-ehkse) a guard declared at a path is identified by origin + declared path (identity
+#   I-9 a guard declared at a path is identified by origin + declared path (identity
 #       design §1), so `fringe`, `tassel`, `warpBeam.knot` and `clothBeam.knot`, one condition and one
 #       non-class body apart from their `nixos` payloads, are four instances, each delivering its own
 #       payload: siblings, one leaf name under two parents, and across a loom node and a shuttle node

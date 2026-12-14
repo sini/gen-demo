@@ -10,7 +10,7 @@
 # `bobbinRead`'s merge judges its element, so `bobbinRead port` alone refuses 70000, and the pair refuses it
 # while serving `{ a = 80; }`: the drop under a nested role is seen (den-hoag-wsnn0 v1, which holds each
 # declaration's own fold where a join renames an operand). The re-pin to the alone oracle is an
-# orchestrator default, reversible (den-hoag-wsnn0, 2026-10-13); before it, the merge-blind pair was refused
+# orchestrator default, reversible (2026-10-13); before it, the merge-blind pair was refused
 # whole, 80 included.
 {
   asserts,

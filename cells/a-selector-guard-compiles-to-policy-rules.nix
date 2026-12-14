@@ -1,4 +1,4 @@
-# `a-selector-guard-compiles-to-policy-rules` — den-hoag-mr6xf. C5's piping guard is a selector:
+# `a-selector-guard-compiles-to-policy-rules` — C5's piping guard is a selector:
 # `and [ nap:pewter (not scotched:pewter) ]` compiles to C5's own `pos`/`neg`, the atoms named by
 # the caller's `atomOf`. A disjunctive guard needs one declaration per disjunct, which gen-program
 # asks for and does not write; the adapter writes them, and the solved head is `included` exactly

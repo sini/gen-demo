@@ -1,4 +1,4 @@
-# `redeclared-many-modules` — C188, den-hoag-f010k. One option `weave` is declared, typed, in eight
+# `redeclared-many-modules` — C188. One option `weave` is declared, typed, in eight
 # modules with distinct files: it reads its value, and its shadow provenance `overridden` names
 # `decl-0` … `decl-6` in authored order. Two of them both stating `description` are refused, as
 # nixpkgs refuses two declarations both stating `default`, `example`, `description` or `apply`. An option `weft` whose declared type is a `_module.args`

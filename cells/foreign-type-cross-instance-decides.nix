@@ -1,4 +1,4 @@
-# `foreign-type-cross-instance-decides` — C75, den-hoag-6xj95. Two nixpkgs lib instances (`lib.extend`,
+# `foreign-type-cross-instance-decides` — C75. Two nixpkgs lib instances (`lib.extend`,
 # or two nixpkgs inputs) build distinct records whose `functor.type` points back into their own lib,
 # so a record `==` across them recursed until the evaluator aborted, uncatchably, whenever `functor`
 # was interned before the first differing attribute. `typeEq` now compares each record's closures

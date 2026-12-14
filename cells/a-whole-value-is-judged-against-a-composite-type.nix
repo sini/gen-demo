@@ -1,4 +1,4 @@
-# `a-whole-value-is-judged-against-a-composite-type` — den-hoag-2wo5a. gen-merge's `verifyValue` judges a whole
+# `a-whole-value-is-judged-against-a-composite-type` — gen-merge's `verifyValue` judges a whole
 # value against a composite option type in one call, `null` where gen's fold serves it and otherwise a string
 # naming the failing position: `attrsOf (listOf (submodule { gusset : int }))` takes a `thimble` whose entries
 # all state an int `gusset`, and refuses one whose second entry states a string there, naming `thimble`, the

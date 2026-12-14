@@ -1,4 +1,4 @@
-# `scc-lowlink-late-entry` — C50, den-hoag-c48r1. gen-graph's `lowlink` arm (Tarjan's DFS, iterated)
+# `scc-lowlink-late-entry` — C50. gen-graph's `lowlink` arm (Tarjan's DFS, iterated)
 # partitions a graph whose depth-first walk from `awl` ENTERS the component {spool, twill} at its
 # larger member, `twill`. The component is tagged by its smallest member, `spool`, not by the DFS
 # root; the arm agrees with `fbNode` on the whole record; and `cyclicEdgesWhere`, which binds

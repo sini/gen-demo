@@ -1,4 +1,4 @@
-# `evaluation-hands-its-modules-their-own-type` — den-hoag-d2o0g. A loom's module reads `moduleType`,
+# `evaluation-hands-its-modules-their-own-type` — A loom's module reads `moduleType`,
 # the evaluation's own type nixpkgs' `internalModule` passes every module, and holds it behind a
 # function, so a deep force of the held type meets no copy of itself. Read for its argument names, a
 # deep force, its name, its empty value's `warp`, the same three type hops down, and, inside a

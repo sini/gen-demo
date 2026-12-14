@@ -1,11 +1,11 @@
 # shellcheck shell=bash
 # ── row 134 -- two instances of one kind declaration sharing a key are compared, BY NAME
-#    (den-hoag-kind-generator-collision-d4gnx; ADR-0034, ADR-0022) ──
+#    (ADR-0034, ADR-0022) ──
 # A kind that composes a parent is a module keyed by its mark. One generator called twice builds two
 # constructions with one mark, and imported side by side gen-merge's key dedup kept the first and
 # dropped the second without a word: which one survived depended on import order. The kind now
 # publishes its comparison beside the key (`__keyEq`), the one its ancestor map makes, so the pair is
-# refused by name. A parent enters a parented kind's plane by its mark (den-hoag-a7c9r U2), so the
+# refused by name. A parent enters a parented kind's plane by its mark, so the
 # sealed components the refusal names are the option's default and the parent. The unplanted arm
 # imports ONE construction twice and asserts a STDOUT VALUE, so a door that refused every repeated key
 # cannot pass it; the two arms differ by the second call alone.

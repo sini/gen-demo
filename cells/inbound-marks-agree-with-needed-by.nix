@@ -1,4 +1,4 @@
-# `inbound-marks-agree-with-needed-by` — C88, den-hoag-nq9p. `viewRelation`'s inbound arm and
+# `inbound-marks-agree-with-needed-by` — C88. `viewRelation`'s inbound arm and
 # `neededBy` are two inverse reads of one bounded relation, so a boundary mark withholds the same
 # authored edge in both.
 # The graph is C11's federation: its `imports` edges become the L letter of a gen-view carrier

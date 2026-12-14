@@ -43,7 +43,7 @@ let
           type = types.str;
           description = "An arbitrary attribute on the second kind, carrying content of its own.";
         };
-        # ── C36 (den-hoag-mx07b) — a refined option under gen-aspects' `mkType` arm ──
+        # ── C36 — a refined option under gen-aspects' `mkType` arm ──
         # `bobbin` is built through the aspect schema's `mkType`, so its `refinements` are derived
         # from the option plane the kind publishes; the registry then refuses an inadmissible
         # value by name (`refusals` row 32). The default keeps every existing instance unedited.
@@ -54,7 +54,7 @@ let
         };
       };
 
-      # ── C26 (den-hoag-0pk67, ADR-0016 ruling 7 / ADR-0033) — A REAL `inherits` PAIR ──
+      # ── C26 (ADR-0016 ruling 7 / ADR-0033) — A REAL `inherits` PAIR ──
       # `notch`/`dart` is the corpus's own exercise of the relocated capability, not a fixture
       # built beside it: `dart` declares no `grade` option itself, `grade` travels from `notch` by
       # NAME through this same staged pass, and `darts.chambray` below never sets it. The value
@@ -76,7 +76,7 @@ let
       };
     }
 
-    # ── C37 (den-hoag-refined-inherits-base-mint-oqrvg) — ONE refined option, TWO declarations ──
+    # ── C37 — ONE refined option, TWO declarations ──
     # A second module declares `bobbin.picks` again with the same let-bound refined type. The merge
     # relation reconciles the pair and the refinement SURVIVES; `flake.nix` reads its message back.
     # Two DIFFERENT refinements of one base refuse instead (`refusals` row 30).
@@ -272,8 +272,8 @@ in
     # a `declares` edge whose `to` is no node of this graph, and gen-assemble's
     # `requireDeclaredMembership` refused the whole contribution by name.
     #
-    # ★ THE FOURTH ELEMENT IS A BARE STRING (den-hoag-zxgan), and it names the SAME target as the
-    # first — a bare string is always a REFERENCE (den-hoag-2zjg1), the identical by-key edge shape
+    # ★ THE FOURTH ELEMENT IS A BARE STRING, and it names the SAME target as the
+    # first — a bare string is always a REFERENCE, the identical by-key edge shape
     # as a by-value one, so this is deliberately a DUPLICATE `declares` edge rather than a distinct
     # one: `cells/aspect-bartack-barestring-edge.nix` asserts the two forms produce the SAME edge,
     # which a distinct target could not show.
@@ -284,7 +284,7 @@ in
       "hemline/placket" # a BARE STRING — the same by-key edge as the first, den-hoag-zxgan
     ];
 
-    # ── C113 — A NODE RECEIVES WHAT ITS ASPECTS INCLUDE (den-hoag-5q36i) ──
+    # ── C113 — A NODE RECEIVES WHAT ITS ASPECTS INCLUDE ──
     # `interfacing` carries no `nixos` here; it includes `selvage`, which does. Its second definition
     # is `interfacing.nix`, a `{ config, ... }:` function in its own file: the split shape, whose
     # function part delivers too. No host lists either aspect; C113's own projection reads them.

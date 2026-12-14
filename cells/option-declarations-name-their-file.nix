@@ -1,4 +1,4 @@
-# `option-declarations-name-their-file` — den-hoag-5q139, den-hoag-fhggb. A loom declared in `heddle.nix` states a
+# `option-declarations-name-their-file` — A loom declared in `heddle.nix` states a
 # `bolt` option once, of a `submodule` whose module has no `_file`, and a `tally` option whose type's merge returns
 # the files of its definitions, with a default beside an `mkOptionDefault` from `beam.nix`. The `bolt` sub-option's
 # `declarations`, read through the served type, and the `tally` value must equal the same construction over nixpkgs'

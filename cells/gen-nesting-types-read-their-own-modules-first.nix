@@ -1,4 +1,4 @@
-# `gen-nesting-types-read-their-own-modules-first` — den-hoag-yjmwc. A loom declared in `heddle.nix` states a `frame`
+# `gen-nesting-types-read-their-own-modules-first` — A loom declared in `heddle.nix` states a `frame`
 # option of a gen-merge `submodule` and a `bolts` option of a gen-merge `attrsOf` of it, whose own module states
 # `threads = [ "warp" ]` and imports a module stating `threads = [ "selvage" ]`; `loom.nix` and `shed.nix` each define
 # `threads` too. nixpkgs locates the type's own module one level below the definitions and reads it first:

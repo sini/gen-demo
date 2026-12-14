@@ -1,4 +1,4 @@
-# `nta-child-answers-its-nta-name` — den-hoag-f77c8 U1a. gen-scope's query `containedAs` answers an
+# `nta-child-answers-its-nta-name` — gen-scope's query `containedAs` answers an
 # `nta` child the name of the NTA that produced it, read from the host's product by membership: a
 # `skein` host declares two NTAs, `ply` and `braid`, and each child answers its own family's name,
 # while its record carries no published `containedAs` field. The unlabelled root answers null.

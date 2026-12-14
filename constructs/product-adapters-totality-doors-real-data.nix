@@ -2,7 +2,7 @@
 # (den-hoag-4kh.53.52 G2/G3), not a mock: C12's own `seamSpace`/`seamCell` supply
 # `coordsFor`'s real return value, so `adapters.product.mkContext` is exercised against
 # real gen-product data for the first time anywhere in the swept ecosystem. The armed
-# variant swaps in a deliberately under-applied `coordsFor` (mode C, den-hoag-g8lo) over
+# variant swaps in a deliberately under-applied `coordsFor` (mode C) over
 # the SAME real space, to exhibit the totality door this landing added to
 # `lib/adapters/product.nix` in the same expression as the working arm.
 {

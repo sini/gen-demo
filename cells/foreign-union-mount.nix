@@ -1,4 +1,4 @@
-# `foreign-union-mount` — C123, den-hoag-f8mgj arm Q. nixpkgs' own `lib.evalModules` mounts gen's
+# `foreign-union-mount` — C123. nixpkgs' own `lib.evalModules` mounts gen's
 # `either spool str`, where `spool` is a nested module tree (another `evalModuleTree` call's
 # `.type`). The tree's `check` answers its module-value domain, so the foreign eval folds the tree
 # and reads `sateen` through it and `selvedge` as the string, which are nixpkgs' values for the same

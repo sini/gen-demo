@@ -1,4 +1,4 @@
-# `untyped-option-merges-by-the-default` — C193, den-hoag-yu8sa. An option declared with no `type`
+# `untyped-option-merges-by-the-default` — C193. An option declared with no `type`
 # merges as nixpkgs merges it, by `types.unspecified`, the constructor default: `reed`, defined `"warp"`
 # in two files, reads `"warpwarp"`, as nixpkgs' `lib.evalModules` reads it, where gen-merge used to
 # serve `"warp"` without a word; `{ warp = 1; }` beside `{ weft = 2; }` reads their union, where the

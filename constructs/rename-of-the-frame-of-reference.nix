@@ -1,4 +1,4 @@
-# ── C94 — a rename of the frame of reference (den-hoag-41du, Landin 1966 §4) ──
+# ── C94 — a rename of the frame of reference (Landin 1966 §4) ──
 #
 # A key's category is what the key IS (ADR-0027 Ruling 2), so the identifier `nixos` is only a name
 # for "a key of category `class`". A bijective rename ρ that keeps every category must then commute

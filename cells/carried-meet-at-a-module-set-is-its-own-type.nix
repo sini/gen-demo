@@ -1,4 +1,4 @@
-# `carried-meet-at-a-module-set-is-its-own-type` — den-hoag-k4f4g. A submodule option declared once wrapped by a nixpkgs
+# `carried-meet-at-a-module-set-is-its-own-type` — A submodule option declared once wrapped by a nixpkgs
 # `addCheck` and once bare is met at the module set: the declared type is the submodule restricted by the wrapper's check
 # (carried at the module-set join). Owing another declaration's check, that record is a gen-merge construction, minted
 # over its join and the records whose checks it carries (ADR-0034, regime by constructor), so it is the same type as

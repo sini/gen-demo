@@ -1,4 +1,4 @@
-# ── A NIXPKGS SUBMODULE OPTION WHOSE MODULE SET READS ITS OWN REGISTRY COMPOSES (den-hoag-gi421) ──
+# ── A NIXPKGS SUBMODULE OPTION WHOSE MODULE SET READS ITS OWN REGISTRY COMPOSES ──
 # The twin of `submodule-option-reading-its-own-registry-composes` with the kind option typed by
 # nixpkgs' own `types.submodule`: each tassel declares one `loop-<name>` option per tassel,
 # defaulting to that tassel's `braid`. The completion stamp's `refs` asks each option type whether

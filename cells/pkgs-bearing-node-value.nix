@@ -1,4 +1,4 @@
-# `pkgs-bearing-node-value` — C72, den-hoag-tssb2. A node value that carries the package set
+# `pkgs-bearing-node-value` — C72. A node value that carries the package set
 # flows through the memo plane and evaluates. `genMemo`'s hash walk forces every position of a value
 # and nixpkgs holds lazy throws no cold read reaches (its first attribute in name order is one), so
 # the walk used to throw where a cold read of the same node succeeded. A walk that throws now hashes

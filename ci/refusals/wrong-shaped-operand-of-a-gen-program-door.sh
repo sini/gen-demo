@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 148 -- a wrong-shaped operand of a gen-program door is refused BY NAME, stating the operand and
-#    the form expected (den-hoag-l3cwb; C184) ──
+#    the form expected (C184) ──
 # `ruleEdges` reads its model only where a labelled declaration reaches it, `adjudicate` reads the atom
 # lists of its solved record, and both aborted with the evaluator's own text (or answered silently).
 # The unplanted arm answers over well-formed operands and asserts a STDOUT VALUE.

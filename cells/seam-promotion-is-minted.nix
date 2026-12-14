@@ -1,4 +1,4 @@
-# `seam-promotion-is-minted` — C5, den-hoag-2quxu. C5's promoted seam head is a node the ONE mint
+# `seam-promotion-is-minted` — C5. C5's promoted seam head is a node the ONE mint
 # made, never one keyed by hand: its identity is `hashIdentity` over the relata's MINTED identities,
 # read off C3's own mint of those relata (ADR-0016 rulings 4 and 5). The control is the same hash
 # over the relata's IDENTIFIERS, the constructed identity the promotion exists to refuse; it must

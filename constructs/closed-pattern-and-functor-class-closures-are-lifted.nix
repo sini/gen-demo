@@ -1,4 +1,4 @@
-# ── closed-pattern-and-functor-class-closures-are-lifted (den-hoag-iy9qh, den-hoag-ktnnu). Under the
+# ── closed-pattern-and-functor-class-closures-are-lifted. Under the
 # mounted cnf of `module-function-aspect-serves-its-closure`, four class-key closures over `bobbin` that
 # gen-rules' loader once aborted on: a closed pattern (`{ bobbin }:`), a closed pattern naming a module
 # argument (`{ bobbin, pkgs }:`), and a functor in the `setFunctionArgs` form and in the bare

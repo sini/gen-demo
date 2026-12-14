@@ -1,4 +1,4 @@
-# `declaration-read-syntax` — C40, den-hoag-4kw63. gen-merge refuses a module's syntax on each
+# `declaration-read-syntax` — C40. gen-merge refuses a module's syntax on each
 # door's first read, which for `declaredOptions` is the declaration stratum. C35's typo module, read
 # for its declarations only, is refused by name, where the read used to answer `[ "spool" ]` and
 # drop `weft` without a word. The spelled-right twin reads `[ "_module" "spool" "weft" ]` beside it,

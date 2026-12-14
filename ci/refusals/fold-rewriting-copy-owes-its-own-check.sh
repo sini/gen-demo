@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row fold-rewriting-copy-owes-its-own-check -- a `//` copy of a gen container that takes another
-#    container's fold is refused BY NAME by its own check (den-hoag-u5jwx; ADR-0025 item 1) ──
+#    container's fold is refused BY NAME by its own check (ADR-0025 item 1) ──
 # `attrsOf sub // { inherit (listOf sub) split mergeDefs merge; }` keeps `attrsOf`'s check over `listOf`'s
 # fold. The fold carries the witness of the record it was completed with, so the copy's own check is owed,
 # and a list definition is refused naming the copy's type, as nixpkgs' twin refuses it. The unplanted arm is

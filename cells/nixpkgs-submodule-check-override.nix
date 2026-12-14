@@ -5,10 +5,10 @@
 # and a value it rejects is refused by name. nixpkgs serves the first and silently serves the second;
 # gen-merge used to refuse both. Each refusal stands beside its passing twin, so a fold refusing
 # everything cannot pass, and neither can one serving everything.
-# Through `mkOptionType` too, and for nixpkgs' `addCheck` as for the override (den-hoag-aux3h): the door
+# Through `mkOptionType` too, and for nixpkgs' `addCheck` as for the override: the door
 # completes the record with a gen relation, and its check still rides on every rebuild of its module set,
 # redeclared beside the plain submodule, beside the plain one through the same door, or twice.
-# And as a member of gen's `either` and `oneOf` at every one of those positions (den-hoag-78k2m): a
+# And as a member of gen's `either` and `oneOf` at every one of those positions: a
 # union's members merge pairwise, and each member's join is met as a declaration's is. And as the
 # `freeformType` of two modules, a plane no declaration list's fixup runs on. And nixpkgs' `addCheck` with
 # its module set nulled, through `mkOptionType` beside the plain submodule in either order and as a

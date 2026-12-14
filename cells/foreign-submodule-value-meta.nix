@@ -1,4 +1,4 @@
-# `foreign-submodule-value-meta` — den-hoag-xroc7. An option declared with nixpkgs' `attrsOf (submodule …)`
+# `foreign-submodule-value-meta` — An option declared with nixpkgs' `attrsOf (submodule …)`
 # answers nixpkgs' v2-merge metadata on gen-merge's evaluated record, each element's `configuration` the
 # value gen-merge's own fold returned: `lib.modules.mapAttrsOfSubmodule` over it reads each element's config
 # and option priority as it does over nixpkgs' own `lib.evalModules`, where gen-merge refused the read by

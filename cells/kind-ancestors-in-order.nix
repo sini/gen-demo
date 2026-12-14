@@ -1,4 +1,4 @@
-# `kind-ancestors-in-order` — den-hoag-w523e. gen-schema's `ancestorsForKind` over one tree's chain
+# `kind-ancestors-in-order` — gen-schema's `ancestorsForKind` over one tree's chain
 # and diamond: `selvage` reads `[ hem seam ]` (nearest first, root last), `seam` reads `[ ]`, and
 # `gusset` reads `[ pleat tuck fold ]` (`fold` once, after both kinds inheriting it; `pleat` before
 # `tuck` as `gusset` composes them). Every element is the `__kindAncestors` value at its mark

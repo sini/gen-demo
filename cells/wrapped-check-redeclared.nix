@@ -1,7 +1,7 @@
-# `wrapped-check-redeclared` — C117, den-hoag-lsmnv. An option declared twice with one wrapped value,
+# `wrapped-check-redeclared` — C117. An option declared twice with one wrapped value,
 # nixpkgs `addCheck` over gen-merge's `int`, keeps the added check: it refuses `5` and reads `2`, where
 # gen-merge used to merge to bare `int` and serve `5`. Declared beside plain `int`, in either order,
-# the merge is MET (den-hoag-l1j4q, owner-ruled 2026-10-06): it reads `2` and refuses `5`, which the
+# the merge is MET (owner-ruled 2026-10-06): it reads `2` and refuses `5`, which the
 # added check rejects; that refusal is `refusals` row 129's. The `2`s are the passing twins, so a fold
 # refusing every redeclaration cannot pass.
 {

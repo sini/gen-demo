@@ -16,7 +16,7 @@
 # destroy reuse; the unplanted arm is what catches that, and its exact stdout is this row's thimble's
 # unmoved stamp. It is not C17's `pewter` stamp: this row's `thimble` declares the corpus's option
 # set without the corpus's `description`s, and gen-schema's kind mark carries each such attribute's
-# path (den-hoag-egei0), so the two kinds mint apart. The control arm is the laziness witness: an
+# path, so the two kinds mint apart. The control arm is the laziness witness: an
 # edit that only declares an option nothing defines (`never`) is admitted warm without forcing it,
 # the stamp unmoved.
 #

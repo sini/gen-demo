@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row refined-given-a-bare-predicate -- gen-schema's `refined` given a refinement that is not a
-#    `{ check; message; }` record refuses BY NAME at formation (den-hoag-ub19x; ADR-0025 item 1) ──
+#    `{ check; message; }` record refuses BY NAME at formation (ADR-0025 item 1) ──
 # A refinement is a predicate paired with the blame it reports. A bare predicate has no message to
 # report, so `refined int positive` used to form and abort uncatchably ("expected a set but found a
 # function") the first time a value met it. It now refuses where it is written, naming the fix. The

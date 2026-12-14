@@ -1,4 +1,4 @@
-# `a-rewrapped-partial-output-reads-the-module-arguments` — den-hoag-fully-bound-functor-call-args-vsu8s.
+# `a-rewrapped-partial-output-reads-the-module-arguments` —
 # gen-bind's partial output over a `{ host, user, ... }:` module, with `user` bound, is wrapped again
 # with `host` bound. The module still reads the module system's own arguments (`config`, `lib`,
 # `options`, a caller's `specialArgs`) under nixpkgs' `lib.evalModules`, as the unwrapped module does

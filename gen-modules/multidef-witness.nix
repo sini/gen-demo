@@ -9,7 +9,7 @@
 # `{ _type = "merge"; contents = [...]; }` marker leaked into `config.aspects.stitch.binding`
 # verbatim instead.
 #
-# `trim` — witness 2 (Arm B, den-hoag-sezf §2 O12): the same freeform key, this time carrying TWO
+# `trim` — witness 2 (Arm B): the same freeform key, this time carrying TWO
 # guard-record definitions (`genAspects.guard`/`pred.eq` over the `thimble` kind — the base export
 # `whenEq` sugars over,
 # see `gen-aspects/lib/guard.nix`). Pre-fix this aborted `flatten` uncatchably; post-fix the two defs

@@ -1,4 +1,4 @@
-# `foreign-addcheck-leaf-does-not-unify` — C58, den-hoag-0x4hh. nixpkgs' `addCheck` keeps its base's
+# `foreign-addcheck-leaf-does-not-unify` — C58. nixpkgs' `addCheck` keeps its base's
 # `name`, `nestedTypes` and `functor`, so a leaf registry alone minted `addCheck str p` as `str` and
 # the hub's `typeEq` answered `true` for two types that accept different values. A foreign record is
 # compared, never minted by name (ADR-0034). Live controls: the fixture's two checks disagree on "a",

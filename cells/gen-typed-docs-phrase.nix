@@ -1,4 +1,4 @@
-# `gen-typed-docs-phrase` — C139, den-hoag-type-description-parity-5k1l1. nixpkgs' own
+# `gen-typed-docs-phrase` — C139. nixpkgs' own
 # `lib.evalModules` mounts options typed by GEN-MERGE's types (`int`, `attrsOf submodule`,
 # `listOf (either int str)`, `nullOr enum`, a freeform submodule) and renders their docs through
 # make-options-doc's filter (`visible && !internal`). Each rendered entry is nixpkgs' for the same

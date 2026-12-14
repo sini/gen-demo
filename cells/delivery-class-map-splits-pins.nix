@@ -1,4 +1,4 @@
-# `delivery-class-map-splits-pins` — C118, den-hoag-htfv3. One authored class, `couching`, realizes
+# `delivery-class-map-splits-pins` — C118. One authored class, `couching`, realizes
 # on two pins out of one projection: `godet` and `jabot` reach `couching-batiste`, stamped `batiste`,
 # and each reads only the other and itself as peers; `ruffle` reaches `couching-organza`, stamped
 # `organza`, and reads only itself. No `couching` set is realized. Without the map every node's

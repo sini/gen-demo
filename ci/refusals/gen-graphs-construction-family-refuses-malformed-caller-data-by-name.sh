@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 100 -- gen-graph's construction family refuses malformed caller data BY NAME, catchably
-#    (den-hoag-ndte; ADR-0025 item 1) ──
+#    (ADR-0025 item 1) ──
 # A graph constructor reads caller data, and a read that met the wrong shape aborted past `tryEval`
 # with interpreter text (`expected a string but found an integer`, `attribute 'id' missing`). The
 # refusal now names the door, the field and the element's position. The unplanted arms build the

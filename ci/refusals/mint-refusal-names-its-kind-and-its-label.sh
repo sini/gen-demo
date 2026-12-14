@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── row 97 -- a mint refusal names its KIND and its LABEL (gen-identity, den-hoag-xvww) ──
+# ── row 97 -- a mint refusal names its KIND and its LABEL (gen-identity) ──
 # A lambda in an identity position was refused by type alone: "a lambda in an identity position",
 # with nothing saying which kind was being minted or which label held it, so a caller minting over
 # several relata could not tell which was at fault. The refusal now ends `; kind "<kind>", label

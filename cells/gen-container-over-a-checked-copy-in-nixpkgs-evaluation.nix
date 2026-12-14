@@ -1,4 +1,4 @@
-# `a-gen-container-over-a-checked-copy-is-enforced-in-nixpkgs-evaluation` — den-hoag-umpfd. Three copies of a
+# `a-gen-container-over-a-checked-copy-is-enforced-in-nixpkgs-evaluation` — Three copies of a
 # submodule with a check laid on (gen's with its check's functor replaced, nixpkgs' `addCheck` over gen's, and
 # nixpkgs' `addCheck` over nixpkgs' own submodule), each below gen `attrsOf`, `nullOr` and `listOf`, declared one to four
 # times in nixpkgs' `lib.evalModules`. `{ a = 1; }` and `{ a = 3; }` are served as written and `{ a = 2; }` is refused

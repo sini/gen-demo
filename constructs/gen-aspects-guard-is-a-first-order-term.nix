@@ -1,4 +1,4 @@
-# ── C141 — a gen-aspects guard is a first-order term (den-hoag-lwbb1 unit 2) ──
+# ── C141 — a gen-aspects guard is a first-order term ──
 #
 # A guard is a condition term and a body term of gen-algebra's ONE algebra, checked where it meets its
 # cnf and keyed by the mint over the two. Three declarations:

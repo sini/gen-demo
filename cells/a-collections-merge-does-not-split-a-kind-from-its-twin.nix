@@ -1,4 +1,4 @@
-# `a-collections-merge-does-not-split-a-kind-from-its-twin` — den-hoag-t7pc7. One kind declaration literal
+# `a-collections-merge-does-not-split-a-kind-from-its-twin` — One kind declaration literal
 # under two schemas that differ only in a kept collection's `merge`, which the kind does not define, mints one
 # mark, so its key must not split it either: nixpkgs' `lib.evalModules` keeps one of the pair exactly as it keeps
 # one of the twin (the same literal under one schema, constructed twice), in both module orders, and gen's engine

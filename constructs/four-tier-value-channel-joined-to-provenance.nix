@@ -1,4 +1,4 @@
-# ── C114 — ADR-0029's four-tier value channel, end to end (den-hoag-zakjg U4) ──
+# ── C114 — ADR-0029's four-tier value channel, end to end ──
 #
 # Contributor-local resolution, then structure. Each contributor is its OWN `evalModuleTree` of
 # `x : str, default = "RD"`, its modules each carrying a `_file` naming it, so a winner's file names

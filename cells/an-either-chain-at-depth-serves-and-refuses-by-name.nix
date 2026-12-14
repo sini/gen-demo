@@ -1,4 +1,4 @@
-# `an-either-chain-at-depth` — an-either-chain-at-depth-serves-and-refuses-by-name, den-hoag-t93en. `oneOf` over 64
+# `an-either-chain-at-depth` — an-either-chain-at-depth-serves-and-refuses-by-name. `oneOf` over 64
 # members folds to the left, so it is the union chain L(63), L(n) = either L(n − 1) int, where every member choice asks
 # the nested union's head judgement and every refusal descends through it to the leaves. The chain serves 5, and
 # refuses "s" and the conflicting definitions 5, 5, 6 catchably (the by-name text is `ci/refusals/`'s row). A chain

@@ -1,4 +1,4 @@
-# `movement-schedule-separator-names` — C49, den-hoag-qf55g. gen-view keys a cell by the JSON of its
+# `movement-schedule-separator-names` — C49. gen-view keys a cell by the JSON of its
 # names, so a `consumer` writing `<grosgrain/hem, selvage>` and a `producer` reading `<grosgrain,
 # hem/selvage>` are different cells and the schedule orders `["consumer","producer"]`, where the `/`
 # join rendered one key and refused the schedule. The same schedule with `-` is the control, ordered

@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 118 -- gen-view `transform.scan`'s step is checked as BINARY at every contribution
-#    (gen-view khmwt 9760c9b, den-hoag-khmwt) ──
+#    (gen-view khmwt 9760c9b) ──
 # `scan`'s step is `accumulator -> contribution -> accumulator`; applied to the accumulator alone
 # it must still return a FUNCTION, since the contribution is applied to that result next. A unary
 # step returns a non-function there, and the second application used to abort uncatchably

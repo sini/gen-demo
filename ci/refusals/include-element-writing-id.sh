@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── an include element writing `id` is refused BY NAME, catchably, at every door (den-hoag-l2yba; ADR-0034; ADR-0025 item 1) ──
+# ── an include element writing `id` is refused BY NAME, catchably, at every door (ADR-0034, ADR-0025 item 1) ──
 # An include element is keyed by where it is declared, never by an `id` it writes. The vocabulary is opened
 # here (`closedKeys = false`, gen-aspects' default): under the corpus's closed vocabulary the closed-key gate
 # refuses an undeclared `id` already, for a different reason. Four doors are planted: a named and an unnamed

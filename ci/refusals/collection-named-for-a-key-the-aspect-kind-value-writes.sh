@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── collection-named-for-a-key-the-aspect-kind-value-writes -- an `mkAspectSchema` collection named
-#    `__defsModule`, the key gen-aspects writes onto the aspect kind value, BY NAME (den-hoag-erq8j) ──
+#    `__defsModule`, the key gen-aspects writes onto the aspect kind value, BY NAME ──
 # gen-aspects' `mkType` builds the kind value as `{ __functor; kind; } // collections // { __defsModule; }`,
 # so a collection named `__defsModule` was REPLACED by the native module. ★ WHAT THE PLANTED ARM DID
 # BEFORE THE REFUSAL, measured at gen-aspects b7760e8: it exited 0 (`SERVED`), and the collection's

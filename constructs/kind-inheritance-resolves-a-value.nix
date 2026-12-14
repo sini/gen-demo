@@ -1,5 +1,5 @@
 # ── C26 — THE CORPUS'S OWN `inherits` PAIR RESOLVES A VALUE NEITHER SIDE DECLARES TWICE ──
-# (den-hoag-0pk67, §2.7c step 5; ADR-0016 ruling 7, ADR-0033). `gen-modules/corpus.nix` now
+# (§2.7c step 5, ADR-0016 ruling 7, ADR-0033). `gen-modules/corpus.nix` now
 # carries a real inheriting pair, `dart inherits notch`, and this cell reads it off the
 # corpus's own composed VALUES — `genValues` IS that corpus's `config`, not a fixture.
 # `genValues.darts.chambray` sets only `bevel`; `grade` is declared on `notch` alone and
@@ -13,7 +13,7 @@
 # at all, so the same accessor is UNCATCHABLE — `attribute 'grade' missing` — which is the
 # sharper failure this cell must show.
 #
-# THE `mkType` BRANCH (den-hoag-fwoa8): the same pair through a schema option whose `mkType`
+# THE `mkType` BRANCH: the same pair through a schema option whose `mkType`
 # result is a bare module functor publishing no collections. `evalSchema` reads `inherits` off
 # the kind value, so the entry type writes it there on both branches; the pair composes the
 # same `grade`, and the twin without `inherits` still lacks it.
@@ -64,7 +64,7 @@ let
   c26BareMkTypeGrade = (c26Instance (c26BareMkTypeNotchDart true)).grade or null;
   c26BareMkTypeInherits = (c26BareMkTypeNotchDart true).dart.inherits or null;
   c26BareMkTypeNoInheritHasGrade = (c26Instance (c26BareMkTypeNotchDart false)) ? grade;
-  # THE CALLER'S `defs` SHAPE (den-hoag-4d2zs): one caller `mkType` publishing the per-def import
+  # THE CALLER'S `defs` SHAPE: one caller `mkType` publishing the per-def import
   # count of its `defs`, read off `dart` staged through `evalSchema` and on a plain tree. The twin
   # without `inherits` gets no nested def, so its shape is the discriminator.
   c26ShapeOption = c26Schema.mkSchemaOption {

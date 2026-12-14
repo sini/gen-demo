@@ -1,4 +1,4 @@
-# `lazy-container-node` — C93, den-hoag-9d80v. A container of nested trees under `lazyAttrsOf`
+# `lazy-container-node` — C93. A container of nested trees under `lazyAttrsOf`
 # (S1 class (a)) answers as nixpkgs does: its position is a container node, whose own key walk reads
 # only that position's definitions, so `o.foo.a` is keyed and evaluated without reading `o.bar`,
 # whose definition throws. It reads the value through the fold, never a node's `result` by

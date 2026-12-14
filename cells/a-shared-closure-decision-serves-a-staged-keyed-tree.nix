@@ -1,4 +1,4 @@
-# `a-shared-closure-decision-serves-a-staged-keyed-tree` — den-hoag-staged-stratum-inner-eval-nhjxu. The declaration
+# `a-shared-closure-decision-serves-a-staged-keyed-tree` — The declaration
 # guard's walk of a module tree publishes its closure decision where every keyed level dropped nothing but a same-path
 # repeat; the value stratum and the staged passes of the same environment re-apply along it, each deciding the dropped
 # occurrence against its own holder. The tree here takes that path at the top (keyed modules, a path module twice, a

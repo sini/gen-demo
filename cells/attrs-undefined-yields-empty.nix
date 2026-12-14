@@ -1,4 +1,4 @@
-# `attrs-undefined-yields-empty` — C23, den-hoag-241d7. An `attrs` option with no definition
+# `attrs-undefined-yields-empty` — C23. An `attrs` option with no definition
 # anywhere and no `default` resolves to `{ }`. Reads the VALUE and never a `tryEval` bit: a repair
 # that yields `null`, or a nested shape, still "succeeds", and only an equality catches it.
 #

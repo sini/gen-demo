@@ -1,4 +1,4 @@
-# `merge-strategy-serves-a-fully-applied-module` — C161, den-hoag-34i06. A module whose every formal is
+# `merge-strategy-serves-a-fully-applied-module` — C161. A module whose every formal is
 # bound is still a function of the module system's call args once gen-bind wraps it, so under
 # `system-wins` nixpkgs' own `lib.evalModules` serves it the `spool` value the hosted module system
 # supplies through `_module.args`, and the merge validator warns that the binding was dropped, as on

@@ -1,4 +1,4 @@
-# `nesting-def-reading` — C39, den-hoag-za4hp. gen-merge's two nesting types read a definition the
+# `nesting-def-reading` — C39. gen-merge's two nesting types read a definition the
 # way their nixpkgs references do. The tree type `(evalModuleTree …).type` reads every def as a
 # module, so a function def yields `spool = "sateen"`, where it used to abort uncatchably;
 # `types.submodule` reads an attrset def as config, so an option it declares as `key` takes

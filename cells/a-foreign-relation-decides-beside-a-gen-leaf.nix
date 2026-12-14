@@ -1,4 +1,4 @@
-# `a-foreign-relation-decides-beside-a-gen-leaf` — den-hoag-q5nmu. A nixpkgs `int` alias whose own
+# `a-foreign-relation-decides-beside-a-gen-leaf` — A nixpkgs `int` alias whose own
 # `typeMerge` answers `int`, declared after gen's `int` for one option, used to be refused: the earlier
 # gen leaf's relation does not know the alias by name, and its refusal ended the fold step, where
 # nixpkgs asks only the later declaration and serves. The later declaration now decides, as nixpkgs

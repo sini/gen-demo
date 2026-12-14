@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 155 -- an edge label no letter can walk is refused at the lift, BY NAME
-#    (gen-scope f3f5532, den-hoag-25dd7; premise P14) ──
+#    (gen-scope f3f5532, premise P14) ──
 # `$` marks the end of a path and `_` is the any-label wildcard, so no alphabet may list either as a
 # letter. The lift used to carry an edge labelled `$` under `decls.__edges`, where no resolution
 # walks it; it now refuses the label naming why. The unplanted arm lifts the same edge as `peer` and

@@ -1,4 +1,4 @@
-# `mkoptiontype-key-reads-a-sibling` — C196, den-hoag-11c5o. A check-only `mkOptionType` decides a
+# `mkoptiontype-key-reads-a-sibling` — C196. A check-only `mkOptionType` decides a
 # shared attrset key where that key is read, so one key's definitions may read a sibling of the same
 # option: `heddle.a = config.heddle.b` in two files and `heddle.b = 1` in a third reads
 # `{ a = 1; b = 1; }`, as nixpkgs' `lib.evalModules` reads it, where deciding every key before

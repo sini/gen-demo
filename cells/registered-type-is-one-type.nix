@@ -1,4 +1,4 @@
-# `registered-type-is-one-type` — C165, den-hoag-6orb8 U1. A type declared over a REGISTERED predicate
+# `registered-type-is-one-type` — C165. A type declared over a REGISTERED predicate
 # (gen-algebra's encoder, a `basting` registry and its `stitch` constructor) is one type wherever it is
 # built twice, and the registered term keys nothing:
 #   1. the term carries no exact identity, so no key site keys on it, and a rule built from it has no

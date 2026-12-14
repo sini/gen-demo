@@ -6,7 +6,7 @@
 # and is lowered to a door node like the same text written outside the function (`hemControl`,
 # `seamControl`). No union module is written: gen-rules' loader ships it. `seamCoordinateOnly` writes its
 # class closure over the coordinate alone (`{ bobbin, ... }`); its lift is a class value the door admits
-# whatever formals remain (den-hoag-d13lv), so it is delivered at a context with `bobbin`, as its control
+# whatever formals remain, so it is delivered at a context with `bobbin`, as its control
 # is.
 {
   genRules,

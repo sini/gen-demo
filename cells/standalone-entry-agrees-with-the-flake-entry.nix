@@ -1,4 +1,4 @@
-# `standalone-entry-agrees-with-the-flake-entry` — den-hoag-idhzc. The hub's standalone entry,
+# `standalone-entry-agrees-with-the-flake-entry` — The hub's standalone entry,
 # `import gen { }`, is what with-inputs and npins users take, and it builds its roster from the hub's
 # own `flake.lock`, one value per lock node, not through the flake output. This cell builds the roster
 # that way from the corpus's own `inputs.gen` and asks it the identity mint's question that

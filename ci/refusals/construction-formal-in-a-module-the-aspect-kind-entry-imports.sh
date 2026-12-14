@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── row 132 -- a construction formal in a module the aspect kind entry IMPORTS, BY NAME (den-hoag-8x97u) ──
+# ── row 132 -- a construction formal in a module the aspect kind entry IMPORTS, BY NAME ──
 # Row 130's door reads the kind entry's own top level. Split the same write into an imported module,
 # `config.schema.aspect.imports = [ { keySemantics = …; } ]`, and it used to land on every aspect as a
 # nested aspect: gen-merge's collector read the imported module's top-level key as instance config.

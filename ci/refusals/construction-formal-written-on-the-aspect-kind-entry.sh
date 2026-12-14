@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── row 130 -- a construction formal written on the aspect kind entry, BY NAME (den-hoag-q17cc) ──
+# ── row 130 -- a construction formal written on the aspect kind entry, BY NAME ──
 # `config.schema.aspect.keySemantics = …` reads like widening the class vocabulary. It used to land on
 # every aspect as a nested aspect while the schema's own keySemantics stayed what `mkAspectSchema` was
 # given, and under the corpus's closed keys the only text an author met pointed back at keySemantics.

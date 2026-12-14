@@ -1,4 +1,4 @@
-# `verify-copy-inside-a-nixpkgs-container` — den-hoag-dyww5. A `//` copy that replaces a `spool`
+# `verify-copy-inside-a-nixpkgs-container` — A `//` copy that replaces a `spool`
 # enum's `verify` keeps the enum's `check`, and nixpkgs' `listOf` folds its element by `check` alone,
 # so declared alone under it the value the copy's `verify` rejects was served, where bare and under
 # gen-merge's own `listOf` it is refused. gen-merge now folds the container so the copy's `verify` is

@@ -1,4 +1,4 @@
-# ── C162 — a nullable hem (den-hoag-azdne). One option of gen-merge's `nullOr int` and one of
+# ── C162 — a nullable hem. One option of gen-merge's `nullOr int` and one of
 # nixpkgs' own `nullOr int`, each read over a list of definitions as its engine's `tryEval` record.
 { genMerge, lib }:
 let

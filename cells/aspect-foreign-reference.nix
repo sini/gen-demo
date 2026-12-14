@@ -63,7 +63,7 @@
     ]
     # O6b — and it is NOT an edge. `includesOf` carries only the references this library
     # COULD check, and nothing else; the foreign one did not merely fail to resolve, it
-    # is not in this relation at all. It carries the local one TWICE (den-hoag-zxgan): the
+    # is not in this relation at all. It carries the local one TWICE: the
     # by-value first position and the bare-string fourth both resolve to `hemline/placket`,
     # and `includesOf` is built by a plain `map` with no dedup — a genuine duplicate, not
     # a defect (`cells/aspect-bartack-barestring-edge.nix` is the cell for that claim).

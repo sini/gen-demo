@@ -1,4 +1,4 @@
-# `aspect-body-key-closed` — C111, den-hoag-661s2. The corpus declares its aspect-body vocabulary
+# `aspect-body-key-closed` — C111. The corpus declares its aspect-body vocabulary
 # closed (`aspect-cnf.nix`: `closedKeys`, with the four intended undeclared keys in `freeformKeys`),
 # so a key at an aspect body's first level that names no class, channel or facet and is not listed
 # is refused catchably, where it used to become a nested aspect: a misspelt `nixos` on `stitch`

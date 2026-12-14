@@ -1,4 +1,4 @@
-# ── a module function in a plain definition beside a closure (gen-rules + gen-aspects; den-hoag-3849t).
+# ── a module function in a plain definition beside a closure (gen-rules + gen-aspects).
 # Under C197's mounted cnf, two modules define `sleeve`: one writes the closure `tuck`, which gen-rules
 # lowers into a door node, so `sleeve` is a guard carrier; the other is a PLAIN definition holding a
 # module function in `includes` and another at the nested key `cuff`. gen-aspects types the plain

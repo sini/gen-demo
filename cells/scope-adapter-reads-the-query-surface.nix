@@ -1,4 +1,4 @@
-# `scope-adapter-reads-the-query-surface` — den-hoag-5lgmi. A `selvage` host `lace` selects one
+# `scope-adapter-reads-the-query-surface` — A `selvage` host `lace` selects one
 # `hem` child, spawns two `picot` children written `tatting` before `ruche`, and carries one `nta`
 # `fold`. gen-select's scope context, built over gen-scope's `childrenIds`, answers `children` as
 # gen-scope does: all four, in production order, and `has` reaches the spawned and the `nta` child.

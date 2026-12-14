@@ -1,4 +1,4 @@
-# `import-door-over-a-registry-knot` — den-hoag-6foy1. A bobbin's `weave` is a submodule whose module set
+# `import-door-over-a-registry-knot` — A bobbin's `weave` is a submodule whose module set
 # declares one option per bobbin, named by each bobbin's own `name`: it reads back into the registry
 # being built. Placed through `mkOptionType`, once and twice, the door's question (is this record a `//`
 # copy of its completion?) is asked of each field the door reads, never of the fields the module set

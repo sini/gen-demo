@@ -1,4 +1,4 @@
-# `internal-tree-reports-its-orphan` — C30, den-hoag-1ksl. An option typed with gen-merge's own
+# `internal-tree-reports-its-orphan` — C30. An option typed with gen-merge's own
 # nesting seam (another `evalModuleTree` call's `.type`, not `t.submodule`), both levels at `check =
 # false`, receives a key its inner tree does not declare. The outer `.undeclared` names it at its
 # full path and `.config` is exactly the declared part; before, the def vanished at exit 0. The same

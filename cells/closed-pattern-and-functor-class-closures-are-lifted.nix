@@ -1,4 +1,4 @@
-# `closed-pattern-and-functor-class-closures-are-lifted` — den-hoag-iy9qh, den-hoag-ktnnu. Four class-key
+# `closed-pattern-and-functor-class-closures-are-lifted` — Four class-key
 # closures over `bobbin` (two closed patterns, two functor forms) each lift to a node guarded by
 # `all [ has bobbin ]` and deliver their marker at `bobbin = "spool"`, beside the open lambda control.
 # Before, gen-rules' loader aborted on each, past `tryEval`: a closed pattern was handed the module

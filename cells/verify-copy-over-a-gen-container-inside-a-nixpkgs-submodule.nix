@@ -1,4 +1,4 @@
-# `verify-copy-over-a-gen-container-inside-a-nixpkgs-submodule` — den-hoag-89s7p. A `//` copy that replaces the
+# `verify-copy-over-a-gen-container-inside-a-nixpkgs-submodule` — A `//` copy that replaces the
 # `verify` of a gen `listOf spool` keeps the container's own fold, which never reads the replaced `verify`, so a
 # nixpkgs `submodule` evaluating it as an option served the list the copy rejects, at any depth, under a nixpkgs
 # `attrsOf`, or as the element of a nixpkgs `listOf` or a tag of a nixpkgs `attrTag` declared inside it. gen-merge

@@ -1,4 +1,4 @@
-# `a-guard-carrier-carried-by-value` — guard-carrier-carried-by-value-serves, den-hoag-dmdou. `coat`
+# `a-guard-carrier-carried-by-value` — guard-carrier-carried-by-value-serves. `coat`
 # includes the guard carrier `pocket` by value: both closures are registered, and `coat` serves what
 # `pocket` serves where it stands. Red if a carrier value reaches the guard-record arm again: `coat`
 # aborts uncatchably, `attribute 'condition' missing`. A carrier's term identity is the one mint

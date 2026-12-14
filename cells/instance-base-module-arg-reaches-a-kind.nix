@@ -1,4 +1,4 @@
-# `instance-base-module-arg-reaches-a-kind` — C29, den-hoag-jyiji. A kind's modules receive a base
+# `instance-base-module-arg-reaches-a-kind` — C29. A kind's modules receive a base
 # module argument the CALLER supplied (`denful/den#687`). A module that forces an argument while
 # DECLARING an option cannot be served from `_module.args`: reading that forces the config fixpoint
 # the module is part of, and the abort is an infinite recursion naming neither the module nor the

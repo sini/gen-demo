@@ -1,4 +1,4 @@
-# `named-inline-content-is-one-node` — aspect-named-content-nodes, den-hoag-qxip5. `bias`, included by
+# `named-inline-content-is-one-node` — aspect-named-content-nodes. `bias`, included by
 # `hem` and by `facing`, is one node both sites name, and `frock`, reaching both, receives it once;
 # the factory `tape` gives two classes at one `name` position, each its own content; `bias-inl` is one
 # node under `bias`. Ids are asserted by their structure (the `name` position is a store path, which

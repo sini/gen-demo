@@ -1,4 +1,4 @@
-# `copy-through-define-type-keeps-its-row` — den-hoag-5kzqp. A `//` copy of a completed gen type handed to
+# `copy-through-define-type-keeps-its-row` — A `//` copy of a completed gen type handed to
 # `defineType` was re-completed from its gen datum alone, so it lost the row its completion was built under
 # (a gen `enum` published its caller's name with no payload) and every reader took it for a record of its
 # own: beside a widening gen `enum` the union's own member was refused, and beside nixpkgs' `enum` every

@@ -1,4 +1,4 @@
-# `deferred-door-node-reads-its-scope` — C174, den-hoag-ohvjc. A closure aspect's vertex carries its
+# `deferred-door-node-reads-its-scope` — C174. A closure aspect's vertex carries its
 # instantiation scope, and a door node its firing left deferred, fired later per bobbin with that
 # scope, reads its closure there and never re-applies the outer: through a door whose every closure
 # throws, the scoped firings return their values. At depth 2 the closure is the middle one's, which

@@ -1,4 +1,4 @@
-# `option-default-seeds-the-fold` — den-hoag-12e7r. An option's declared `default` that survives the
+# `option-default-seeds-the-fold` — An option's declared `default` that survives the
 # priority filter beside a priority-1500 definition (`mkOptionDefault`, `mkOverride 1500`) is the FIRST
 # definition the fold sees, as in nixpkgs' `evalOptionValue`, so an order-sensitive merge serves the
 # default first: `listOf` gives `[ "base" "late" "early" ]` on both engines where gen-merge served the

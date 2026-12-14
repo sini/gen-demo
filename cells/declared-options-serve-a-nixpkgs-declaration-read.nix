@@ -1,4 +1,4 @@
-# `declared-options-serve-a-nixpkgs-declaration-read` — den-hoag-qqywn. gen-merge's `declaredOptions` publishes
+# `declared-options-serve-a-nixpkgs-declaration-read` — gen-merge's `declaredOptions` publishes
 # the evaluation's own declarations, so a nixpkgs-grammar declaration that reads `options` (a renamed
 # option), a module argument (`with utils;`) or `config` (its presence) reads there as nixpkgs' `.options`
 # reads it, where the door used to refuse it, and an untyped declaration (`_module.specialArgs` included)

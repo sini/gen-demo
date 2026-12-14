@@ -1,4 +1,4 @@
-# `monotone-separation` — C19, den-hoag-0hwn. `discreteCtx` clears a context's declared
+# `monotone-separation` — C19. `discreteCtx` clears a context's declared
 # `ctx.inFlight` accessors at gen-select's seven non-monotone positions (Datafun's discrete/monotone
 # split, applied at evaluation time since gen has no type-level ∆/Γ to clear instead). A two-node
 # fixture over `adapters.registry.mkContext` exercises the writable cycle at both seeds: `not`,
@@ -8,7 +8,7 @@
 # refusal is actionable) is not asserted here; it is a pairing on `ci/refusals.sh` instead, since
 # `tryEval` exposes only `success`, never the thrown text.
 #
-# C19 — THE DISCRETE/MONOTONE SEPARATION (den-hoag-0hwn). `sel.not` (and six
+# C19 — THE DISCRETE/MONOTONE SEPARATION. `sel.not` (and six
 # more positions — `attrs`, `when`, `entity`, `kind`, `coord`, `parentMatches`) is
 # ANTITONE in `ctx`: growing the graph under construction can flip such a
 # selector's answer, and nothing in gen refused a negative edge in a cycle being
@@ -24,7 +24,7 @@
 # accessor is put to, not the tag carrying it. A9 (the refusal is actionable) is
 # NOT asserted here — `tryEval` exposes only `{success, value}`, never the thrown
 # text — and is instead a new pairing on `ci/refusals.sh` /
-# `ci/tests/refusals-pairing.nix` (den-hoag-9mo), alongside its existing pairings.
+# `ci/tests/refusals-pairing.nix`, alongside its existing pairings.
 {
   asserts,
   c19Ctx,

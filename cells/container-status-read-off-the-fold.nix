@@ -1,4 +1,4 @@
-# `container-status-read-off-the-fold` — den-hoag-ywitz, ADR-0039 parity-defect rule. A gen `nullOr` copied to
+# `container-status-read-off-the-fold` — ADR-0039 parity-defect rule. A gen `nullOr` copied to
 # take `attrsOf`'s fold (`split`, `mergeDefs`, `merge`) keeps `nullOr`'s name and takes `attrsOf`'s fold. The key
 # walk and the fold read the record's container status off one datum, its fold's, so they agree on the copy:
 # below nixpkgs' `either`, `{ j = { a = 1; }; }` is served at nixpkgs' twin's value, where the walk used to read

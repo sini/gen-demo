@@ -1,4 +1,4 @@
-# `warm-walk-reads-where-a-module-set-sits` — C108, den-hoag-drxbc. `getSubModules` says which module
+# `warm-walk-reads-where-a-module-set-sits` — C108. `getSubModules` says which module
 # set a type is built from, never where its instances sit. The warm identity walk reads the
 # placement off the `loc` the declaration a nixpkgs record hands back is stamped with, so a `spool`
 # identity under a stock `coercedTo` over `listOf`, or under a `listOf`/`attrsOf` whose `nestedTypes`

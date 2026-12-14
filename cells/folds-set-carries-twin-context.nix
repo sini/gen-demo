@@ -1,4 +1,4 @@
-# `folds-set-carries-twin-context` — den-hoag-izo7a. `folds.set` keeps the first occurrence of each
+# `folds-set-carries-twin-context` — `folds.set` keeps the first occurrence of each
 # `==` class in pinned order, `[ "b" "a" "b" "c" "a" ]` to `[ "b" "a" "c" ]`, and the kept string
 # carries BOTH twins' store contexts: two strings equal under `==` (both "x"), each built from its
 # own `toFile` path, collapse to one string holding 2 paths.

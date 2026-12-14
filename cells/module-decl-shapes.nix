@@ -1,4 +1,4 @@
-# `module-decl-shapes` — C148, den-hoag-module-decl-shapes-parity-wv300. An `options._module` typed
+# `module-decl-shapes` — C148. An `options._module` typed
 # `submodule` takes every `_module.<x>` the engine does not own and still serves `_module.args`, and
 # an `apply` on `args` declared inside it maps the merged set; an `apply` on a nested child's
 # `_module.args` maps the set holding its position's `name`, so the `name` its modules read is the

@@ -1,4 +1,4 @@
-# `kind-collection-reads-an-instance-beside-a-same-named-kind` — den-hoag-same-name-self-read-residue-d65ta. `host`'s
+# `kind-collection-reads-an-instance-beside-a-same-named-kind` — `host`'s
 # collection `excludes` reads an instance of `host` itself, and `host`'s registry also reaches another tree's kind
 # named `host` (a different declaration). Kinds meet only at one declaration node, so the two never meet, no mark is
 # read at the import, and the instance reads its own address. Before, the two same-named kinds met by name, the

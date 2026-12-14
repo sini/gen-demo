@@ -1,4 +1,4 @@
-# `path-module-own-key` — C180, den-hoag-mw1bg, den-hoag-3y4hb. A module imported by path is identified
+# `path-module-own-key` — C180. A module imported by path is identified
 # by the `key` its own content sets, else by its path, and a module's `_file` given as a path value is a
 # string (nixpkgs' `unifyModuleSyntax`: `key = toString m.key or key`, `_file = toString m._file or
 # file`). Two path modules sharing an in-file key are one module, so a list option reads the first

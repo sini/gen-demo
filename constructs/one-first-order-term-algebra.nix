@@ -1,4 +1,4 @@
-# ── C137 — one first-order term algebra (den-hoag-lwbb1; ADR-0008 :150, ADR-0013 row 2, ADR-0034). A
+# ── C137 — one first-order term algebra (ADR-0008 :150, ADR-0013 row 2, ADR-0034). A
 # clause is a condition term and a body term. The body may read a coordinate only if a POSITIVE atom
 # of the condition covers it (Apt-Blair-Walker's covering axiom), checked at declaration over the
 # body's DERIVED reads; under a declared coordinate set an absent coordinate makes its atom FALSE

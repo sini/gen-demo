@@ -1,4 +1,4 @@
-# `options-first-composes-merge` — C91, den-hoag-7gp66 P2 L3. The same law as
+# `options-first-composes-merge` — C91. The same law as
 # `options-first-composes`, at gen-merge. `evalUnder` is `evalModuleTree` with its `specialArgs`
 # stated once, then mapped over three module lists: each reads the one `loom`, where the same door
 # under `{ }` leaves the option at its default. `twilled` is `deriveType` with its description stated

@@ -1,4 +1,4 @@
-# `an-evalschema-mixed-depth-diamond-composes-once` — den-hoag-evalschema-mixed-depth-twin-s2xz6.
+# `an-evalschema-mixed-depth-diamond-composes-once` —
 # Under `evalSchema`, `cloth` inherits `selvage` directly and through `warp`, which is one level
 # shallower (a mixed-depth diamond). Every kind is one node of the module graph (ADR-0012), so the
 # tree builds each kind once and every child composes that construction: `selvage` contributes once

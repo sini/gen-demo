@@ -1,4 +1,4 @@
-# `admission-wide-optional-bounded` — C4, den-hoag-6bh04. A movement's admission is a
+# `admission-wide-optional-bounded` — C4. A movement's admission is a
 # user-authored path expression, and gen-scope's `wellFormed` parses it at construction.
 # `tacks?` 166 times is 996 characters, inside the parser's 1,000-character cap: one sequence of
 # 166 nullable elements. A derivative step over such a sequence re-walked every suffix, so walking

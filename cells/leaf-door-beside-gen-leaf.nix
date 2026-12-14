@@ -1,4 +1,4 @@
-# `leaf-door-beside-gen-leaf` — a-nixpkgs-leaf-through-a-door-beside-gen-leaf-serves, den-hoag-io5ox.
+# `leaf-door-beside-gen-leaf` — a-nixpkgs-leaf-through-a-door-beside-gen-leaf-serves.
 # A nixpkgs leaf returned by either `mkOptionType` door states the relation it crossed with (`retainedRelation`), and
 # a redeclaration beside gen's own leaf joins it as the record's raw form is joined, through gen's embedding of
 # nixpkgs' `str`, `enum` and `number`. Before, the leaf relation read the door's return as a gen leaf of another name

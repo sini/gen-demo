@@ -1,4 +1,4 @@
-# `foreign-tree-mount` — C128, den-hoag-foreign-mount-parity-knhyg. nixpkgs' own `lib.evalModules`
+# `foreign-tree-mount` — C128. nixpkgs' own `lib.evalModules`
 # mounts a BARE gen module tree (`spool`, another `evalModuleTree` call's `.type`) as an option type,
 # and under a nixpkgs `attrsOf`, and renders the docs of both. Each value and each doc entry is
 # nixpkgs' for the same construction over its own `(lib.evalModules …).type`. gen-merge used to

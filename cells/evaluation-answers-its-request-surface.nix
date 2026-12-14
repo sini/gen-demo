@@ -1,4 +1,4 @@
-# `evaluation-answers-its-request-surface` — den-hoag-l23bt, den-hoag-d2o0g. A loom evaluated with
+# `evaluation-answers-its-request-surface` — A loom evaluated with
 # `class = "nixos"` and a `shuttle` specialArg reads the `_class` its modules are applied to, and the
 # result's `class`, `_type` and `graph`; it is extended once by its own `extendModules` at a stated
 # prefix, with the `shuttle` carried rather than restated, and the extension reads its `_class`, its

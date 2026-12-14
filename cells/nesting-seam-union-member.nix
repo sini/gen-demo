@@ -1,4 +1,4 @@
-# `nesting-seam-union-member` — C73, den-hoag-moduletree-union-member-refused-f8mgj. The tree type
+# `nesting-seam-union-member` — C73. The tree type
 # `(evalModuleTree …).type` is a union member in gen-merge's own eval: `either spoolTree str` takes a
 # function def as the tree, `spool = "sateen"`, and a string def as the string, `"selvedge"`, as
 # nixpkgs' `either` over its own `(evalModules …).type` does. Both were refused, the union reading

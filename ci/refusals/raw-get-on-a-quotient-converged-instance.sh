@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 103 -- a raw `get` on a quotient-converged instance is refused BY NAME, catchably
-#    (den-hoag-q8pwl; C89) ──
+#    (C89) ──
 # A quotient carrier converges on a class representative, so gen-scope serves it only through the
 # named demand `getRepresentative`, tagged; the raw `get` refuses by name before evaluating. The
 # unplanted arm reads the same instance through `getRepresentative` and asserts a STDOUT VALUE, so an

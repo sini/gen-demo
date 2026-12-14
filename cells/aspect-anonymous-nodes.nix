@@ -1,4 +1,4 @@
-# `anonymous-declarations-are-nodes` — aspect-anonymous-nodes, den-hoag-8hlo3. Inline content is a
+# `anonymous-declarations-are-nodes` — aspect-anonymous-nodes. Inline content is a
 # node keyed by its declaration: `yoke`'s literal, the literal nested in it, and the let-bound `shared`
 # at `yoke` and at `cuff` (two nodes); `welt`'s edited copy of `placard`'s literal, re-declared at
 # `welt`; and `gore`'s applied-body literal once per instance. `elementIds` names each at its slot;

@@ -1,4 +1,4 @@
-# `warm-quotient-representative` — den-hoag-fja3w. A clean quotient attribute is served warm as the
+# `warm-quotient-representative` — A clean quotient attribute is served warm as the
 # cold fold serves it (ADR-0008 item 2), tagged (ADR-0020 never-silence, ADR-0008 §3). `loom`'s
 # `weave` ascends under key-set inclusion, a quotient carrier, and `frame` reads it through
 # `getRepresentative` across a declared edge. The edit is to `spool`, unrelated to both, so

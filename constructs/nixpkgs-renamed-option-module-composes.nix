@@ -1,4 +1,4 @@
-# ── NIXPKGS' RENAMED-OPTION MODULES COMPOSE ON GEN-MERGE (den-hoag-9oc7y) ──────────────────────
+# ── NIXPKGS' RENAMED-OPTION MODULES COMPOSE ON GEN-MERGE ──────────────────────
 # Stock `lib.mkRenamedOptionModule` and `lib.mkAliasOptionModule`, each onto its own option, with one
 # option defined through each alias. `doRename` declares the alias leaf with its target's `type`, so
 # the leaf reads `options` while the declarations are folded; gen-merge's declaration guard resolves

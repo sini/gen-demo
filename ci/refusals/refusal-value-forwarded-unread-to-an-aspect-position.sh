@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 144 -- a refusal value forwarded unread to an aspect position is refused BY NAME, naming its
-#    encoding, its code and the gen-rules door (den-hoag-3sk7j; C175) ──
+#    encoding, its code and the gen-rules door (C175) ──
 # gen-program's `admit 42` returns a refusal record with a flat witness, and `emit` handed a skeleton
 # with no `ctor` one with a nested witness. Placed in an aspect's `includes`, or at a root, each was admitted or refused
 # by the unrelated orphan-leaf rule. The unplanted arm includes an aspect and asserts a STDOUT VALUE,

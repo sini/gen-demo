@@ -1,4 +1,4 @@
-# `gen-door-mounted-as-its-rebuild` — C164, den-hoag-6yfat. A type built through gen-merge's own
+# `gen-door-mounted-as-its-rebuild` — C164. A type built through gen-merge's own
 # `mkOptionType` door whose author stated its fold apart from its rebuild is mounted at the option
 # root as nixpkgs' `fixupOptionType` mounts the same exported record: as its `substSubModules`
 # rebuild over the declaration's module set, whose merge is the one served. `treadle`, whose own

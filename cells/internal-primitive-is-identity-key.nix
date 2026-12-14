@@ -1,4 +1,4 @@
-# `internal-primitive-is-identity-key` — C60, den-hoag-udh9m. Two `brass` grommets differing only
+# `internal-primitive-is-identity-key` — C60. Two `brass` grommets differing only
 # in `lot`, an `internal`, `readOnly` primitive, mint distinct identities, and `lot` is in
 # `_identityKeys`; two differing only in `tally`, declared `identity = false`, mint ONE identity.
 # The pair is the statement: `internal` does not exclude, the declared opt-out does. A gen-schema

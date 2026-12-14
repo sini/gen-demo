@@ -1,4 +1,4 @@
-# `module-arguments-list-their-definitions` — den-hoag-zgpaa. A loom states `_module.args.shuttle` in `beam.nix` and
+# `module-arguments-list-their-definitions` — A loom states `_module.args.shuttle` in `beam.nix` and
 # forces `_module.args.extendModules` in `treadle.nix`; `heddle.nix` declares a gen `submodule` option `bolt` and an
 # `attrsOf submodule` option `reel`, whose module (`warp.nix`) states `_module.args.weft` and reads its own
 # `options._module.args.files`; `pick.nix` defines `bolt._module.args.pick`. The `files` read at the top, in `bolt`,

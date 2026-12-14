@@ -1,4 +1,4 @@
-# `a-collections-seed-does-not-split-a-kind-from-its-twin` — den-hoag-isxgb. One kind declaration literal defining
+# `a-collections-seed-does-not-split-a-kind-from-its-twin` — One kind declaration literal defining
 # a kept collection, under two schemas that differ only in whether that collection declares `default = [ ]`, mints
 # one mark (the kind's value is `[ "x" ]` either way), so its key must not split it either: nixpkgs'
 # `lib.evalModules` keeps one of the pair exactly as it keeps one of the twin (the same literal under one schema,

@@ -1,4 +1,4 @@
-# ── C199 — a closure that returns a module function (gen-rules door; den-hoag-zm0gu). Under C197's
+# ── C199 — a closure that returns a module function (gen-rules door). Under C197's
 # mounted cnf, two load-time closures over `thimble` return a module function. The module system applies
 # it downstream, under arguments the door never holds, so the door checks its result when applied:
 # `plain`'s result holds no closure and is served, and `stitched`'s writes a class closure over `bobbin`,

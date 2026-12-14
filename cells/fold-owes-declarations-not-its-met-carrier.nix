@@ -1,4 +1,4 @@
-# `fold-owes-declarations-not-its-met-carrier` — den-hoag-meet-carrier-join-check-reowed-15va3. An option declared
+# `fold-owes-declarations-not-its-met-carrier` — An option declared
 # `[ int int nTM ]`, where `nTM`'s author `typeMerge` narrows `int` to `ints.positive`: the narrowing is a relation's
 # answer, not a declaration's check, and nixpkgs' next step drops it. Every declared check admits `-1`, and both
 # engines serve it. gen-merge owed the record its step built (the narrowed join) again at the next step, as if it were

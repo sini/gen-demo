@@ -1,4 +1,4 @@
-# `refined-outside-a-kind` — C131, den-hoag-refined-outside-kind-silent-1jlsq. gen-schema's `refined`
+# `refined-outside-a-kind` — C131. gen-schema's `refined`
 # in a plain option, outside any schema kind: `spool`, refined positive, refuses `-1` catchably, alone
 # and as a `listOf` element, where it used to admit both because only a kind's pipeline read the
 # refinement. `4` and `[ 4 ]` are the passing twins, so a type refusing every value cannot pass. The

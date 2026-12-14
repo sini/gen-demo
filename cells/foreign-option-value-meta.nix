@@ -1,4 +1,4 @@
-# `foreign-option-value-meta` — den-hoag-xroc7. An option declared with nixpkgs' own types answers nixpkgs'
+# `foreign-option-value-meta` — An option declared with nixpkgs' own types answers nixpkgs'
 # v2-merge metadata, `valueMeta`, on gen-merge's evaluated record: an `attrsOf str` names its definitions'
 # attributes under `attrs` and carries its type under `_internal`, and a `str`, whose merge states no `v2`,
 # answers `{ }`, each equal to what nixpkgs' own `lib.evalModules` answers for the same modules, where

@@ -1,7 +1,7 @@
 # shellcheck shell=bash
 # ── grammar-l5-renamed-node-kinds -- the declared-coordinate field is `nodeKinds` at the `cnf` doors and
 #    at gen-rules' `mkApply` (den-hoag-7gp66 L5: rows 33 and 20) ──
-# The old field `entityKinds` is no published name (den-hoag-ufv7b): no alias and no retired-key entry.
+# The old field `entityKinds` is no published name: no alias and no retired-key entry.
 # Row 33: a `cnf` door handed it refuses with the door's plain unknown-option text, CATCHABLY (a
 # `tryEval` reads `success = false`), and the refusal does not say "retired" (held by the cross-row
 # control in `ci/refusals.sh`). Row 20: `mkApply` keeps native closed formals, so handed the old field

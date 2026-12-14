@@ -1,4 +1,4 @@
-# `foreign-submodule-redeclared-freeform` — C122, den-hoag-a0c4z. A stock nixpkgs submodule option is
+# `foreign-submodule-redeclared-freeform` — C122. A stock nixpkgs submodule option is
 # redeclared in two modules, its `freeformType` stated in one half and the definition it absorbs in
 # the other (the stock NixOS `systemd.network` shape). nixpkgs' submodule states `nestedTypes` as an
 # output of evaluating the type's own module set with no definitions, and alone the defining half

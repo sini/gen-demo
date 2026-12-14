@@ -1,4 +1,4 @@
-# `a-sixteen-deep-kind-chain-serves-one-host` — den-hoag-f1iza. A 16-deep chain of plain kinds (`ply2` inherits
+# `a-sixteen-deep-kind-chain-serves-one-host` — A 16-deep chain of plain kinds (`ply2` inherits
 # `ply1`, … `ply16` inherits `ply15`, two `str` options each) and one host of the deepest kind: the host serves
 # all 32 options their values in gen's engine, its identity reads, and `ancestorsForKind ply16` is the chain in
 # order, nearest first (`ply15` … `ply1`). Each kind is evaluated over its own declarations and composed with its

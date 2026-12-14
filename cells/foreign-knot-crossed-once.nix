@@ -1,4 +1,4 @@
-# `foreign-knot-crossed-once` — C150, den-hoag-23dqs. A foreign knot closed THROUGH a gen door,
+# `foreign-knot-crossed-once` — C150. A foreign knot closed THROUGH a gen door,
 # `r = mkOptionType (types.either types.int (types.listOf r))`, aborts uncatchably at construction (the
 # argued exception in gen-merge's "Known byte-mode boundaries"). Its way out is to close the knot on
 # the foreign side and carry it through the door once. Through `mkOptionType` that serves nixpkgs'

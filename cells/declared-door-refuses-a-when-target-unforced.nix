@@ -1,4 +1,4 @@
-# `declared-door-refuses-a-when-target-unforced` — den-hoag-f77c8 U1b. gen-select's `declaredOnly` is
+# `declared-door-refuses-a-when-target-unforced` — gen-select's `declaredOnly` is
 # the door for selectors over declared structure: it walks the selector's tree once against a closed
 # allow-list and returns the selector unchanged, or refuses by name. A `when` target and an `attrs`
 # target are refused with a live plant inside, unforced: the plants are `abort`s, which `tryEval`

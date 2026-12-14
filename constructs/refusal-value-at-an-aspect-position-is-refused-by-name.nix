@@ -1,4 +1,4 @@
-# ── C175 — a refusal value at an aspect position is refused by name (gen-aspects; den-hoag-3sk7j).
+# ── C175 — a refusal value at an aspect position is refused by name (gen-aspects).
 # gen-program returns its refusals as values. Two of them, `emit` handed a skeleton with no `ctor`
 # (whose witness is that skeleton, a nested record) and `admit 42` (whose witness is the flat `42`),
 # are forwarded unread into an aspect's `includes`, and the second is also written at a root. Each is

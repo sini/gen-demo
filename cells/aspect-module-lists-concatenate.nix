@@ -1,4 +1,4 @@
-# `aspect-module-lists-concatenate` — C97, den-hoag-a0gc arm (e). Two modules declare the aspect
+# `aspect-module-lists-concatenate` — C97. Two modules declare the aspect
 # container over `aspect-cnf.nix`, one adding `baize` to every aspect through `aspectModules` and
 # `boucle` to every aspect's `meta` through `metaModules`, the other adding `chenille`. The module
 # lists are payload, not identity, so gen-aspects concatenates them as nixpkgs concatenates a

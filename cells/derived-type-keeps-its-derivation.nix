@@ -1,4 +1,4 @@
-# `derived-type-keeps-its-derivation` — C133, den-hoag-5kic. A type derived from a completed one by
+# `derived-type-keeps-its-derivation` — C133. A type derived from a completed one by
 # `//` keeps the base's check and fold and loses everything closed over the base: declared twice it
 # merges to its base, declared beside its base it is absorbed, and it mints as its base. gen-merge's
 # `deriveType` re-completes the derivation instead. Here a `tagged` derivation of `str` merges with
@@ -7,7 +7,7 @@
 # not `typeEq` to its base. Live controls: the base declared twice still merges, and two derivations
 # of different ids refuse, so a `deriveType` refusing everything cannot pass.
 #
-# A derivation closing its own cycle (`tb`, id `bobbin`, den-hoag-djbhc) is described by its base's
+# A derivation closing its own cycle (`tb`, id `bobbin`) is described by its base's
 # phrase within the budget: mounted through nixpkgs' own `lib.evalModules` its docs entry renders the
 # head the same shape without the derivation renders, and a definition its check rejects is a refusal
 # `tryEval` catches, where copying the base's phrase aborted all three. Live control: a definition in

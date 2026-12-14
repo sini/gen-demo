@@ -1,4 +1,4 @@
-# `function-pattern-shape-is-read` — den-hoag-gtwxg. gen-prelude's `patternOf`, reached through the
+# `function-pattern-shape-is-read` — gen-prelude's `patternOf`, reached through the
 # hub's `substrate.prelude` bucket, reads a function's pattern shape: named, set with or without an
 # ellipsis, or primop, functor-aware like `functionArgs`. It tells `{ ... }:` from `x:` and `{ }:`,
 # which `functionArgs` reads alike as `{ }`. Red if the hub's prelude has no `patternOf` or any

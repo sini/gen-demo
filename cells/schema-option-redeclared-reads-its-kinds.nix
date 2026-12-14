@@ -1,4 +1,4 @@
-# `schema-option-redeclared-reads-its-kinds` — C83, den-hoag-px98p. One `mkSchemaOption` value is
+# `schema-option-redeclared-reads-its-kinds` — C83. One `mkSchemaOption` value is
 # declared by two modules, the shape of a framework and a consumer both declaring the registry, and
 # the redeclared option reads its introspection exactly as the option declared once does: its type,
 # `schema`, carries the entry type's construction relation, so one construction declared twice is

@@ -1,4 +1,4 @@
-# `composite-types-are-minted` — C204, den-hoag-6orb8 U2. gen-merge's composites carry an identity
+# `composite-types-are-minted` — C204. gen-merge's composites carry an identity
 # built per component, so a composite is one type wherever it is built:
 #   1. `listOf int` carries a mark, is one type built twice, and is itself after transport through an
 #      `anything` slot;

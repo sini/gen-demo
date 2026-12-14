@@ -1,7 +1,7 @@
-# `foreign-v2-check-override` — C61, den-hoag-v2-check-override-accepted-ku5dt. A nixpkgs v2 type
+# `foreign-v2-check-override` — C61. A nixpkgs v2 type
 # (its `merge` carries `v2`) given an ad-hoc `// { check = …; }` is refused, as nixpkgs refuses it; on
 # a submodule-bearing one, where nixpkgs erases the override without a word, the override is a check,
-# enforced (den-hoag-ukitj): a value it admits reads `sateen` (`nixpkgs-submodule-check-override` holds
+# enforced: a value it admits reads `sateen` (`nixpkgs-submodule-check-override` holds
 # the rejected half). The `addCheck` spelling of the same check reads `sateen`, so a fold refusing
 # everything cannot pass; the messages are `refusals` rows 79/80's.
 {

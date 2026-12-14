@@ -1,4 +1,4 @@
-# `module-fn-beside-closure-serves-both` — C203, den-hoag-cgobz. A module function written beside a
+# `module-fn-beside-closure-serves-both` — C203. A module function written beside a
 # closure at one aspect key: the closure becomes a door node, so the key is a guard carrier, and the
 # module function's closure is registered where the root reaches it. All four closures are registered
 # (two at `pocket`, two at `pocketControl`), and `pocket` serves both, as `pocketControl` does, where the

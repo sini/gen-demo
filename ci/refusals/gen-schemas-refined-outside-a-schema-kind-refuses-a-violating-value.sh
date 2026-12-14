@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 136 -- gen-schema's `refined` outside a schema kind refuses a violating value, BY NAME
-#    (den-hoag-refined-outside-kind-silent-1jlsq; ADR-0025 item 1) ──
+#    (ADR-0025 item 1) ──
 # A refined type's refinements are part of its membership wherever it is used. In a plain option,
 # outside any kind, `refined int positive` used to admit `-1`, because only a kind's pipeline read the
 # refinement. It now refuses in gen-merge's words, naming the option and the refinement's message. The
