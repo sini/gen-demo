@@ -3,7 +3,7 @@
 #    refused by the member's name, catchably (ADR-0025 item 1) ──
 # Two plain trees: `a` in one inherits `b` of the other by value, and `b` inherits `a`. A kind `k` of
 # a third tree inherits `a`. `k` is not on the cycle, so its own walk answers nothing; it composes
-# `a`, whose walk meets `a`'s witness, and refuses under `a`'s name. Previously `k`'s
+# `a`, whose walk meets `a`'s witness, and refuses under `a`'s name. In the failing path, `k`'s
 # completion-stamp read forced `a`'s classification of `b`, which re-entered `a` in flight, and nix
 # and Determinate aborted uncatchably. The unplanted arm gives `b` a fresh parent instead, so `k`
 # composes and asserts a STDOUT VALUE: a reader that refused every cross-tree value cannot pass it.

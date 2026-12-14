@@ -27,7 +27,7 @@ let
       ]
     );
     picks = T.listOf (T.either T.int T.str);
-    # a `oneOf` over four members, the second phrased as a clause, reads nixpkgs'
+    # A `oneOf` over four members, the second phrased as a clause, reads nixpkgs'
     # left fold: the clause stays parenthesised as `either`'s first operand.
     shuttle = T.oneOf [
       T.int

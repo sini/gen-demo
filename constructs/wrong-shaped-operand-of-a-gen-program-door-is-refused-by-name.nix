@@ -1,5 +1,5 @@
 # ── C184 — gen-program's operand doors refuse a wrong-shaped operand by name
-# The shape matters: `ruleEdges` over a model that is not a gen-program result record, `adjudicate`
+# — `ruleEdges` over a model that is not a gen-program result record, `adjudicate`
 # over a solved record whose atom list holds an integer, and `groundInstances` with a malformed
 # option are each refused catchably, where each aborted past `tryEval` or answered silently. The
 # control is the same three calls over well-formed operands.

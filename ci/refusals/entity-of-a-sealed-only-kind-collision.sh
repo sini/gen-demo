@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 89 -- an ENTITY of a sealed-only kind collision, refused by name at `sel.node`'s
-#    `selectorEq` ((β); ADR-0034) ──
+#    `selectorEq` (ADR-0034) ──
 # Row 82's two `selvage` kinds (differing only in a refinement predicate, a caller lambda, so the
 # field is sealed) mint ONE mark, so one `bolt` instance of each, at equal keys, carries ONE stamp.
 # `kindEq` refuses the kinds by name (row 82); `sel.node kind entry` now refuses the entities the

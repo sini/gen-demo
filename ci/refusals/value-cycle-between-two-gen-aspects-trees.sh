@@ -2,7 +2,7 @@
 # ── row 146 -- a value cycle between two gen-aspects trees is refused by name, catchably
 #    (ADR-0025 item 1) ──
 # gen-aspects builds its kinds with a caller `mkType`, whose result reads its `defs`. Two aspect
-# trees whose `aspect` inherits the other's are a value cycle on that arm. Previously the
+# trees whose `aspect` inherits the other's are a value cycle on that arm. In the failing arm the
 # caller's `defs` carried one def per composed parent, so their shape read each parent's
 # classification, each kind's value forced its partner's, and every evaluator aborted uncatchably.
 # The desugared parents now reach the caller as one def, and the cycle is refused under `aspect`'s

@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── a forward route carrying an undeclared key is refused BY NAME, with the route (
+# ── a forward route carrying an undeclared key is refused BY NAME, with the route (see
 #    ADR-0025 item 1) ──
 # A resolved-form route is a closed record: `forward` reads a fixed key set, and any other key, a
 # closure `guard` here, refuses with gen-prelude's shared `unknownOption` text rather than delivering

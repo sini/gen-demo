@@ -1,4 +1,4 @@
-# `kind-mark-regime-tags` — C64 ((c+), ADR-0034). A kind's
+# `kind-mark-regime-tags` — C64 (ADR-0034). A kind's
 # mark is minted over each field's REGIME TAG: a minted field type's digest, anything else the
 # sealed marker. Two `selvage` kinds differing only in a refinement PREDICATE (a caller lambda,
 # sealed; the message, inert content, held equal) mint one mark, and `kindEq` refuses the pair BY NAME rather than calling them one kind;
@@ -12,7 +12,7 @@
 # COMPARED by its declared subject and never minted, so two `selvage` kinds differing only in its
 # bounds share a mark and `kindEq` decides them `false` with no refusal. Before (c+) every pair minted one mark and nothing
 # refused. The refusal's wording is `refusals` row 82. A field typed by two constructions of one
-# check-only `mkOptionType` whose `description` carries a back-edge is refused by name (
+# check-only `mkOptionType` whose `description` carries a back-edge is refused by name (because
 # the sealed type is compared closures-first; before, `==` walked the cyclic records until the
 # evaluator overflowed), and one construction shared by both kinds is one kind.
 {

@@ -1,4 +1,4 @@
-# `aspect-declared-surface` — C86 (delegate). An aspect's option type
+# `aspect-declared-surface` — C86 (delegated sub-options). An aspect's option type
 # answers the nixpkgs sub-option protocol with the options an aspect actually carries, where it used
 # to answer `{ }` exactly as a leaf does. Read two ways. The aspect container over the corpus's own
 # cnf (`aspect-cnf.nix`) declares the corpus cnf's `nixos`/`welt`/`gusset` beside the base keys, and

@@ -7,7 +7,7 @@
 # admits no label. The peer relation is handed as `peersOf`, and the adapter
 # lifts it to an evaluated scope and resolves one `peer` step with the injected
 # `engine`, gen-scope's one calculus, which reads each node's marks (ADR-0026;
-# the node's mark supplies the floor). The REAL `mkHostedTerminal` adapter and the REAL
+# the mark bounds the peer read). The REAL `mkHostedTerminal` adapter and the REAL
 # `genDelivery.realize` (never a hand-written fold) bound the marked node's
 # handed peer set to empty and name the mark on every withheld member, while
 # the unmarked node's handed set stays the whole class.

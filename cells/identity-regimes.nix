@@ -13,7 +13,7 @@
 #      ONE value) is undiscriminable by any builtin and is a declared residue, not a cell: asserting
 #      the merge would be asserting the defect;
 #   3. the SEALED regime compares the value whole: no type record carries a refusing field (the
-#           identity demand is gen-types' `idOf`), so a refusal under `__id` surfaces,
+#      identity demand is gen-types' `idOf`), so a refusal under `__id` surfaces,
 #      catchably, exactly as one under an ordinary key does, beside inert controls that decide both
 #      ways. A self-referential payload aborts the evaluator uncatchably and no cell can hold it;
 #   4. the search runner is RETIRED: gen-algebra publishes no `search`, so no key

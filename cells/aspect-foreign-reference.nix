@@ -39,7 +39,7 @@
 # `interfacing`'s second, function definition (`gen-modules/interfacing.nix`). Clause 3
 # below is a universal over a population of THREE edges across NINE vertices, and a run
 # that did not say so would be reporting a vacuous truth. Every figure here was read off
-# this corpus, not copied — `stitch/trim` is the guard leaf that witnesses inline content
+# this corpus, not copied — `stitch/trim` is the guard leaf the multi-definition witness 2
 # declares, and the totality control below covers it like any other node.
 {
   asserts,
@@ -89,7 +89,7 @@
     # neither clause above can pass by a position having been dropped.
     && builtins.length (builtins.head c16AspectGraph.edgeGraphs).graph.edges == 4
     && builtins.length c16AspectGraph.nodes == 10
-    # the fourth edge is `interfacing`'s to its own inline content, now a node
+    # The fourth edge is `interfacing`'s to its own inline content, now a node
     && builtins.any (
       e: e.from == "interfacing" && builtins.match "interfacing/includes/.*" e.to != null
     ) (builtins.head c16AspectGraph.edgeGraphs).graph.edges

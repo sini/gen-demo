@@ -1,4 +1,4 @@
-# `stepped-container-node` (ADR-0039, the serve half). A gen container of
+# `stepped-container-node` — container-of-trees-below-a-step-under-any-over-approximating-container-serves (ADR-0039, the serve half). A gen container of
 # nested trees BELOW A STEP under an over-approximating container other than `lazyAttrsOf` is a
 # container node, and its own fold reads it wherever gen-merge's key walk minted one, so it serves
 # nixpkgs' value where it was refused by name (S1 class (a)). Two such containers: a consumer's stepped

@@ -6,7 +6,7 @@
 # `tryEval` reads `success = false`), and the refusal does not say "retired" (held by the cross-row
 # control in `ci/refusals.sh`). Row 20: `mkApply` keeps native closed formals, so handed the old field
 # it dies with the evaluator's "called with unexpected argument", which `tryEval` does NOT catch (the
-# remaining obsolete argument spelling). The unplanted arm reads both doors through `nodeKinds` and asserts a STDOUT
+# native closed-formals refusal). The unplanted arm reads both doors through `nodeKinds` and asserts a STDOUT
 # VALUE, so a library that refused everything cannot pass it. Every addressing is bound in the
 # prelude: a `}` inside a `${row/BODY/...}` replacement would end the expansion early.
 row_grammar_l5_renamed_node_kinds='let

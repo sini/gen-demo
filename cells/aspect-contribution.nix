@@ -55,7 +55,7 @@ in
   check = asserts (
     # O1/O2 — the facts are a GRAPH, and they assemble; containment survives.
     #
-    # ★ `stitch/trim` IS A NODE, AND ITS PRESENCE WITNESSES INLINE CONTENT
+    # ★ `stitch/trim` IS A NODE, AND ITS PRESENCE IS THE MULTI-DEFINITION WITNESS 2 READ
     # STRUCTURALLY. `aspects.stitch.trim` is a guard record, and gen-aspects' walk
     # admits a guard leaf as a node. Pre-fix the two cross-module definitions merged
     # to a raw `{ _type = "merge"; contents = …; }` marker, which carries no

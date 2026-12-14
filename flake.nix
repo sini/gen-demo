@@ -189,7 +189,7 @@
               name: file: callWith (corpus // { asserts = asserts name; }) "cells/${name}.nix" (import file)
             ) (nixFilesIn ./cells);
 
-            # a construct is its NAME, and its facts are one file, `index/<name>.nix`
+            # A construct is its NAME, and its facts are one file, `index/<name>.nix`
             # (`{ title; what; }`), checked against the constructs the cells THEMSELVES attribute
             # (each cell file's `construct`), plus the one construct with no check cell (the planted
             # refusals). There is no committed table and no number to choose: two units adding a
@@ -200,7 +200,7 @@
             # A construct and a refusal row are cited by NAME only: no id table maps a number or a
             # former name onto one, so `legacy-ids.nix` existing is a problem here.
             #
-            # the comparing runs at EVAL time rather than in a `runCommand` shell
+            # The comparison runs at EVAL time rather than in a `runCommand` shell
             # script: a script's `exit 1` is invisible to `nix flake check --no-build`. Only the
             # SUCCESS path builds a derivation, to keep the report.
             indexEntries = lib.mapAttrs (_: file: import file) (nixFilesIn ./index);

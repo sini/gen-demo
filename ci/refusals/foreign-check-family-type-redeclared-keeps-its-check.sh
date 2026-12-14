@@ -1,7 +1,7 @@
 # shellcheck shell=bash
 # ── row 72 -- a foreign check-family type redeclared keeps its check ──
 # nixpkgs' `addCheck` keeps its base's functor, so a `port` redeclared as `int` joins to bare `int`
-# and nixpkgs accepts 70000 for a port. gen-merge meets that join with every operand (
+# and nixpkgs accepts 70000 for a port. gen-merge meets that join with every operand (see
 # G11), so `port`'s check still refuses 70000 and 8080 is served; a `port` redeclared from one shared
 # value keeps its own check. The unplanted arms print the value, so a library refusing every
 # redeclaration cannot pass them; the planted arms exit 1, so a library dropping the check cannot.

@@ -50,7 +50,7 @@
 
         # The corpus-specific half of the command surface. gen-harness supplies `ci`, `relock`,
         # `fmt` and `repl`; a consuming module adds what only it needs, which is the pattern the
-        # hub's own `ci/flake.nix` follows. The first three below are the shared instrument's
+        # hub's own `ci/flake.nix` follows. The first three below are the shared instrument's term-2
         # contract — the two lock arms and the one built target — written where a shared instrument
         # can reach them instead of in a justfile nothing schedules. Term 2 names no relock: bumping
         # the hub pin is `relock gen`, the shipped command, and a local declaration of a name mkCi

@@ -1,7 +1,7 @@
 # shellcheck shell=bash
 # ── row 74 -- aspectsRoot's element join drops no check silently: it goes through gen-merge's own
 #    `mergeTypes`, so a join that drops `port`'s check is met with it and the value `port` rejects
-#    is refused BY NAME, catchably (gen-aspects; G11; ADR-0008 one
+#    is refused BY NAME, catchably (gen-aspects; ADR-0008 one
 #    engine, ADR-0025 item 1) ──
 # `aspectsRoot` used to join its element through the element's own foreign `typeMerge`, which joins
 # nixpkgs `port` and `int` to bare `int`: `aspectsRoot(port) ∥ aspectsRoot(int)` merged and took

@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # ── row 151 -- two spawns on ONE host producing the same key are refused by name (gen-scope 3bc03e52,
-#    flavor C; ADR-0025 item 1) ──
+#    sibling collision; ADR-0025 item 1) ──
 # Row 24 declares flavor B alone (a spawned key colliding with a registered node's id). The landing's
 # other limb is the sibling collision: a host kind with two spawn channels whose builders return the
 # same key silently overwrote one another, last occurrence winning by fold order. The unplanted arm

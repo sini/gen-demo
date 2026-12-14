@@ -1,11 +1,11 @@
 # `kind-collection-declared-type-resolves-as-nixpkgs`.
 # Red at a gen-schema before the declared `type`: the field was unread, so the discharged `nixos` was
 # counted (2) and served as a raw `mkIf` record, `env.eu.replicas` was never resolved, and `[ 1 ]` was
-# served under `listOf str`. Red before scalar-default fold seeding: `shell`'s scalar default had
+# served under `listOf str`. Red when gen-schema omits the scalar-default fold seed: `shell`'s scalar default had
 # no seed to fold its definition onto, and the read was refused by name.
 # Red at a gen-schema whose typed collection with no default and no definition was refused by name
 # where its type states an empty value (`aliases`, `owner`).
-# Red before all-discharged collection defaults were served: `hosts`, every definition discharged, was refused ("has no
+# Red when gen-schema fails to serve an all-discharged collection's default: `hosts`, every definition discharged, was refused ("has no
 # definitions after priority resolution") where nixpkgs serves its default.
 { asserts, kcdtRead }:
 {

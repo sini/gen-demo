@@ -5,7 +5,7 @@
 # cannot pass the cell for the wrong reason.
 #
 # C32 — the WARM path reports what C30's cold path reports
-# A re-compose that REUSES a leaf typed
+# as well. A re-compose that REUSES a leaf typed
 # with gen-merge's nesting seam used to answer `.undeclared = [ ]` for it, so the
 # def the nested tree dropped was reported cold and vanished warm. `spoolTree` in
 # `.reused` is what makes the cell about the reuse arm: a warm run that remerged

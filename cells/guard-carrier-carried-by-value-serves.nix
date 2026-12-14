@@ -2,7 +2,7 @@
 # includes the guard carrier `pocket` by value: both closures are registered, and `coat` serves what
 # `pocket` serves where it stands. Red if a carrier value reaches the guard-record arm again: `coat`
 # aborts uncatchably, `attribute 'condition' missing`. A carrier's term identity is the one mint
-# `tippet` keys `guard-carrier:…`, and `pocket`, holding a module function's applied
+# — `tippet` keys `guard-carrier:…`, and `pocket`, holding a module function's applied
 # element, refuses catchably. Red if a carrier keys outside the mint again (`guard:carrier:…`), or if a
 # sealed carrier keys by source position (`guard-loc:pocket`).
 

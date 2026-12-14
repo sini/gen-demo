@@ -1,6 +1,6 @@
 # `query-follows-a-constructor-built-path-past-the-old-ceiling` — C2,
 # Two follows built with gen-scope's WFL
-# constructors (`genScope.wfl`, previously gen-graph's regex), 5,000 levels folded strictly, each meaning one or more `tacks`. `tail` nests at the
+# constructors (`genScope.wfl`, which replaced gen-graph's regex), 5,000 levels folded strictly, each meaning one or more `tacks`. `tail` nests at the
 # tail, `tacks (…)*`: forcing its key used to walk the whole term and meet the evaluator's call-depth
 # ceiling near 2,500 levels. `head` nests at the head, `(…)* tacks`, where the derivative descends:
 # deriving it used to abort near 417 levels. Both aborts are ones `tryEval` cannot catch. Each

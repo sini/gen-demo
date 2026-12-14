@@ -86,7 +86,7 @@ in
         { name = "pewter"; }
       ]
     && c25Refuses "SELECT name FROM thimble ORDER BY name"
-    # a JOIN qualified by TABLE NAME answers the rows its aliased form does (
+    # a JOIN qualified by TABLE NAME answers the rows its aliased form does (regression control:
     # the copied executor once answered `[ ]` at exit 0 here); the aliased form is the control
     && plain joinByTable == [ { dst = "damask"; } ]
     && plain joinByAlias == [ { dst = "damask"; } ]

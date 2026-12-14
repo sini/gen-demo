@@ -1,4 +1,4 @@
-# `redeclared-option-meets-where-a-join-renames-or-widens` (G11; with 6myw4, dm02y). One option
+# `redeclared-option-meets-where-a-join-renames-or-widens` (with 6myw4, dm02y). One option
 # redeclared where the base join RENAMES or WIDENS an operand is served by the meet (owner-ruled 2026-10-06),
 # never refused where every declared check accepts the value. Each form, both orders:
 #  - `enum`: `refined (enum [a b]) [≠b]` beside `refined (enum [b c]) [≠c]`. The base join is the union
@@ -11,7 +11,7 @@
 #  - `attrs`: gen `attrs` beside nixpkgs `attrs`, which states no fold of its own: `{ a = 1; }` served by
 #    gen's fold, "x" refused. Both engines.
 #  - `refinedPortInt`: `refined port [≠1]` beside `refined int [≠3]`, whose base join renames `port` to `int`
-#    4 served; 70000 (`port`), 1 and 3 (the refinements) refused. Both engines: the
+#    — 4 served; 70000 (`port`), 1 and 3 (the refinements) refused. Both engines: the
 #    merge is gen-schema's relation, gen code under either.
 #  - `importedPortInt`: `port` and `int` each imported through `mkOptionType`, so the pair merges on the
 #    stated relation's renaming join, met at the step: 8080 served, 70000 refused. Gen's engine.
@@ -22,11 +22,11 @@
 #    beyond nixpkgs here, bounded by the meet (ADR-0039).
 #  - `foreignCarrierFold`: a nixpkgs-built `listOf int` stating no gen relation whose `check` admits at most one
 #    element and whose plain fold never judges one (`shortLegacy`), beside gen's `listOf int`, both orders
-#    in both cases. The partner is the carrier, so gen's container is held by its own fold: `[ "s" ]` refused,
+#    alike. The partner is the carrier, so gen's container is held by its own fold: `[ "s" ]` refused,
 #    `[ 2 ]` served. Gen's engine.
 #  - `adHocV2Join`: nixpkgs' `listOf int` with an ad-hoc `check` (at most one element, not stated coherent with its
 #    v2 merge: `shortList`) declared after gen's `listOf int`, so it is the join and owes its own check
-#       `[ 2 3 ]` refused, `[ 2 ]` served. Gen's engine.
+#    — `[ 2 3 ]` refused, `[ 2 ]` served. Gen's engine.
 #  - `foreignOwnParameters`: an author record named `listOf` over `enum [a]` that states no v2 merge (check "fewer
 #    than two items", plain merge), whose functor returns itself at its own payload and nixpkgs' `listOf` elsewhere,
 #    imported through `mkOptionType` beside gen's `listOf (enum [b])`. Rebuilt by its own functor it is the record

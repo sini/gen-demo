@@ -42,7 +42,7 @@
           ])
         ]
       ]
-    # a fiber of the restricted product keeps its members and its refusal, and
+    # A fiber of the restricted product keeps its members and its refusal, and
     # no published record carries an undeclared `__` key (`__cells` is gen-product's one stated one).
     &&
       map (c: c.thread) (genProduct.nodeCoordinates (genProduct.fiber "needle" "sharp" threading))

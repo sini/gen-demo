@@ -1,7 +1,7 @@
 # shellcheck shell=bash
 # ── row 101 -- gen-schema's `ref` is renamed `declarationOf` (C87) ──
 # The type of a field holding a declaration is `declarationOf`; the old name is no published name
-# On the retired surface the planted arm reaches it and meets the evaluator's missing-attribute error. The
+# so the planted arm reaches it and meets the evaluator's missing-attribute error. The
 # unplanted arm builds the same field through `declarationOf` and asserts a STDOUT
 # VALUE, its type name, so a schema that refused everything cannot pass it. Every addressing is
 # bound in the prelude: a `}` inside a `${row_gen_schemas_retired_ref/BODY/...}` replacement would end the expansion early.

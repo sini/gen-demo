@@ -1,4 +1,4 @@
-# ─── named inline content is one node (gen-aspects; identity design 2026-09-30 §2,
+# ── named inline content is one node (gen-aspects; identity design 2026-09-30 §2,
 # ruling Q5 "yes"). A NAMED value written at include positions is keyed by the position of its `name`
 # and the name; the sightings at that key are one node per class of authored values the rung decides
 # equal. `bias` is included by `hem` and by `facing`, one node: `frock`, which reaches both, receives

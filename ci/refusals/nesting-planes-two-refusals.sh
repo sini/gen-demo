@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ── row 119 -- the nesting plane's two refusals, BY NAME, with the door and the option (C103; OQ1 arm (ii-a), OQ2 arm (b), defaulted) ──
+# ── row 119 -- the nesting plane's two refusals, BY NAME, with the door and the option (C103) ──
 # C103's cell holds that each is caught; tryEval cannot read which throw it caught, so the name is
 # read here. A nixpkgs `listOf` over a gen submodule stripped of its `nestedTypes` states no element
 # and its payload OFFERS one; a `listOf str` stating a gen submodule in `nestedTypes` merges on one

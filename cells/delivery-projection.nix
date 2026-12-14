@@ -41,7 +41,7 @@
         "trim"
         "welt"
       ]
-    # TWO INLINE-CONTENT WITNESSES, read as VALUES rather than as key names. The key
+    # THE TWO MULTI-DEFINITION WITNESSES, read as VALUES rather than as key names. The key
     # set above is satisfied by a key that merged WRONGLY, so on its own it is a meter
     # that greens on the defect; these two say what the freeform keys carry.
     #

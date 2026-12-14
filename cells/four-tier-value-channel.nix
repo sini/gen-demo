@@ -1,4 +1,4 @@
-# `four-tier-value-channel` — C114 (ADR-0029, the four-tier C′). A plain definition beside a
+# `four-tier-value-channel` — C114 (ADR-0029, four-tier C′). The owner's four
 # canonical cases and the seed, each read on BOTH sides: the list the substrate moved, and the value
 # the receiver resolves from it. The head letter decides first and structure only within one:
 #   k1 both set ⇒ the more specific root wins; k2 a set beats a default; k3 a default beats a

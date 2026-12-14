@@ -1,4 +1,4 @@
-# The corpus declaration follows ADR-0018: "a component with no declaration in it is not
+# The corpus declaration (ADR-0018: "a component with no declaration in it is not
 # landed"). `import-tree` loads every file under `gen.tree` (`./gen-modules`) as its own module, so
 # this file's `config.aspects.stitch.binding`/`.trim` are genuine SECOND definitions of the keys
 # `corpus.nix` also declares — a real cross-module collision, not one literal attrset trying to

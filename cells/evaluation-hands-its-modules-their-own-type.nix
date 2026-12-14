@@ -6,13 +6,13 @@
 # same construction over nixpkgs' `evalModules`, where gen-merge's module was refused by name
 # (`module argument `moduleType' is not defined`).
 #
-# the positioned type publishes nixpkgs' module list, read as a class string per module
+# The positioned type publishes nixpkgs' module list, read as a class string per module
 # (`P` the `‹name›` placeholder, `N` the position's `name`, `M` any other): the held type's own
 # `getSubModules`, the `_module.args` record read through the type reused at a second position (`again`),
 # and `extendModules { prefix; }`'s set. gen-merge put the position's `name` after the definitions, with no
 # placeholder, and its `extendModules` rebuilt its own list.
 #
-# the type's documentation evaluation (`getSubOptions`) is nixpkgs', which lists nixpkgs'
+# The type's documentation evaluation (`getSubOptions`) is nixpkgs', which lists nixpkgs'
 # `noCheckForDocsModule` last: a module there reads the evaluation's `getSubModules` labels (`_file`) and its
 # `_module.check`, `false`. gen-merge evaluated the docs over the type's modules and its placeholder alone, so the
 # labels lacked the module and the check read `true`.
