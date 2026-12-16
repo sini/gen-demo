@@ -26,7 +26,7 @@ check "T5 fold-rewriting-copy-owes-its-own-check unplanted (the fold's own listO
   '[{"a":1,"b":0}]'
 check "T5 fold-rewriting-copy-owes-its-own-check planted   (an attrsOf copy with listOf's fold is refused by its own check)" \
   "${row_fold_rewriting_copy_owes_its_own_check/BODY/red}" 1 \
-  "gen-merge: a definition for option \`spool' is not of type \`attribute set of (submodule)', in \`/demo/spool.nix'" \
+  "gen-merge: a definition for option \`spool' is not of type \`attribute set of (submodule)'. Definition values:" \
   "$tmpdir/fold-rewriting-copy-owes-its-own-check-red.err"
 check "T5 fold-rewriting-copy-owes-its-own-check catchable  (the refusal is caught by tryEval, not an abort)" \
   "${row_fold_rewriting_copy_owes_its_own_check/BODY/caught}" 0 "" "$tmpdir/fold-rewriting-copy-owes-its-own-check-catch.err" 'CAUGHT'
