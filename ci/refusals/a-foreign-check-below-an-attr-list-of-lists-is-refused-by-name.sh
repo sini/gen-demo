@@ -24,7 +24,7 @@ check "T5 a-foreign-check-below-an-attr-list-of-lists-is-refused-by-name unplant
   "$tmpdir/a-foreign-check-below-an-attr-list-of-lists-is-refused-by-name-green.err" 'satin'
 check "T5 a-foreign-check-below-an-attr-list-of-lists-is-refused-by-name planted   (a selvage the check rejects is refused by name)" \
   "${row_a_foreign_check_below_an_attr_list_of_lists_is_refused_by_name/BODY/planted}" 1 \
-  "gen-merge: a definition for option \`looms.east.\"[definition 1-entry 1]\"' is not of type \`submodule', in \`warp.nix'" \
+  "gen-merge: a definition for option \`looms.east.\"[definition 1-entry 1]\"' is not of type \`submodule'. Definition values:" \
   "$tmpdir/a-foreign-check-below-an-attr-list-of-lists-is-refused-by-name-red.err"
 check "T5 a-foreign-check-below-an-attr-list-of-lists-is-refused-by-name catchable  (the refusal is caught by tryEval, not an abort)" \
   "${row_a_foreign_check_below_an_attr_list_of_lists_is_refused_by_name/BODY/caught}" 0 "" \
