@@ -18,11 +18,11 @@ check "T5 a-leaf-mismatch-names-its-value unplanted (a nixpkgs enum takes a memb
   "${row_a_leaf_mismatch_names_its_value_foreign/VALUE/\"brass\"}" 0 "" "$tmpdir/a-leaf-mismatch-names-its-value-green.err" 'brass'
 check "T5 a-leaf-mismatch-names-its-value planted   (a nixpkgs enum names the value it rejects)" \
   "${row_a_leaf_mismatch_names_its_value_foreign/VALUE/\"icmp\"}" 1 \
-  "- In \`/demo/ferrule.nix': \"icmp\"" \
+  "In \`/demo/ferrule.nix': \"icmp\"" \
   "$tmpdir/a-leaf-mismatch-names-its-value-red.err"
 check "T5 a-leaf-mismatch-names-its-value unplanted (a gen enum takes a member)" \
   "${row_a_leaf_mismatch_names_its_value_gen/VALUE/\"brass\"}" 0 "" "$tmpdir/a-leaf-mismatch-names-its-value-green-gen.err" 'brass'
 check "T5 a-leaf-mismatch-names-its-value planted   (a gen enum names the value it rejects)" \
   "${row_a_leaf_mismatch_names_its_value_gen/VALUE/\"icmp\"}" 1 \
-  "- In \`/demo/ferrule.nix': \"icmp\"" \
+  "In \`/demo/ferrule.nix': \"icmp\"" \
   "$tmpdir/a-leaf-mismatch-names-its-value-red-gen.err"
