@@ -15,5 +15,5 @@ in toString (genMerge.evalModuleTree { } [
 check "T5 foreign-types-check-before-gen-merges-fold unplanted (a string for a foreign str)" "${row_foreign_types_check_before_gen_merges_fold/VALUE/\"sateen\"}" 0 "" \
   "$tmpdir/foreign-types-check-before-gen-merges-fold-green.err" 'sateen'
 check "T5 foreign-types-check-before-gen-merges-fold planted   (an int for a foreign str)" "${row_foreign_types_check_before_gen_merges_fold/VALUE/1}" 1 \
-  "gen-merge: a definition for option \`spool' is not of type \`string', in \`/demo/spool.nix'" \
+  "gen-merge: a definition for option \`spool' is not of type \`string'. Definition values:" \
   "$tmpdir/foreign-types-check-before-gen-merges-fold-red.err"
