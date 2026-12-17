@@ -26,5 +26,5 @@ check "T5 foreign-check-family-type-redeclared-keeps-its-check planted   (port r
   "$tmpdir/foreign-check-family-type-redeclared-keeps-its-check-red.err"
 check "T5 foreign-check-family-type-redeclared-keeps-its-check planted   (port twin, 70000: the shared twin keeps its check)" \
   "${row_foreign_check_family_type_redeclared_keeps_its_checka/VALUE/70000}" 1 \
-  "gen-merge: a definition for option \`lathe.spindle' is not of type \`16 bit unsigned integer; between 0 and 65535 (both inclusive)', in \`/demo/lathe.nix'" \
+  "gen-merge: a definition for option \`lathe.spindle' is not of type \`16 bit unsigned integer; between 0 and 65535 (both inclusive)'. Definition values:" \
   "$tmpdir/foreign-check-family-type-redeclared-keeps-its-check-twin.err"
