@@ -49,6 +49,23 @@ let
         "includes"
         0
       ];
+  # The guard `bartack.includes` places at position 1 is an anonymous parametric declaration, so a node
+  # of its own, `bartack/includes/<address>`, its parent `bartack`, read by structure as `anon` is.
+  placed = builtins.filter (n: builtins.match "bartack/includes/.*" n != null) c16Facts.nodes;
+  placedAddress = builtins.fromJSON (
+    builtins.head (builtins.match "bartack/includes/(.*)" (builtins.head placed))
+  );
+  placedIsDeclared =
+    builtins.length placed == 1
+    && c16Facts.parentOf.${builtins.head placed} == "bartack"
+    && builtins.match "k.*%2Fgen-modules%2Fcorpus.nix" (builtins.head placedAddress) != null
+    &&
+      builtins.tail placedAddress == [
+        "aspects"
+        "bartack"
+        "includes"
+        1
+      ];
 in
 {
   construct = [ "aspect-graph-assembled" ];
@@ -63,9 +80,11 @@ in
     # ABSENT from this list rather than present. The membership assertion below
     # discriminates the fix from the defect on its own, without reading the value.
     anonIsDeclared
+    && placedIsDeclared
     &&
-      c16Facts.nodes == [
-        "bartack"
+      c16Facts.nodes == [ "bartack" ]
+      ++ placed
+      ++ [
         "hemline"
         "hemline/facing"
         "hemline/placket"
@@ -79,8 +98,9 @@ in
         "stitch/trim"
       ]
     &&
-      c16Assembled.nodeOrder == [
-        "bartack"
+      c16Assembled.nodeOrder == [ "bartack" ]
+      ++ placed
+      ++ [
         "hemline"
         "hemline/facing"
         "hemline/placket"
@@ -128,6 +148,10 @@ in
     &&
       c16Union.parentGraph.edges == [
         {
+          from = builtins.head placed;
+          to = "bartack";
+        }
+        {
           from = "hemline/facing";
           to = "hemline";
         }
@@ -161,13 +185,15 @@ in
         members = [ "stitch" ];
       }
     # den-hoag-zxgan: `bartack.includes`' fourth position is a bare string naming the same target as
-    # the first (by-value) position, so `declares` carries the edge TWICE — `edgeIndex`'s own `map`
+    # the first (by-value) position, so `declares` carries the edge TWICE, either side of the placed
+    # guard's edge to its own node (den-hoag-42j86) — `edgeIndex`'s own `map`
     # (gen-scope's `build-nodes.nix`) has no dedup step, matching the algebraic graph layer's
     # documented duplicate tolerance (`gen-scope/lib/graph.nix`). `aspect-bartack-barestring-edge.nix`
     # is the cell for the claim that the two positions produce the identical edge.
     &&
       c16Assembled.nodes."bartack".decls.__edges.declares == [
         "hemline/placket"
+        (builtins.head placed)
         "hemline/placket"
       ]
     # O6 — the query walks the scope the union produced.
@@ -199,7 +225,8 @@ in
           (genScope.wfl.lit "declares")
           (genScope.wfl.star (genScope.wfl.lit "contains"))
         ]
-      ) == [
+      ) == placed
+      ++ [
         "hemline/placket"
         "hemline/placket/eyelet"
       ]
@@ -216,7 +243,8 @@ in
     &&
       # `stitch` is no longer a leaf and that is not an omission: its guard leaf is
       # its child, so the containment edge moved the leaf one level down.
-      genGraph.leaves (genGraph.forgetLabels c16Lg) == [
+      genGraph.leaves (genGraph.forgetLabels c16Lg) == placed
+      ++ [
         "damask"
         "faille"
         "grosgrain"
