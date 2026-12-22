@@ -1,0 +1,145 @@
+# ── a class-key closure is delivered per instance. gen-rules' `defunctionalize` lowers a class-key
+# closure over `bobbin` (`hem.couching = { bobbin, ... }: …`) to a guard placed at `hem`'s include
+# position, and a closure written at an include position to the same. Each is an anonymous
+# parametric declaration: gen-aspects publishes it as a node with a site edge from `hem`,
+# `instancesFor` mints it per thimble that supplies a bobbin and declines it at the one that does
+# not, and gen-delivery `project` delivers it through those instances. `pewter` and `damask` each
+# receive their own bobbin's stitches; `faille` receives none. The control `welt` is a class-key
+# module function with `bobbin` defaulted beside `config`: it is a module slot, never lifted, so its
+# realization refuses the undefined module argument exactly as before.
+{
+  genRules,
+  genAspects,
+  genDelivery,
+  genMerge,
+  inputs,
+}:
+let
+  D = [
+    "thimble"
+    "bobbin"
+  ];
+  cnf = {
+    nodeKinds = D;
+    keySemantics.couching.category = "class";
+    moduleArgs = {
+      config = true;
+      pkgs = true;
+    };
+    aspectModules = [ (genRules.lambdasMount "lambdas") ];
+  };
+  t = genMerge.types;
+  src = k: inputs.gen.lib.substrate.identity.hashIdentity "entity" [ "name" ] (_: k);
+  bobbinOf = {
+    pewter = "spool";
+    damask = "reel";
+  };
+  thimbles = [
+    "pewter"
+    "damask"
+    "faille"
+  ];
+  deliver =
+    members: aspectDecls:
+    let
+      load = genRules.defunctionalize {
+        inherit cnf;
+        declared = D;
+        key = "gen-demo:a-class-key-closure-is-delivered-per-instance";
+        lambdasPath = [ "lambdas" ];
+        aspectPaths = [ [ "aspects" ] ];
+      };
+      values =
+        (genMerge.evalModuleTree { } [
+          ((genAspects.mkAspectSchema cnf).mkAspectModule { })
+          { options.lambdas = genRules.lambdas; }
+          {
+            options.thimbles = genMerge.mkOption {
+              type = t.attrsOf t.raw;
+              default = { };
+            };
+            config.thimbles = builtins.listToAttrs (
+              map (n: {
+                name = n;
+                value.aspects = members;
+              }) thimbles
+            );
+          }
+          (load aspectDecls)
+        ]).config;
+      cnfR = cnf // {
+        ref = genRules.mkApply {
+          inherit (values) lambdas;
+          inherit cnf;
+          declared = D;
+        };
+      };
+      instances =
+        genAspects.instancesFor cnfR values.aspects
+          {
+            suppliers = builtins.listToAttrs (
+              map (n: {
+                name = src n;
+                value = {
+                  thimble = n;
+                }
+                // (if bobbinOf ? ${n} then { bobbin = bobbinOf.${n}; } else { });
+              }) thimbles
+            );
+            containment = { };
+          }
+          (
+            builtins.listToAttrs (
+              map (n: {
+                name = n;
+                value = {
+                  inherit members;
+                  sources = {
+                    thimble = src n;
+                  }
+                  // (if bobbinOf ? ${n} then { bobbin = src n; } else { });
+                };
+              }) thimbles
+            )
+          );
+      projection = genDelivery.project {
+        selectNodes = v: v.thimbles;
+        inherit instances;
+      } cnfR values;
+      stitchesAt =
+        n:
+        (genMerge.evalModuleTree { } (
+          [
+            { freeformType = t.lazyAttrsOf t.anything; }
+            { config._module.args.pkgs = "loom"; }
+          ]
+          ++ (projection.nodes.${n}.classes.couching or [ ])
+        )).config.stitches or [ ];
+    in
+    {
+      stitches = builtins.listToAttrs (
+        map (n: {
+          name = n;
+          value = stitchesAt n;
+        }) thimbles
+      );
+      sites = (genAspects.graphFacts cnfR values.aspects).includeSitesOf.${builtins.head members};
+    };
+in
+{
+  classKeyClosure = deliver [ "hem" ] {
+    aspects.hem.couching = { bobbin, ... }: { stitches = [ "hem-${bobbin}" ]; };
+    aspects.hem.includes = [ ({ bobbin, ... }: { couching.stitches = [ "hem-inline-${bobbin}" ]; }) ];
+  };
+  classKeyClosureSlotControl = deliver [ "welt" ] {
+    aspects.welt.couching =
+      {
+        config,
+        bobbin ? null,
+        ...
+      }:
+      {
+        stitches = [ "welt-${if bobbin == null then "none" else bobbin}" ];
+      };
+  };
+}
