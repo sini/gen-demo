@@ -131,6 +131,31 @@ in
     aspects.hem.couching = { bobbin, ... }: { stitches = [ "hem-${bobbin}" ]; };
     aspects.hem.includes = [ ({ bobbin, ... }: { couching.stitches = [ "hem-inline-${bobbin}" ]; }) ];
   };
+  # A REQUIRED coordinate absent at the node: `{ bobbin, config, ... }` at a static class key. `faille`
+  # supplies no bobbin, so the lift's guard is FALSE there and declined; `seam`'s content is still
+  # served. This is den v1's silent drop of a module whose required argument the host lacks.
+  requiredAbsent = deliver [ "hem" "seam" ] {
+    aspects.hem.couching =
+      { bobbin, config, ... }:
+      {
+        stitches = [ "hem-${bobbin}" ];
+      };
+    aspects.seam.couching.stitches = [ "seam" ];
+  };
+  # The same closure in a FIRED body (`w`'s instance): the applied stratum, a separate row. There the
+  # guard is left in the instance body, served where TRUE and refused where FALSE.
+  requiredAbsentFired = deliver [ "w" "seam" ] {
+    aspects.w =
+      { ... }:
+      {
+        couching =
+          { bobbin, config, ... }:
+          {
+            stitches = [ "w-${bobbin}" ];
+          };
+      };
+    aspects.seam.couching.stitches = [ "seam" ];
+  };
   classKeyClosureSlotControl = deliver [ "welt" ] {
     aspects.welt.couching =
       {
