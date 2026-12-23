@@ -38,34 +38,39 @@ let
     "damask"
     "faille"
   ];
+  # each declaration is loaded as its own module, so several can write one aspect's class key
   deliver =
-    members: aspectDecls:
+    members: decls:
     let
-      load = genRules.defunctionalize {
-        inherit cnf;
-        declared = D;
-        key = "gen-demo:a-class-key-function-is-classified-by-the-coordinates-it-reads";
-        lambdasPath = [ "lambdas" ];
-        aspectPaths = [ [ "aspects" ] ];
-      };
+      load =
+        i:
+        genRules.defunctionalize {
+          inherit cnf;
+          declared = D;
+          key = "gen-demo:a-class-key-function-is-classified-by-the-coordinates-it-reads:${toString i}";
+          lambdasPath = [ "lambdas" ];
+          aspectPaths = [ [ "aspects" ] ];
+        };
       values =
-        (genMerge.evalModuleTree { } [
-          ((genAspects.mkAspectSchema cnf).mkAspectModule { })
-          { options.lambdas = genRules.lambdas; }
-          {
-            options.thimbles = genMerge.mkOption {
-              type = t.attrsOf t.raw;
-              default = { };
-            };
-            config.thimbles = builtins.listToAttrs (
-              map (n: {
-                name = n;
-                value.aspects = members;
-              }) thimbles
-            );
-          }
-          (load aspectDecls)
-        ]).config;
+        (genMerge.evalModuleTree { } (
+          [
+            ((genAspects.mkAspectSchema cnf).mkAspectModule { })
+            { options.lambdas = genRules.lambdas; }
+            {
+              options.thimbles = genMerge.mkOption {
+                type = t.attrsOf t.raw;
+                default = { };
+              };
+              config.thimbles = builtins.listToAttrs (
+                map (n: {
+                  name = n;
+                  value.aspects = members;
+                }) thimbles
+              );
+            }
+          ]
+          ++ builtins.genList (i: load i (builtins.elemAt decls i)) (builtins.length decls)
+        )).config;
       cnfR = cnf // {
         ref = genRules.mkApply {
           inherit (values) lambdas;
@@ -124,30 +129,62 @@ let
 in
 {
   # an open class module: module arguments only, never the thimble's bobbin
-  classKeyOpen = deliver [ "hem" ] {
-    aspects.hem.couching =
-      args@{ ... }:
-      {
-        stitches = [ (if args ? bobbin then "hem-bobbin" else "hem") ];
-      };
-  };
+  classKeyOpen =
+    deliver
+      [ "hem" ]
+      [
+        {
+          aspects.hem.couching =
+            args@{ ... }:
+            {
+              stitches = [ (if args ? bobbin then "hem-bobbin" else "hem") ];
+            };
+        }
+      ];
   # `_:`, a class module
-  classKeyBareArg = deliver [ "selvage" ] {
-    aspects.selvage.couching = _: { stitches = [ "selvage" ]; };
-  };
+  classKeyBareArg =
+    deliver
+      [ "selvage" ]
+      [
+        {
+          aspects.selvage.couching = _: { stitches = [ "selvage" ]; };
+        }
+      ];
   # a defaulted declared coordinate in a fired body: a closure, its condition `always`
-  classKeyDefaulted = deliver [ "w" ] {
-    aspects.w =
-      { thimble, ... }:
-      {
-        couching =
-          {
-            bobbin ? null,
-            ...
-          }:
-          {
-            stitches = [ "w-${if bobbin == null then "none" else bobbin}" ];
-          };
-      };
-  };
+  classKeyDefaulted =
+    deliver
+      [ "w" ]
+      [
+        {
+          aspects.w =
+            { thimble, ... }:
+            {
+              couching =
+                {
+                  bobbin ? null,
+                  ...
+                }:
+                {
+                  stitches = [ "w-${if bobbin == null then "none" else bobbin}" ];
+                };
+            };
+        }
+      ];
+
+  # The real shape: one aspect's class key written twice, by two declarations. An open
+  # `{ ... }:` class module merges with a `{ config, pkgs, ... }:` one; neither reads a coordinate,
+  # so both are class modules, delivered together at every thimble.
+  classKeyOpenBesideModule =
+    deliver
+      [ "zen" ]
+      [
+        { aspects.zen.couching = { ... }: { stitches = [ "zen-open" ]; }; }
+        {
+          aspects.zen.couching =
+            { config, pkgs, ... }:
+            {
+              stitches = [ "zen-${pkgs}" ];
+            };
+        }
+      ];
 }
