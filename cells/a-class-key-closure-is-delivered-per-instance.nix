@@ -4,6 +4,8 @@
 # `pewter` (bobbin `spool`) and `damask` (`reel`) receive their own, `faille` (no bobbin) none.
 # Before, `project` refused both placements as sealed. CONTROL: a class-key module function with
 # `bobbin` defaulted beside `config` is a module slot, never lifted, so its realization refuses.
+# An aspect defined twice through `mkMerge`, static content and a `{ bobbin, config, pkgs, ... }:`
+# class-key closure: each thimble receives the content, and the closure only where a bobbin is supplied.
 # A REQUIRED coordinate absent: `{ bobbin, config, ... }` at a static class key is declined at `faille`,
 # which still receives `seam` (den v1 drops the module and the host evaluates). BOUNDARY: the same
 # closure in a fired body (`w = { ... }: { couching = …; }`) is the applied stratum, a separate row:
@@ -13,6 +15,7 @@
   asserts,
   classKeyClosure,
   classKeyClosureSlotControl,
+  mergedClassKeyClosure,
   requiredAbsent,
   requiredAbsentFired,
 }:
@@ -33,6 +36,18 @@
     }
     && builtins.all (s: s.kind == "local") classKeyClosure.sites
     && builtins.length classKeyClosure.sites == 2
+    &&
+      mergedClassKeyClosure.stitches == {
+        pewter = [
+          "mh"
+          "mh-spool-loom"
+        ];
+        damask = [
+          "mh"
+          "mh-reel-loom"
+        ];
+        faille = [ "mh" ];
+      }
     && !(builtins.tryEval (builtins.deepSeq classKeyClosureSlotControl.stitches.pewter null)).success
     &&
       requiredAbsent.stitches == {

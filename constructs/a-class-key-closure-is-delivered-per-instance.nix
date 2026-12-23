@@ -156,6 +156,27 @@ in
       };
     aspects.seam.couching.stitches = [ "seam" ];
   };
+  # An aspect DEFINED TWICE through `mkMerge`: one definition static content, the other a
+  # `{ bobbin, config, pkgs, ... }:` closure at its class key. gen-rules lifts the closure to a guard
+  # placed at `mh`'s include position 0, an anonymous parametric node, so every thimble receives `mh`'s
+  # content and only those supplying a bobbin receive the closure's.
+  mergedClassKeyClosure = deliver [ "mh" ] {
+    aspects.mh = genMerge.mkMerge [
+      { couching.stitches = [ "mh" ]; }
+      {
+        couching =
+          {
+            bobbin,
+            config,
+            pkgs,
+            ...
+          }:
+          {
+            stitches = [ "mh-${bobbin}-${pkgs}" ];
+          };
+      }
+    ];
+  };
   classKeyClosureSlotControl = deliver [ "welt" ] {
     aspects.welt.couching =
       {
