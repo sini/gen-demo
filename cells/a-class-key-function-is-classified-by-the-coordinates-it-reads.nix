@@ -11,6 +11,7 @@
   classKeyBareArg,
   classKeyDefaulted,
   classKeyOpenBesideModule,
+  classKeyOpenBesideClosure,
 }:
 
 {
@@ -46,6 +47,21 @@
         faille = [
           "zen-loom"
           "zen-open"
+        ];
+      }
+    &&
+      classKeyOpenBesideClosure == {
+        pewter = [
+          "zen-open"
+          "zen-pewter-loom"
+        ];
+        damask = [
+          "zen-open"
+          "zen-damask-loom"
+        ];
+        faille = [
+          "zen-open"
+          "zen-faille-loom"
         ];
       }
   );

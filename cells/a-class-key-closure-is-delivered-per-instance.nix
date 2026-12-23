@@ -2,13 +2,13 @@
 # an include position, both lowered by gen-rules to guards placed at `hem`'s include positions, are
 # each a node with a local site edge, delivered through `instancesFor` and `project` per thimble:
 # `pewter` (bobbin `spool`) and `damask` (`reel`) receive their own, `faille` (no bobbin) none.
-# Before, `project` refused both placements as sealed. CONTROL: a class-key module function with
-# `bobbin` defaulted beside `config` is a module slot, never lifted, so its realization refuses.
+# Before, `project` refused both placements as sealed. `welt`'s class-key `{ config, bobbin ? null, ... }:`
+# reads the declared `bobbin`, so it is a closure too, delivered with each thimble's bobbin or its default.
 # An aspect defined twice through `mkMerge`, static content and a `{ bobbin, config, pkgs, ... }:`
 # class-key closure: each thimble receives the content, and the closure only where a bobbin is supplied.
 # Three definition sites merged (a class-key module function, a class-key closure over `bobbin`, `config`
 # and `pkgs`, and a list-valued function at a channel key): delivered per thimble, the channel read by
-# applying it; with the first written `{ ... }:` the lowering refuses (BOUNDARY).
+# applying it; with the first written `{ ... }:` it is a class module beside the closure, delivered alike.
 # A REQUIRED coordinate absent: `{ bobbin, config, ... }` at a static class key is declined at `faille`,
 # which still receives `seam` (den v1 drops the module and the host evaluates). BOUNDARY: the same
 # closure in a fired body (`w = { ... }: { couching = …; }`) is the applied stratum, a separate row:
@@ -75,8 +75,13 @@
         pewter = [ "claim-spool" ];
         damask = [ "claim-reel" ];
       }
-    && !(builtins.tryEval (builtins.deepSeq mergedThreeSitesOpen.stitches.pewter null)).success
-    && !(builtins.tryEval (builtins.deepSeq classKeyClosureSlotControl.stitches.pewter null)).success
+    && mergedThreeSitesOpen.stitches == mergedThreeSites.stitches
+    &&
+      classKeyClosureSlotControl.stitches == {
+        pewter = [ "welt-spool" ];
+        damask = [ "welt-reel" ];
+        faille = [ "welt-none" ];
+      }
     &&
       requiredAbsent.stitches == {
         pewter = [

@@ -4,9 +4,9 @@
 # parametric declaration: gen-aspects publishes it as a node with a site edge from `hem`,
 # `instancesFor` mints it per thimble that supplies a bobbin and declines it at the one that does
 # not, and gen-delivery `project` delivers it through those instances. `pewter` and `damask` each
-# receive their own bobbin's stitches; `faille` receives none. The control `welt` is a class-key
-# module function with `bobbin` defaulted beside `config`: it is a module slot, never lifted, so its
-# realization refuses the undefined module argument exactly as before.
+# receive their own bobbin's stitches; `faille` receives none. `welt`'s class-key function has
+# `bobbin` defaulted beside `config`; `bobbin` is declared, so it is a closure, delivered with each
+# thimble's bobbin and with its default at `faille`.
 {
   genRules,
   genAspects,
@@ -206,9 +206,8 @@ in
       { spool-claims = { bobbin, ... }: [ "claim-${bobbin}" ]; }
     ];
   };
-  # BOUNDARY: the same aspect with its first class-key function written with open formals only,
-  # `{ ... }:`. gen-rules' lowering refuses it by name (neither a module function of `cnf.moduleArgs`
-  # nor a closure over declared coordinates), a separate row from the placed guard.
+  # The same aspect with its first class-key function written with open formals only, `{ ... }:`:
+  # it reads no coordinate, so it is a class module, delivered beside the closure as the static one is.
   mergedThreeSitesOpen = deliver [ "mh3" ] {
     aspects.mh3 = genMerge.mkMerge [
       {

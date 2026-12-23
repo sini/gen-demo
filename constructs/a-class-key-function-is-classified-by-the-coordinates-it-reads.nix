@@ -187,4 +187,24 @@ in
             };
         }
       ];
+
+  # forward (needs den-hoag-42j86's placed guard): the open module beside a closure over thimble
+  classKeyOpenBesideClosure =
+    deliver
+      [ "zen" ]
+      [
+        { aspects.zen.couching = { ... }: { stitches = [ "zen-open" ]; }; }
+        {
+          aspects.zen.couching =
+            {
+              thimble,
+              config,
+              pkgs,
+              ...
+            }:
+            {
+              stitches = [ "zen-${thimble}-${pkgs}" ];
+            };
+        }
+      ];
 }
