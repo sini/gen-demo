@@ -1,4 +1,4 @@
-# `aspect-published-registry-and-references` — gen-aspects' two published views over its one
+# `gen-aspects-published-registry-and-references` — gen-aspects' two published views over its one
 # cnf-aware registry, read the way a framework reads them. One aspect tree: `selvage` carries a
 # declared channel value holding `name` (the shape a shape-only walk reads as a nested aspect) and
 # includes `placket` by value.
@@ -63,7 +63,7 @@ let
   projected = genDelivery.project { selectNodes = v: v.spindles; } cnf config;
 in
 {
-  construct = [ "aspect-published-registry-and-references" ];
+  construct = [ "gen-aspects-published-registry-and-references" ];
   check = asserts (
     builtins.attrNames facts.registry == [
       "placket"
