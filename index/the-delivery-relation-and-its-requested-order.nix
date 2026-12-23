@@ -1,0 +1,4 @@
+{
+  title = "the delivery relation and its requested order";
+  what = "`the-delivery-relation-and-its-requested-order`: `project` publishes, per node, the graph its element order walks (`occurrenceGraph`: roots, successors, and each item's element, contributing occurrence and content). `warp` reaches `selvage -> pick -> nap` and `bobbin -> nap`: it delivers selvage bobbin pick nap by default and selvage pick nap bobbin under `order = \"preorder\"`, the element and occurrence lists aligned and `nap` once; the record's roots and successors are the authored includes, and its walk in first-occurrence depth-first order is the requested list; `weft`'s `heddle` instance reaches its body's inline content as an item of its own, contributed by the instance and read from the record, not the registry; any other `order` is refused by name";
+}
