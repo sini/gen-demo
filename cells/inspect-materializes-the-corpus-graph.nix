@@ -23,7 +23,7 @@
       edges = builtins.length c25Ir.facts.edges;
       labels = c25Ir.facts.labels;
       tables = builtins.attrNames c25Ir.facts.tables;
-      declared = builtins.length (builtins.filter (e: e.origin.kind == "declaration") c25Ir.facts.edges);
+      declared = builtins.length (builtins.filter (e: e.origin.declarations != [ ]) c25Ir.facts.edges);
     } == {
       nodes = 4;
       kinds = [
