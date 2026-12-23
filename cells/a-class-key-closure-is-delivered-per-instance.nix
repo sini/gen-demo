@@ -6,6 +6,9 @@
 # `bobbin` defaulted beside `config` is a module slot, never lifted, so its realization refuses.
 # An aspect defined twice through `mkMerge`, static content and a `{ bobbin, config, pkgs, ... }:`
 # class-key closure: each thimble receives the content, and the closure only where a bobbin is supplied.
+# Three definition sites merged (a class-key module function, a class-key closure over `bobbin`, `config`
+# and `pkgs`, and a list-valued function at a channel key): delivered per thimble, the channel read by
+# applying it; with the first written `{ ... }:` the lowering refuses (BOUNDARY).
 # A REQUIRED coordinate absent: `{ bobbin, config, ... }` at a static class key is declined at `faille`,
 # which still receives `seam` (den v1 drops the module and the host evaluates). BOUNDARY: the same
 # closure in a fired body (`w = { ... }: { couching = …; }`) is the applied stratum, a separate row:
@@ -16,6 +19,8 @@
   classKeyClosure,
   classKeyClosureSlotControl,
   mergedClassKeyClosure,
+  mergedThreeSites,
+  mergedThreeSitesOpen,
   requiredAbsent,
   requiredAbsentFired,
 }:
@@ -48,6 +53,29 @@
         ];
         faille = [ "mh" ];
       }
+    &&
+      mergedThreeSites.stitches == {
+        pewter = [
+          "mh3-static"
+          "mh3-spool-loom"
+        ];
+        damask = [
+          "mh3-static"
+          "mh3-reel-loom"
+        ];
+        faille = [ "mh3-static" ];
+      }
+    &&
+      builtins.mapAttrs
+        (thimble: bobbin: mergedThreeSites.aspect.spool-claims { inherit thimble bobbin; })
+        {
+          pewter = "spool";
+          damask = "reel";
+        } == {
+        pewter = [ "claim-spool" ];
+        damask = [ "claim-reel" ];
+      }
+    && !(builtins.tryEval (builtins.deepSeq mergedThreeSitesOpen.stitches.pewter null)).success
     && !(builtins.tryEval (builtins.deepSeq classKeyClosureSlotControl.stitches.pewter null)).success
     &&
       requiredAbsent.stitches == {

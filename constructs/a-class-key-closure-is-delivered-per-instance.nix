@@ -22,6 +22,7 @@ let
   cnf = {
     nodeKinds = D;
     keySemantics.couching.category = "class";
+    keySemantics.spool-claims.category = "channel";
     moduleArgs = {
       config = true;
       pkgs = true;
@@ -124,6 +125,7 @@ let
         }) thimbles
       );
       sites = (genAspects.graphFacts cnfR values.aspects).includeSitesOf.${builtins.head members};
+      aspect = values.aspects.${builtins.head members};
     };
 in
 {
@@ -175,6 +177,60 @@ in
             stitches = [ "mh-${bobbin}-${pkgs}" ];
           };
       }
+    ];
+  };
+  # One aspect with THREE definition sites merged: a class-key module function, a class-key closure
+  # over `bobbin` beside `config` and `pkgs`, and a coordinate-only function returning a list at a
+  # declared CHANNEL key, which rides verbatim and is read by applying it to a thimble's coordinates.
+  mergedThreeSites = deliver [ "mh3" ] {
+    aspects.mh3 = genMerge.mkMerge [
+      {
+        couching =
+          { config, ... }:
+          {
+            stitches = [ "mh3-static" ];
+          };
+      }
+      {
+        couching =
+          {
+            bobbin,
+            config,
+            pkgs,
+            ...
+          }:
+          {
+            stitches = [ "mh3-${bobbin}-${pkgs}" ];
+          };
+      }
+      { spool-claims = { bobbin, ... }: [ "claim-${bobbin}" ]; }
+    ];
+  };
+  # BOUNDARY: the same aspect with its first class-key function written with open formals only,
+  # `{ ... }:`. gen-rules' lowering refuses it by name (neither a module function of `cnf.moduleArgs`
+  # nor a closure over declared coordinates), a separate row from the placed guard.
+  mergedThreeSitesOpen = deliver [ "mh3" ] {
+    aspects.mh3 = genMerge.mkMerge [
+      {
+        couching =
+          { ... }:
+          {
+            stitches = [ "mh3-static" ];
+          };
+      }
+      {
+        couching =
+          {
+            bobbin,
+            config,
+            pkgs,
+            ...
+          }:
+          {
+            stitches = [ "mh3-${bobbin}-${pkgs}" ];
+          };
+      }
+      { spool-claims = { bobbin, ... }: [ "claim-${bobbin}" ]; }
     ];
   };
   classKeyClosureSlotControl = deliver [ "welt" ] {
