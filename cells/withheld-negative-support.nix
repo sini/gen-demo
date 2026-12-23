@@ -6,6 +6,10 @@
 # a gen-program that serves a derived atom `included = true` under `P` regardless of its support.
 # The tuck cycle is `U` at pass 1, and pass 2's fact `pleat:damask` settles it: `tuck:damask` is
 # `T`, out. Reds on a gen-program that carries a prior pass's `undefined` atoms across the boundary.
+# Pass 1 does not derive `smocked:damask`, and it does not call it false either: `verdict` refuses
+# it and it is listed in `withheldAtoms`, with `falseAtoms` empty. The closed pass answers its
+# underived `tuck:damask` false through both, the control. Reds on a gen-program whose `verdict` or
+# `falseAtoms` answers "false" for an atom a later pass may still derive.
 {
   asserts,
   shirrHead,
@@ -42,5 +46,10 @@ in
         flag = "T";
         included = false;
       }
+    && !(builtins.tryEval (shirrPass1.verdict "smocked:damask")).success
+    && tuckFinal.verdict tuckHead == "false"
+    && builtins.elem tuckHead tuckFinal.falseAtoms
+    && shirrPass1.falseAtoms == [ ]
+    && builtins.elem "smocked:damask" shirrPass1.withheldAtoms
   );
 }
