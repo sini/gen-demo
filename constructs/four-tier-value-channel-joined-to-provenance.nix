@@ -103,6 +103,7 @@ let
       tieSet ? _: v.tieSets.union,
       wellFormed ? _: true,
       marks ? _: _: [ ],
+      structureMarks ? _: [ ],
       headFor ? r: headOf.${r.band},
       innerOf ? records: s: records.${s},
     }:
@@ -116,6 +117,7 @@ let
         }) scopes
       );
       pos = v.headPositions {
+        marks = structureMarks;
         engine = genScope;
         inherit heads;
         structure = structure {
@@ -170,6 +172,7 @@ let
     in
     {
       inherit records joined;
+      inherit (relation) withheld;
       moved = relation.value;
       received = receiverOf relation.value;
       # the red arm of the receiver: the host's own evaluation, given the moved list as well
