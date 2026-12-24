@@ -19,9 +19,9 @@
 # Measured on this fixture, dropping the `?` moves the unmarked arm off `pewter`'s own
 # `linen` and onto `damask`'s `sateen` — the query merely PREFERRING `gathers` to `tacks`,
 # which a mark would overcome without ever facing a target that kept its own value. The `*`
-# form answers identically to `?` here and is NOT what buys the decline: `damask`'s second
-# arrival along `tacks·tacks` collapses onto its `gathers` arrival at the same ⟨node,
-# residual-state⟩, which is C4b's subject and not this cell's.
+# form also keeps the decline, but it is another query under the mark: it admits `damask`'s
+# arrival along `tacks·tacks`, and a mark that ranks `tacks` above `$` then prefers continuing
+# from `grosgrain` to stopping there, so `damask` answers instead.
 {
   byLabel,
   genValues,
