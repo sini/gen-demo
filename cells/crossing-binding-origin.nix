@@ -7,7 +7,10 @@
 # different bodies written in one file under one origin, are refused by name at MERGE. Bindings a
 # `mapAttrs` built carry no position, so two such bodies under one origin cannot show they are one
 # declaration and refuse too. A binding without an origin is refused at registration. One factory
-# site called with two bodies under one origin still collapses (with the owner).
+# site called with two bodies under one origin still collapses (with the owner). `link` decides
+# through the same union: linking `wool` onto a fragment whose import a merge with the declared
+# fragment opened again refuses by name, where it replaced the earlier node silently; the same
+# registration linked again is one declaration reached twice.
 {
   asserts,
   genBind,
@@ -41,6 +44,8 @@ let
     };
   outcome =
     m: if x.isOk m then builtins.length (builtins.attrNames m.value.nodes) else m.refusal.code;
+  # Link `first`, merge with the declared fragment (the import is open again), link `second`.
+  relink = first: second: ops.link jacquard second (ops.merge (link first) fragment).value;
 
   linen =
     (ops.registerSupply {
@@ -103,5 +108,9 @@ in
       outcome (ops.merge (link (spun "linen-warp")) (link (spun "linen-weft")))
       == "crossing-origin-conflict"
     && x.isRefusal (linenAt null)
+    &&
+      outcome (relink (linenAt "weavers/linen.nix").value (linenAt "weavers/linen-too.nix").value)
+      == "crossing-origin-conflict"
+    && outcome (relink linen linen) == 1
   );
 }
