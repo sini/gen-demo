@@ -42,6 +42,21 @@
     && !(builtins.tryEval (
       builtins.deepSeq (genSelect.matches c19NegTerm "a" (c19Ctx [ "b" ] [ "children" ])) true
     )).success
+    # The registry derives children from parent at both accumulator seeds.
+    &&
+      builtins.all
+        (
+          acc:
+          let
+            q = genSelect.not (genSelect.has genSelect.star);
+            read = names: genSelect.matches q "a" (c19Ctx acc names);
+          in
+          read [ ] == (acc == [ ]) && !(builtins.tryEval (read [ "parent" ])).success
+        )
+        [
+          [ ]
+          [ "b" ]
+        ]
     # O2 — CONTROL. the SAME selector and fixture, `inFlight = [ ]`: it ANSWERS, and
     # the two seeds give the two values RED gives — so O1 is not a blanket refusal.
     && genSelect.matches c19NegTerm "a" (c19Ctx [ ] [ ]) == true
