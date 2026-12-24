@@ -12,18 +12,20 @@
   check = asserts (
     {
       node = builtins.filter (n: n.id == seamHead) c25PolicyIr.facts.nodes;
-      edges = map (e: "${e.label}:${e.src}:${e.dst}:${e.origin.kind}") (
-        builtins.filter (e: e.src == seamHead) c25PolicyIr.facts.edges
-      );
+      edges = map (
+        e: "${e.label}:${e.src}:${e.dst}:${if e.origin.promotions != [ ] then "rule" else "missing"}"
+      ) (builtins.filter (e: e.src == seamHead) c25PolicyIr.facts.edges);
       heads =
         map (d: d.rule.head)
-          c25PolicyIr.facts.origins.${
-            builtins.toJSON [
-              "thimble"
-              seamHead
-              "pewter"
-            ]
-          }.derivations;
+          (builtins.head
+            c25PolicyIr.facts.origins.${
+              builtins.toJSON [
+                "thimble"
+                seamHead
+                "pewter"
+              ]
+            }.promotions
+          ).derivations;
     } == {
       node = [
         {

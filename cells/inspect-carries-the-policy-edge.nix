@@ -12,7 +12,9 @@
   check = asserts (
     {
       rule = map (e: "${e.label}:${e.src}:${e.dst}") (
-        builtins.filter (e: e.origin.kind == "rule") c25PolicyIr.facts.edges
+        builtins.filter (
+          e: (e.origin.derivations != [ ] || e.origin.promotions != [ ])
+        ) c25PolicyIr.facts.edges
       );
       heads =
         map (d: d.rule.head)
@@ -25,8 +27,8 @@
           }.derivations;
     } == {
       rule = [
-        "piping:grosgrain:faille"
         "bobbin:${seamHead}:grosgrain"
+        "piping:grosgrain:faille"
         "thimble:${seamHead}:pewter"
       ];
       heads = [ pipingHead ];
