@@ -68,7 +68,10 @@ let
   door = doorOver lambdas;
   poisoned = doorOver (
     builtins.mapAttrs (
-      _: r: r // { fn = _: throw "gen-demo C174: an outer closure was re-applied"; }
+      _:
+      builtins.mapAttrs (
+        _: r: if r ? fn then r // { fn = _: throw "gen-demo C174: an outer closure was re-applied"; } else r
+      )
     ) lambdas
   );
   src = k: inputs.gen.lib.substrate.identity.hashIdentity "entity" [ "name" ] (_: k);
