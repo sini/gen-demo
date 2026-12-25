@@ -120,12 +120,13 @@ in
     && c16Assembled.nodes."hemline/placket".parent == "hemline"
     &&
       c16Assembled.nodes."hemline/placket".decls == {
-        __edges = {
-          declares = [ ];
-          members = [ ];
-        };
         description = "Aspect placket";
         key = "hemline/placket";
+      }
+    &&
+      c16Assembled.nodes."hemline/placket".labelledEdges == {
+        declares = [ ];
+        members = [ ];
       }
     # …and the guard leaf's projection is PINNED rather than left to whatever the
     # `or` fallbacks happen to produce: its `key` is its walk id (a guard record has
@@ -134,12 +135,13 @@ in
     # nested-aspect one.
     &&
       c16Assembled.nodes."stitch/trim".decls == {
-        __edges = {
-          declares = [ ];
-          members = [ ];
-        };
         description = null;
         key = "stitch/trim";
+      }
+    &&
+      c16Assembled.nodes."stitch/trim".labelledEdges == {
+        declares = [ ];
+        members = [ ];
       }
     # O3 — containment travels CHILD -> PARENT, for a guard leaf exactly as for a
     # nested aspect: the parent comes from the walk position, not from the record's
@@ -180,7 +182,7 @@ in
       ]
     # O5 — the two contributions are ONE assembly, membership globally declared.
     &&
-      c16Assembled.nodes."pewter".decls.__edges == {
+      c16Assembled.nodes."pewter".labelledEdges == {
         declares = [ ];
         members = [ "stitch" ];
       }
@@ -191,7 +193,7 @@ in
     # documented duplicate tolerance (`gen-scope/lib/graph.nix`). `aspect-bartack-barestring-edge.nix`
     # is the cell for the claim that the two positions produce the identical edge.
     &&
-      c16Assembled.nodes."bartack".decls.__edges.declares == [
+      c16Assembled.nodes."bartack".labelledEdges.declares == [
         "hemline/placket"
         (builtins.head placed)
         "hemline/placket"
