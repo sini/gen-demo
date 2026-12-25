@@ -29,7 +29,12 @@ let
       let
         view = base // s;
       in
-      lib.genAttrs domain (id: if isClean id then base.${id} else recompute accessor view id)
+      builtins.listToAttrs (
+        map (id: {
+          name = id;
+          value = if isClean id then base.${id} else recompute accessor view id;
+        }) domain
+      )
     );
 
   # bobbin -> spool -> reel: each node's weight plus its dependencies' weights.
