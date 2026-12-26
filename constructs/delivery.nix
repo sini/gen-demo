@@ -5,8 +5,11 @@
   genValues,
 }:
 let
-  pewterClasses = builtins.attrNames config.gen.composed.nodes.pewter.classes;
-  damaskClasses = builtins.attrNames config.gen.composed.nodes.damask.classes;
+  # A node's classes with content there. Every declared class is a key of `classes`, `[ ]` where the
+  # node has none, so the populated ones are read by content, never by key presence.
+  populated = n: builtins.filter (c: n.classes.${c} != [ ]) (builtins.attrNames n.classes);
+  pewterClasses = populated config.gen.composed.nodes.pewter;
+  damaskClasses = populated config.gen.composed.nodes.damask;
   stitchKeySet = builtins.attrNames config.gen.composed.aspects.stitch;
 
   # A SECOND ROUTE TO A PROJECTION, kept deliberately — and the cardinality is NO LONGER the
