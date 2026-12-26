@@ -10,13 +10,15 @@
 }:
 let
   nodes = includeProjection.nodes;
+  # Every declared class is a key, `[ ]` where the node has no content of it.
+  populated = n: builtins.filter (c: n.classes.${c} != [ ]) (builtins.attrNames n.classes);
 in
 {
   construct = [ "node-receives-what-its-aspects-include" ];
   check = asserts (
-    builtins.attrNames nodes.probe.classes == [ "nixos" ]
+    populated nodes.probe == [ "nixos" ]
     && builtins.length nodes.probe.classes.nixos == 2
-    && builtins.attrNames nodes.control.classes == [ "nixos" ]
+    && populated nodes.control == [ "nixos" ]
     && builtins.length nodes.control.classes.nixos == 1
   );
 }

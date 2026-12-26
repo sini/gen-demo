@@ -105,10 +105,15 @@ let
   changing = arm (rho values) (rhoCnf "channel");
 
   rhoName = k: if k == from then to else k;
+  # The classes with content at a node: every declared class is a key of `classes`, `[ ]` where the
+  # node has none.
   classSet =
     f: p:
     builtins.mapAttrs (
-      _: n: builtins.sort builtins.lessThan (map f (builtins.attrNames n.classes))
+      _: n:
+      builtins.sort builtins.lessThan (
+        map f (builtins.filter (c: n.classes.${c} != [ ]) (builtins.attrNames n.classes))
+      )
     ) p.nodes;
   classContent = p: builtins.mapAttrs (_: n: builtins.toJSON (renameKey to from n.classes)) p.nodes;
 in
