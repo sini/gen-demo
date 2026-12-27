@@ -25,6 +25,7 @@
       # `index/` and `README.md` (the `construct-index` cell) and the flake itself. An untracked cell is absent
       # from every `nix flake check`, so without these a failing one reads green under every command.
       readRoots = [
+        ./membership-process.sh
         ./refusals
         ./refusals.sh
         ./worktree-precommit-check.sh
@@ -40,6 +41,7 @@
         ../flake.lock
       ];
       extraModules = [
+        ./tests-process.nix
         # gen-demo is the ACCEPTANCE CORPUS, not an ecosystem library: it is absent from the
         # register roster (`gen/lib/mkGenLibs.nix`) and unreferenced by the hub, so no capability
         # sheet is owed. Recorded as a declaration rather than left silent, so the absence reads
