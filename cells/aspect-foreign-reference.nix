@@ -113,7 +113,7 @@ in
     # And the assembled view is UNMOVED by the foreign declaration: `bartack` declares
     # exactly its three checked positions. The reference was added without widening the graph.
     &&
-      c16Assembled.nodes."bartack".decls.__edges.declares == [
+      c16Assembled.nodes."bartack".labelledEdges.declares == [
         "hemline/placket"
         placed
         "hemline/placket"
