@@ -15,15 +15,16 @@ let
     twill = [ "spool" ];
     spool = [ "heddle" ];
   };
+  names = [
+    "awl"
+    "heddle"
+    "spool"
+    "twill"
+  ];
   sorted = builtins.mapAttrs (_: builtins.sort builtins.lessThan);
   cold = sorted (
     genGraph.transitiveClosure { } {
-      nodes = [
-        "awl"
-        "heddle"
-        "spool"
-        "twill"
-      ];
+      nodes = names;
       edges = id: loom.${id} or [ ];
     }
   );
@@ -37,7 +38,8 @@ let
   arrival = {
     spool = [ "heddle" ];
   };
-  join = first: second: genGraph.compose { inherit first second; };
+  over = genGraph.compose { nodes = names; };
+  join = first: second: over { inherit first second; };
   bothSided = dF: acc: genGraph.unionEdges (join dF acc) (join acc dF);
   oneSided = dF: _acc: join dF loom;
   # the answer as a set of edges, or `null` where the call refuses
