@@ -77,11 +77,22 @@ let
               ];
               aspects.weave = { loom, ... }: {
                 description = loom;
-                includes = [
-                  ({ dye, ... }: { description = dye; })
-                  "trim"
-                ]
-                ++ (if count == 1 then [ ] else [ ({ dye, ... }: { description = dye; }) ]);
+                includes =
+                  let
+                    part = { dye, ... }: { description = dye; };
+                  in
+                  if peer == "nestedFirst" then
+                    [
+                      { includes = [ part ]; }
+                      part
+                      "trim"
+                    ]
+                  else
+                    [
+                      part
+                      "trim"
+                    ]
+                    ++ (if count == 1 then [ ] else [ part ]);
               };
               aspects.trim.description = "trim";
               aspects.south.includes =
@@ -117,19 +128,22 @@ let
             // {
               right = result.right // {
                 output = result.right.output // {
-                  includes = builtins.genList (
-                    i:
+                  includes =
                     let
-                      x = builtins.elemAt result.right.output.includes i;
+                      wrap =
+                        i: x:
+                        if builtins.isString x then
+                          x
+                        else if x ? includes && !(x ? condition) then
+                          x // { includes = map (wrap i) x.includes; }
+                        else
+                          genAspects.guard (genAspects.pred.any [
+                            (genAspects.pred.has (if i == 2 && peer == "half" then "shade" else "dye"))
+                            (genAspects.pred.has "missing")
+                          ]) x.body;
+                      xs = result.right.output.includes;
                     in
-                    if builtins.isString x then
-                      x
-                    else
-                      genAspects.guard (genAspects.pred.any [
-                        (genAspects.pred.has (if i == 2 && peer == "half" then "shade" else "dye"))
-                        (genAspects.pred.has "missing")
-                      ]) x.body
-                  ) (builtins.length result.right.output.includes);
+                    builtins.genList (i: wrap i (builtins.elemAt xs i)) (builtins.length xs);
                 };
               };
             };
@@ -180,7 +194,15 @@ let
         && builtins.all same keys
         && graph.undecided == full.undecided
         && graph.itemAt "missing" == null
-        && builtins.length keys == (if peer == "half" || peer == "none" then 3 else 4)
+        &&
+          builtins.length keys == (
+            if peer == "nestedFirst" then
+              5
+            else if peer == "half" || peer == "none" then
+              3
+            else
+              4
+          )
     );
   fails = value: !(builtins.tryEval (builtins.deepSeq value true)).success;
 in
@@ -197,5 +219,6 @@ in
     && openQuestion 2 "none"
     && openQuestion 2 "half"
     && openQuestion 2 "both"
+    && openQuestion 2 "nestedFirst"
   );
 }
