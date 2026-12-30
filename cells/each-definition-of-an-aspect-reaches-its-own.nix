@@ -7,8 +7,8 @@
 #      definitions. Before, the user's part was gone without a word wherever an empty definition
 #      stood beside it.
 #   E2 an authored empty list is a definition: `pick`'s user definition writes `includes = [ ]`,
-#      which outranks the `mkDefault [ "y" ]` beside it wherever it holds, so `y` reaches `loom`
-#      alone. Before, the empty list read as no definition and `y` reached every node.
+#      which outranks the default at the user. Each host keeps its own list, even when it
+#      holds a user who supplies an empty list.
 #   E3 a node's classes are keyed by the declared classes: every node's `classes` has the key set
 #      `gusset` and `nixos`, the declaration's, and `gusset`, which no aspect fills, is `[ ]`.
 {
@@ -128,8 +128,8 @@ in
   check = asserts (
     read == {
       loom = "y";
-      warp = "k";
-      weft = "k k";
+      warp = "k y";
+      weft = "k k y";
       ann = "k";
       bob = "k";
       cat = "k";
