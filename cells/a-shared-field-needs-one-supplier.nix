@@ -15,6 +15,10 @@ let
   ];
   base = {
     nodeKinds = kinds;
+    moduleArgs = {
+      config = true;
+      lib = true;
+    };
     keySemantics.nixos.category = "class";
     aspectModules = [ (genRules.lambdasMount "lambdas") ];
   };
@@ -42,6 +46,7 @@ let
             inner = { loom, ... }: {
               label = { bobbin, ... }: { description = bobbin; };
             };
+            nixos = { bobbin, ... }: { marks = [ "class-${bobbin}" ]; };
             label = { bobbin, ... }: { description = bobbin; };
             includes = [ ({ bobbin, ... }: { nixos.marks = [ bobbin ]; }) ];
           };
@@ -144,9 +149,15 @@ in
     && builtins.toJSON narrow.pattern == builtins.toJSON { label.description = "only the loom"; }
     && !(builtins.tryEval both.entry.label.description).success
     &&
-      both.marks == {
-        red = [ "red" ];
-        blue = [ "blue" ];
+      lib.mapAttrs (_: lib.sort lib.lessThan) both.marks == {
+        red = [
+          "class-red"
+          "red"
+        ];
+        blue = [
+          "blue"
+          "class-blue"
+        ];
       }
   );
 }
