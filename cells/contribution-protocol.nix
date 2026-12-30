@@ -9,7 +9,24 @@
   c8Assembled,
   c8Permuted,
   c8Unioned,
+  genAssemble,
 }:
+let
+  layer =
+    decls:
+    (genAssemble.unionContributions { } [
+      {
+        name = "ground";
+        nodes = [ "pewter" ];
+        inherit decls;
+      }
+      {
+        name = "finish";
+        decls.pewter.tacked = true;
+      }
+    ]).decls.pewter;
+  refused = decls: !(builtins.tryEval (builtins.deepSeq (layer decls) null)).success;
+in
 {
   construct = [ "contribution-protocol" ];
   check = asserts (
@@ -39,5 +56,12 @@
         tacked = true;
       }
     && map (g: g.label) c8Unioned.edgeGraphs == [ "tacks" ]
+    &&
+      layer { pewter.spool = "linen"; } == {
+        spool = "linen";
+        tacked = true;
+      }
+    && refused { pewter = 5; }
+    && refused 5
   );
 }
