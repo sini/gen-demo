@@ -19,7 +19,11 @@ let
     "tension"
   ];
   cnf = {
-    nodeKinds = D;
+    nodeKinds = {
+      thimble = true;
+      bobbin = true;
+      tension = false;
+    };
     keySemantics.couching.category = "class";
     moduleArgs.config = true;
     aspectModules = [ (genRules.lambdasMount "lambdas") ];
