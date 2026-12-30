@@ -16,6 +16,16 @@ let
           default = "indigo";
           apply = color: { inherit color; };
         };
+        config.schema.spool.options.weave = genMerge.mkOption {
+          default = { };
+          type = genMerge.types.submodule {
+            options.label = genMerge.mkOption {
+              type = genMerge.types.str;
+              default = "twill";
+              apply = label: label + "!";
+            };
+          };
+        };
       }
     ]).spool;
   read =
@@ -38,6 +48,7 @@ in
   check = asserts (
     (read 4).ply == 4
     && (read 4).dye.color == "indigo"
+    && (read 4).weave.label == "twill!"
     && !(builtins.tryEval (read (-1)).ply).success
     && !(builtins.tryEval (read "four").ply).success
   );
