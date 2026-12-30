@@ -1,0 +1,4 @@
+{
+  title = "a part reads the argument of the entity it was asked for";
+  what = "`a-part-reads-the-argument-of-the-entity-it-was-asked-for`: thimble `pewter` contains bobbins `spool` and `reel`, and both `pewter` and `spool` declare the argument `tension`. The aspect `hem`, a function of the bobbin, includes a function of the tension. Listed by the thimble it runs once for each bobbin and reads the thimble's tension in both, though `spool` declares one of its own; listed by `spool` it reads spool's; and by a thimble that declares none it runs for its bobbin and the included function gives nothing, though the bobbin declares a tension. A module at `hem`'s class key names the tension too: where the thimble declares none, what it says without reading the tension is served, and the option that reads it is refused";
+}
