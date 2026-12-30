@@ -9,10 +9,11 @@
 # Three definition sites merged (a class-key module function, a class-key closure over `bobbin`, `config`
 # and `pkgs`, and a list-valued function at a channel key): delivered per thimble, the channel read by
 # applying it; with the first written `{ ... }:` it is a class module beside the closure, delivered alike.
-# A REQUIRED coordinate absent: `{ bobbin, config, ... }` at a static class key is declined at `faille`,
-# which still receives `seam` (den v1 drops the module and the host evaluates). BOUNDARY: the same
-# closure in a fired body (`w = { ... }: { couching = …; }`) is the applied stratum, a separate row:
-# served at `pewter`, refused at `faille`; that refusal flips to a decline when the applied-stratum row lands.
+# A REQUIRED coordinate absent: `bobbin` stands in the list `nodeKinds`, so it is a node kind, and
+# `{ bobbin, config, ... }` at a class key is a fan over no bobbin at `faille`: it gives nothing there, and
+# `faille` still receives `seam`. The same closure in a fired body (`w = { ... }: { couching = …; }`) gives
+# the same answer. An argument (a name declared `false`) that is absent is the cell
+# `a-class-module-missing-an-argument-refuses-where-it-reads-it`.
 
 {
   asserts,
@@ -100,6 +101,6 @@
         "seam"
         "w-spool"
       ]
-    && !(builtins.tryEval (builtins.deepSeq requiredAbsentFired.stitches.faille null)).success
+    && requiredAbsentFired.stitches.faille == [ "seam" ]
   );
 }
