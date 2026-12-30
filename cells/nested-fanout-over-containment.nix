@@ -14,8 +14,8 @@
 #   F3 at each tassel's own node, only that tassel (S3c: the node's binding is bound before any
 #      fan-out is tried);
 #   F4 {loom} ⊃ {fringe} delivers no fringe at the loom: the fringes sit below the tassel level, which
-#      a {fringe} aspect does not take (T1). Declined in the declared world, refused by name in the
-#      open one. At a tassel's node, its own fringe;
+#      a {fringe} aspect does not take (T1). Sloe and damson supply fringe, so its absence at the loom
+#      is decided in both worlds. At a tassel's node, its own fringe;
 #   F5 {loom} ⊃ {tassel, fringe} takes the tassel level, so it fans over the (tassel, fringe) pairs;
 #   F6 the loom's `tension` reaches a per-tassel instance as the loom's binding (K-c);
 #   F7 direct and static-hop packagings deliver the same at every node.
@@ -202,7 +202,6 @@ let
         }) nodes
       );
     };
-  refuses = v: !(builtins.tryEval (builtins.deepSeq v v)).success;
   loomT = run { member = "loomT"; };
   # the premise F2 discriminates on: the delivered tassels' identity order is the reverse of their
   # identifier order, so a list ordered by identity reads the other way
@@ -238,20 +237,27 @@ let
   f3 = loomT.marks.atA == [ "v-ta" ] && loomT.marks.atB == [ "v-tb" ];
   f4 =
     let
-      d = run { member = "loomF"; };
-      dv = d.rel.declined.nestedAt.loom.${builtins.head d.rel.reaches.loom.loomF};
+      read =
+        declared:
+        let
+          d = run {
+            member = "loomF";
+            inherit declared;
+          };
+        in
+        d.marks.loom == [ ]
+        && d.rel.declined.nestedAt.loom.${builtins.head d.rel.reaches.loom.loomF} == [ "pinF" ]
+        && d.marks.atA == [ "v-fa" ]
+        && d.marks.atB == [ "v-fb" ];
     in
-    d.marks.loom == [ ]
-    && dv == [ "pinF" ]
-    && d.marks.atA == [ "v-fa" ]
-    && d.marks.atB == [ "v-fb" ]
+    read true
+    && read false
     &&
-      refuses
-        (run {
-          member = "loomF";
-          nodes = [ "loom" ];
-          declared = false;
-        }).marks.loom;
+      (run {
+        member = "loomF";
+        nodes = [ "loom" ];
+        declared = false;
+      }).marks.loom == [ ];
   f5 =
     (run { member = "loomTF"; }).marks == {
       loom = [
