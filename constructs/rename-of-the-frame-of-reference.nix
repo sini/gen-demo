@@ -32,7 +32,18 @@ let
     a:
     renameKey from to (
       builtins.mapAttrs (
-        k: c: if builtins.isAttrs c && (c.key or null) == "${a.key}/${k}" then rhoAspect c else c
+        k: c:
+        if builtins.isAttrs c && (c.__guard or false) == true && c ? meta.keyLaws then
+          c
+          // {
+            meta = c.meta // {
+              keyLaws = renameKey from to c.meta.keyLaws;
+            };
+          }
+        else if builtins.isAttrs c && (c.key or null) == "${a.key}/${k}" then
+          rhoAspect c
+        else
+          c
       ) a
     );
   # A kind value publishes its transitive ancestors as kind values under `__kindAncestors`; each
