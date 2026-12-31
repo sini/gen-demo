@@ -16,6 +16,7 @@ let
   kinds = [
     "loom"
     "shuttle"
+    "dye"
   ];
   parents = {
     chapel = null;
@@ -39,8 +40,10 @@ let
     aspectModules = [ (genRules.lambdasMount "lambdas") ];
   };
   piece = n: { weave.marks = [ n ]; };
-  weave =
-    aspects:
+  weave = weaveIn parents;
+  # `housed` are the looms and shuttles that the entity graph knows
+  weaveIn =
+    housed: aspects:
     let
       values =
         (genMerge.evalModuleTree { } [
@@ -68,20 +71,25 @@ let
         instances =
           genAspects.instancesFor cnf values.aspects
             {
-              suppliers = lib.mapAttrs' (n: _: lib.nameValuePair (id n) { ${keyOf n} = n; }) parents;
+              suppliers =
+                lib.mapAttrs' (n: _: lib.nameValuePair (id n) { ${keyOf n} = n; }) parents
+                // lib.mapAttrs' (n: _: lib.nameValuePair (id "dye/${n}") { dye = "dye-${n}"; }) looms;
               containment = builtins.mapAttrs (n: parent: {
                 inherit parent;
                 key = keyOf n;
                 identity = id n;
                 marked = false;
                 bindings = { };
-              }) parents;
+              }) housed;
               cuts = { };
             }
             (
               builtins.mapAttrs (n: _: {
                 members = [ "pattern" ];
-                sources.loom = id n;
+                sources = {
+                  loom = id n;
+                  dye = id "dye/${n}";
+                };
               }) looms
             );
       } cnf values;
@@ -170,5 +178,13 @@ in
         pattern = each;
         knot = { ... }: piece "knot";
       } == given [ "knot" "knot" ] [ "knot" ]
+    # a function that takes each loom's own dye, below one of the loom and one that takes nothing: its instance is
+    # handed the dye alone, and speaks for its loom all the same, without an entity graph too
+    &&
+      weaveIn { } {
+        pattern = { loom, ... }: {
+          includes = [ ({ }: { includes = [ ({ dye, ... }: piece "${loom}-${dye}") ]; }) ];
+        };
+      } == given [ "chapel-dye-chapel" ] [ "market-dye-market" ]
   );
 }
