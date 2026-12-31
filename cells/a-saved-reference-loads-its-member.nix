@@ -1,4 +1,5 @@
-# A saved reference loads the member it was saved from, or it is refused.
+# A saved reference loads the member it was saved from, or it is refused. A field whose reference a hook
+# answers says so in its kind, and is saved only by a pair of its own.
 {
   asserts,
   genMerge,
@@ -15,6 +16,10 @@ let
       config.schema.studio.options = {
         lamp = field (genSchema.declarationOf "lamp");
         kiln = field (genSchema.declarationOf "kiln");
+        # "any" is no lamp's name, so a hook answers here
+        spare = field (genSchema.declarationOf "lamp") // {
+          coerce = true;
+        };
       };
     }
   ];
@@ -26,6 +31,10 @@ let
         kind = "kiln";
         fields = { inherit (kiln) name room; };
       };
+    };
+    fields.spare = {
+      encode = lamp: lamp.name;
+      decode = name: name;
     };
   } schema.studio;
   workshop =
@@ -39,8 +48,13 @@ let
           options.studios = genSchema.mkInstanceRegistry {
             refs.lamp = config.lamps;
             refs.kiln = config.kilns;
+            refs.spare = {
+              instances = config.lamps;
+              coerce = default: name: if name == "any" then config.lamps.birch else default;
+            };
           } schema.studio;
           config.lamps.amber = { };
+          config.lamps.birch = { };
           config.kilns = kilns;
           config.studios.north = studio;
         }
@@ -50,6 +64,7 @@ let
     workshop {
       lamp = "amber";
       kiln = "brick";
+      spare = "any";
     } { brick.room = "shed"; }
   );
   load = workshop (codec.json.deserialize saved);
@@ -60,6 +75,9 @@ in
   check = asserts (
     (load { brick.room = "shed"; }).kiln.room == "shed"
     && (load { brick.room = "shed"; }).lamp.name == "amber"
+    && (load { brick.room = "shed"; }).spare.name == "birch"
+    # without the pair the codec refuses, before it reads anything
+    && refused (genSchema.mkCodec { } schema.studio)
     && refused (load { brick.room = "loft"; }).kiln.name
     && refused (codec.json.deserialize ''{"lamp":"amber"}'').lamp
   );
