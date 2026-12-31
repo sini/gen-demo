@@ -11,5 +11,5 @@ in builtins.toJSON (mkProg FROZEN).atoms'
 check "T5 policy-relatum-not-in-frozen unplanted (faille frozen)" "${row_policy_relatum_not_in_frozen/FROZEN/[ \"pewter\" \"damask\" \"grosgrain\" \"faille\" ]}" 0 "" \
   "$tmpdir/policy-relatum-not-in-frozen-green.err" '["nap:pewter","piping:grosgrain:faille","scotched:pewter"]'
 check "T5 policy-relatum-not-in-frozen planted   (faille not frozen)" "${row_policy_relatum_not_in_frozen/FROZEN/[ \"pewter\" \"damask\" \"grosgrain\" ]}" 1 \
-  "gen-program: 'faille' is not in the frozen set of relata that strictly earlier passes settled, so it does not resolve" \
+  "gen-program: 'faille' is not in the frozen set handed to this pass, so it does not resolve" \
   "$tmpdir/policy-relatum-not-in-frozen-red.err"
