@@ -1,5 +1,5 @@
 # A saved reference loads the member it was saved from, or it is refused. A field whose reference a hook
-# answers says so in its kind, and is saved only by a pair of its own.
+# answers says so in its kind; it stays out of the file, and the hook is asked again.
 {
   asserts,
   genMerge,
@@ -32,10 +32,8 @@ let
         fields = { inherit (kiln) name room; };
       };
     };
-    fields.spare = {
-      encode = lamp: lamp.name;
-      decode = name: name;
-    };
+    # the file would hold the hook's answer, and not what to ask it
+    excludeFields = [ "spare" ];
   } schema.studio;
   workshop =
     studio: kilns:
@@ -67,7 +65,7 @@ let
       spare = "any";
     } { brick.room = "shed"; }
   );
-  load = workshop (codec.json.deserialize saved);
+  load = workshop (codec.json.deserialize saved // { spare = "any"; });
   refused = v: !(builtins.tryEval (builtins.deepSeq v v)).success;
 in
 {
@@ -76,7 +74,7 @@ in
     (load { brick.room = "shed"; }).kiln.room == "shed"
     && (load { brick.room = "shed"; }).lamp.name == "amber"
     && (load { brick.room = "shed"; }).spare.name == "birch"
-    # without the pair the codec refuses, before it reads anything
+    # left in, the codec refuses the kind before it reads anything
     && refused (genSchema.mkCodec { } schema.studio)
     && refused (load { brick.room = "loft"; }).kiln.name
     && refused (codec.json.deserialize ''{"lamp":"amber"}'').lamp
