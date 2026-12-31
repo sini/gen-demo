@@ -220,11 +220,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798746075,
-        "narHash": "sha256-B8N3CpQnbW7tpWd5Yxph8mJiBDnh85lbqsOaYFtFnX8=",
+        "lastModified": 1798751966,
+        "narHash": "sha256-C8t0BUeuD7pXVJfIgRXkAyMdO5YAI6lD5OBhXdSsJps=",
         "owner": "sini",
         "repo": "gen-delivery",
-        "rev": "9d1b9a8df1b09abee971adba1ce09f247a382664",
+        "rev": "18864f1d41e6494bee0a2b86e3a2a3281cb8e1cf",
         "type": "github"
       },
       "original": {
