@@ -49,6 +49,7 @@ let
       {
         suppliers.${entity "weft"}.loom = "jacquard";
         containment = { };
+        cuts = { };
       }
       {
         weft = {

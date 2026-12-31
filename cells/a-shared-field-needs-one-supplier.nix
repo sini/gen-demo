@@ -91,6 +91,7 @@ let
               marked = false;
               bindings = { };
             }) entities;
+            cuts = { };
             suppliers = lib.mapAttrs' (n: key: lib.nameValuePair (id n) { ${key} = n; }) entities;
           }
           (

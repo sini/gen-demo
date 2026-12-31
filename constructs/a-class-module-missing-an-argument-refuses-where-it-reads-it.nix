@@ -54,6 +54,7 @@ let
             {
               suppliers.${src "faille"}.thimble = "faille";
               containment = { };
+              cuts = { };
             }
             {
               faille = {

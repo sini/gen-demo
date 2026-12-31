@@ -105,6 +105,7 @@ let
   rel = genAspects.instancesFor cnf values.aspects {
     inherit suppliers;
     containment = { };
+    cuts = { };
   } scopes;
   projectWith =
     v: instances:
@@ -147,6 +148,7 @@ let
     genAspects.instancesFor cnf coldValues.aspects {
       inherit suppliers;
       containment = { };
+      cuts = { };
     } { }
   );
   # An instance-key merge, the defect parity exists to catch: every loom reads godet's `tuck` vertex.
@@ -180,6 +182,7 @@ in
               flounce = rec0 null "bolt" "flounce";
             }
             // builtins.mapAttrs (_: rec0 "flounce" "tassel") named;
+            cuts = { };
           }
           {
             flounce = {

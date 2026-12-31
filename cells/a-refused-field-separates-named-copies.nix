@@ -109,6 +109,7 @@ let
         A.instancesFor cnf tree
           {
             containment = { };
+            cuts = { };
             suppliers = {
               ${id "h"}.loom = "h";
               ${id "a"}.bobbin = "a";

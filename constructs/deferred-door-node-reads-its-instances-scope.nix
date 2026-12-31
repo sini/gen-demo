@@ -82,6 +82,7 @@ let
           ${src "pewter"}.thimble = "pewter";
         };
         containment = { };
+        cuts = { };
       }
       {
         loom = {

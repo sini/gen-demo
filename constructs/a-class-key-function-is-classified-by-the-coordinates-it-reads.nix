@@ -91,6 +91,7 @@ let
               }) thimbles
             );
             containment = { };
+            cuts = { };
           }
           (
             builtins.listToAttrs (

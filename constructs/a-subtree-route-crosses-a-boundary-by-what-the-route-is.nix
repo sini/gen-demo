@@ -77,12 +77,18 @@ let
         );
       }
     ]).config;
-  relation = genAspects.instancesFor cnf values.aspects { inherit suppliers containment; } (
-    builtins.mapAttrs (n: src: {
-      members = [ "s-${n}" ];
-      sources = src;
-    }) sources
-  );
+  relation =
+    genAspects.instancesFor cnf values.aspects
+      {
+        inherit suppliers containment;
+        cuts = { };
+      }
+      (
+        builtins.mapAttrs (n: src: {
+          members = [ "s-${n}" ];
+          sources = src;
+        }) sources
+      );
   projectOver =
     nodes: o:
     genDelivery.project ({ selectNodes = vs: vs.nodes; } // o) cnf (

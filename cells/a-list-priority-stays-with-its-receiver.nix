@@ -56,6 +56,7 @@ let
           map (n: lib.nameValuePair (id n) { ${(entity n).key} = n; }) ([ "frame" ] ++ bobbins)
         );
         containment = lib.genAttrs ([ "frame" ] ++ bobbins) entity;
+        cuts = { };
       } scopes;
       p = genDelivery.project {
         selectNodes = _: builtins.mapAttrs (_: scope: { aspects = scope.members; }) scopes;

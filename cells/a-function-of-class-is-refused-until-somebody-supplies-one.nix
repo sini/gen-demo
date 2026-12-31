@@ -121,6 +121,7 @@ let
               pewter = thimble "pewter";
               damask = thimble "damask";
             };
+            cuts = { };
           }
           (
             builtins.mapAttrs (n: members: {

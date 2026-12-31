@@ -77,6 +77,7 @@ let
       {
         inherit suppliers;
         containment = { };
+        cuts = { };
       }
       {
         warp = {

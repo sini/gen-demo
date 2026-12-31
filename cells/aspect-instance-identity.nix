@@ -146,6 +146,7 @@ let
       {
         inherit suppliers;
         inherit containment;
+        cuts = { };
       }
       {
         warpA = warp "jacquard" inherited { } [ "frame" ];
@@ -240,6 +241,7 @@ let
       {
         inherit suppliers;
         containment = { };
+        cuts = { };
       }
       {
         loomJ = {

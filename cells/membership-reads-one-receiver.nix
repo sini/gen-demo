@@ -36,6 +36,7 @@ let
       ${source "south"}.loom = "south";
     };
     containment = { };
+    cuts = { };
   } scopes;
   p = genDelivery.project {
     inherit instances;
@@ -161,6 +162,7 @@ let
           ${if count == 1 then null else source "red"}.dye = "red";
         };
         containment = { };
+        cuts = { };
       } here;
       result = genDelivery.project {
         instances = relation;

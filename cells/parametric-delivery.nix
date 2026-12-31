@@ -91,6 +91,7 @@ let
             bindings = { };
           };
         };
+        cuts = { };
       }
       {
         warp = loomed "warp";

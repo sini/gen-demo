@@ -141,6 +141,7 @@ let
           marked = false;
           bindings = own n;
         }) entities;
+        cuts = { };
       }
       (
         overAsking (n: {

@@ -65,6 +65,7 @@ let
         {
           suppliers = { };
           containment = { };
+          cuts = { };
         }
         (
           builtins.mapAttrs (_: v: {

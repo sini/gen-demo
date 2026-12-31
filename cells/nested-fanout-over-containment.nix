@@ -160,6 +160,7 @@ let
           {
             inherit suppliers;
             inherit containment;
+            cuts = { };
           }
           (
             builtins.listToAttrs (

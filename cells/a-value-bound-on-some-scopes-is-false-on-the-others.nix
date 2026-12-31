@@ -80,6 +80,7 @@ let
               pewter = thimble "pewter";
               damask = thimble "damask";
             };
+            cuts = { };
           }
           {
             pewter = {

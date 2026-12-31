@@ -61,6 +61,7 @@ let
             }) (builtins.attrNames values.hosts)
           );
           containment = { };
+          cuts = { };
         }
         (
           builtins.mapAttrs (h: v: {

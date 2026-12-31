@@ -66,6 +66,7 @@ let
         containment =
           lib.genAttrs hosts (h: entity null "host" (id "host" h))
           // builtins.mapAttrs (u: h: entity h "user" (id "user" u)) hostOf;
+        cuts = { };
       }
       (
         lib.genAttrs nodes (n: {
