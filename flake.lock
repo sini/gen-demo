@@ -100,11 +100,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798721428,
-        "narHash": "sha256-08AFNiB27RfGIAGnkNHfU7Nz842n2YLjsX+l2KVUi08=",
+        "lastModified": 1798722420,
+        "narHash": "sha256-ctS+Irt0DOy16LTqgE3+DhHe8Hnqwht7kHHWU9ycB/E=",
         "owner": "sini",
         "repo": "gen-aspects",
-        "rev": "5ead30b6110a8fa856bf4228b94a3981e5656c62",
+        "rev": "5ce6f3877c8d3f2e1e97ec28a3caa80f198aa328",
         "type": "github"
       },
       "original": {
@@ -220,11 +220,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798721455,
-        "narHash": "sha256-lWyDpgDrWNyryv/cds03ZadvOGeQUNlhbAlPuWCGqEU=",
+        "lastModified": 1798722437,
+        "narHash": "sha256-3SycXGOtSo/Kwm+ERJn2qBICTt73NepjreYZZ6PQdNk=",
         "owner": "sini",
         "repo": "gen-delivery",
-        "rev": "0d60a3e4a7bcd229106626d9ebda9b0e218866b7",
+        "rev": "3d7087d0a65866ad0944535175cc718da7853588",
         "type": "github"
       },
       "original": {
