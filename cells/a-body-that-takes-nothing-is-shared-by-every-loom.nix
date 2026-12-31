@@ -16,7 +16,10 @@ let
     "chapel"
     "market"
   ];
-  kinds = [ "loom" ];
+  kinds = [
+    "loom"
+    "shuttle"
+  ];
   base = {
     nodeKinds = kinds;
     keySemantics.weave.category = "class";
@@ -27,10 +30,12 @@ let
     aspectModules = [ (genRules.lambdasMount "lambdas") ];
   };
   piece = n: { weave.marks = [ n ]; };
-  # `aspects`, each loom listing what `lists` gives it: how many instances the looms have together, what is
-  # woven at each, and how many pieces a loom alone is asked to list.
-  weaveAs =
-    lists: aspects:
+  # `aspects`, each loom listing what `lists` gives it, with the shuttles `shuttles.<loom>` at it: how many
+  # instances the looms have together, what is woven at each, the aspects that carry it by the loom's graph,
+  # and how many pieces a loom alone is asked to list.
+  weaveAs = weaveWith { };
+  weaveWith =
+    shuttles: lists: aspects:
     let
       values =
         (genMerge.evalModuleTree { } [
@@ -56,8 +61,21 @@ let
       instances =
         genAspects.instancesFor cnf values.aspects
           {
-            suppliers = builtins.listToAttrs (map (n: lib.nameValuePair (id n) { loom = n; }) looms);
-            containment = { };
+            suppliers = builtins.listToAttrs (
+              map (n: lib.nameValuePair (id n) { loom = n; }) looms
+              ++ map (n: lib.nameValuePair (id n) { shuttle = n; }) (lib.concatLists (lib.attrValues shuttles))
+            );
+            containment =
+              let
+                entity = parent: key: n: {
+                  inherit parent key;
+                  identity = id n;
+                  marked = false;
+                  bindings = { };
+                };
+              in
+              lib.genAttrs looms (entity null "loom")
+              // lib.concatMapAttrs (loom: ns: lib.genAttrs ns (entity loom "shuttle")) shuttles;
             cuts = { };
           }
           (
@@ -74,12 +92,8 @@ let
           });
         inherit instances;
       } cnf values;
-    in
-    {
-      instances = builtins.length (builtins.attrNames instances.instantiates);
-      reached = n: builtins.length (lib.concatLists (lib.attrValues instances.byNode.${n}.reaches));
-      woven = lib.genAttrs looms (
-        n:
+      marksOf =
+        modules:
         lib.sort lib.lessThan
           (genMerge.evalModuleTree { } (
             [
@@ -89,8 +103,17 @@ let
                 };
               }
             ]
-            ++ projected.nodes.${n}.classes.weave
-          )).config.marks
+            ++ modules
+          )).config.marks;
+      graph = projected.membershipGraph;
+      entriesAt = n: map (i: (graph.${n}.itemAt i).entry) (builtins.attrNames graph.${n}.items);
+    in
+    {
+      instances = builtins.length (builtins.attrNames instances.instantiates);
+      reached = n: builtins.length (lib.concatLists (lib.attrValues instances.byNode.${n}.reaches));
+      woven = lib.genAttrs looms (n: marksOf projected.nodes.${n}.classes.weave);
+      asked = lib.genAttrs looms (
+        n: marksOf (builtins.filter (v: v != null) (map (e: e.weave or null) (entriesAt n)))
       );
     };
   bothList = weaveAs (_: [ "border" ]);
@@ -107,6 +130,33 @@ let
   broken = weaveAs (n: if n == "chapel" then [ "border" ] else [ "hem" ]) {
     border = { ... }: throw "the border was opened";
     hem = { ... }: piece "hem";
+  };
+  # the chapel has two shuttles, and the border stands there once for each; both name one knot
+  knotted =
+    knot:
+    let
+      s =
+        weaveWith
+          {
+            chapel = [
+              "bone"
+              "horn"
+            ];
+          }
+          (n: if n == "chapel" then [ "border" ] else [ "hem" ])
+          {
+            inherit knot;
+            border = { shuttle, ... }: { includes = [ "knot" ]; };
+            hem = piece "hem";
+          };
+    in
+    {
+      woven = s.woven.chapel;
+      asked = s.asked.chapel;
+    };
+  times = marks: {
+    woven = marks;
+    asked = marks;
   };
 in
 {
@@ -135,6 +185,17 @@ in
         instances = 3;
         woven = lib.genAttrs looms (n: [ "name-${n}" ]);
       }
+    # A knot that takes nothing is one knot, though two shuttles bring it: it is tied once, as a knot that is no
+    # function is. While `{ ... }:` was an instance for each shuttle, it was tied twice.
+    && knotted ({ ... }: piece "knot") == times [ "knot" ]
+    && knotted ({ }: piece "knot") == times [ "knot" ]
+    && knotted (piece "knot") == times [ "knot" ]
+    # to have one for each shuttle, the knot names the shuttle
+    &&
+      knotted ({ shuttle, ... }: piece "knot") == times [
+        "knot"
+        "knot"
+      ]
     # the market does not list the broken border, and is not stopped by it; the chapel is
     && broken.reached "market" == 1
     && !(builtins.tryEval (broken.reached "chapel")).success
