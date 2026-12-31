@@ -21,6 +21,7 @@ row_node_bindings_agree_on_every_branch='let
       cloth = { key = "fabric"; identity = fabric; parent = null; marked = false; bindings.dye = blue; };
       frame = { key = "loom"; identity = loom; inherit parent; marked = false; bindings.dye = red; };
     };
+    cuts = { };
   } { piece = { members = [ ]; sources = { inherit fabric loom; dye = red; }; }; }).innermost.piece;
   green = builtins.toJSON (read "cloth");
   planted = builtins.toJSON (read null);

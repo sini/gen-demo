@@ -32,7 +32,7 @@ row_over_listed_instance_relation_meets_the_projection_parity_door='let
   r = genAspects.instancesFor cnf aspects { suppliers = { ${entity "warp"}.loom = "jacquard"; ${entity "twill"}.loom = "jacquard"; ${entity "boat"}.shuttle = "boat"; }; containment = {
       twill = { parent = null; key = "loom"; identity = entity "twill"; marked = false; bindings = { }; };
       boat = { parent = "twill"; key = "shuttle"; identity = entity "boat"; marked = false; bindings = { }; };
-    }; } {
+    }; cuts = { }; } {
       warp = { members = [ "frame" ]; sources.loom = entity "warp"; };
       twill = { members = [ "bobbin" ]; sources.loom = entity "twill"; };
     };

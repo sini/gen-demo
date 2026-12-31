@@ -29,7 +29,7 @@ row_a_class_module_missing_an_argument_refuses_where_it_reads_it='let
   node = (genDelivery.project {
     selectNodes = _: { faille.aspects = [ "hem" ]; };
     instances = genAspects.instancesFor cnfR values.aspects
-      { suppliers.${faille}.thimble = "faille"; containment = { }; }
+      { suppliers.${faille}.thimble = "faille"; containment = { }; cuts = { }; }
       { faille = { members = [ "hem" ]; sources.thimble = faille; }; };
   } cnfR values).nodes.faille;
   couched = (genMerge.evalModuleTree { } ([ { freeformType = genMerge.types.lazyAttrsOf genMerge.types.anything; } ] ++ node.classes.couching or [ ])).config;
