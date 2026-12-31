@@ -9,6 +9,9 @@
 #      where the class's own module system hands it the argument (the framework lists it in `moduleArgs`).
 #   D4 another loom has a class and this thimble has none: `trim` is for that loom, and gives nothing here.
 #   D5 `chalk` is the framework's own name. Nobody supplies one, so a function of it gives nothing.
+#   D6 whether anybody has a class is asked for a function that lacks one, and for nothing else. Beside a
+#      supplier that cannot be read, a question about the name and a function that has one are served, in
+#      what the thimble receives and in the steps of its membership graph.
 {
   asserts,
   genAspects,
@@ -42,12 +45,13 @@ let
     marked = false;
     bindings = { };
   };
-  # What `pewter` receives, and `damask` beside it, which lists `plain` alone. `held`: who has a class.
-  stitches =
+  # `pewter` lists `hem`, and `damask` beside it lists `plain` alone. `held`: who has a class.
+  projectedOf =
     {
       defs,
       held ? { },
       handed ? false,
+      others ? { },
     }:
     let
       cnf0 = cnfOf handed;
@@ -88,45 +92,59 @@ let
         pewter = [ "hem" ];
         damask = [ "plain" ];
       };
-      projected = genDelivery.project {
-        selectNodes = _: builtins.mapAttrs (_: aspects: { inherit aspects; }) members;
-        instances =
-          genAspects.instancesFor cnf values.aspects
-            {
-              suppliers = {
-                ${entity "faille"}.loom = "faille";
-                ${entity "pewter"}.thimble = "pewter";
-                ${entity "damask"}.thimble = "damask";
-              }
-              // builtins.listToAttrs (
-                map (c: {
-                  name = entity c;
-                  value.class = c;
-                }) (builtins.attrValues held)
-              );
-              containment = {
-                faille = {
-                  parent = null;
-                  key = "loom";
-                  identity = entity "faille";
-                  marked = false;
-                  bindings = { };
-                };
-                pewter = thimble "pewter";
-                damask = thimble "damask";
-              };
+    in
+    genDelivery.project {
+      selectNodes = _: builtins.mapAttrs (_: aspects: { inherit aspects; }) members;
+      instances =
+        genAspects.instancesFor cnf values.aspects
+          {
+            suppliers = {
+              ${entity "faille"}.loom = "faille";
+              ${entity "pewter"}.thimble = "pewter";
+              ${entity "damask"}.thimble = "damask";
             }
-            (
-              builtins.mapAttrs (n: members: {
-                inherit members;
-                sources = {
-                  loom = entity "faille";
-                  thimble = entity n;
-                }
-                // (if held ? ${n} then { class = entity held.${n}; } else { });
-              }) members
-            );
-      } cnf values;
+            // builtins.listToAttrs (
+              map (c: {
+                name = entity c;
+                value.class = c;
+              }) (builtins.attrValues held)
+            )
+            // others;
+            containment = {
+              faille = {
+                parent = null;
+                key = "loom";
+                identity = entity "faille";
+                marked = false;
+                bindings = { };
+              };
+              pewter = thimble "pewter";
+              damask = thimble "damask";
+            };
+          }
+          (
+            builtins.mapAttrs (n: members: {
+              inherit members;
+              sources = {
+                loom = entity "faille";
+                thimble = entity n;
+              }
+              // (if held ? ${n} then { class = entity held.${n}; } else { });
+            }) members
+          );
+    } cnf values;
+  # The steps of `pewter`'s membership graph can be read.
+  walks =
+    args:
+    let
+      g = (projectedOf args).membershipGraph.pewter;
+    in
+    (builtins.tryEval (builtins.deepSeq (map (k: (g.itemAt k).successors) g.roots) true)).success;
+  # What the two receive.
+  stitches =
+    args:
+    let
+      handed = args.handed or false;
     in
     builtins.mapAttrs (
       _: node:
@@ -147,7 +165,7 @@ let
         );
       in
       if r.success then r.value else "refused"
-    ) projected.nodes;
+    ) (projectedOf args).nodes;
 
   trim = { class, ... }: stitch "trim-${class}";
   spellings = part: {
@@ -204,6 +222,22 @@ let
       }).pewter == [ "trim-couching" ];
   d4 = pewter (everySpelling trim { elsewhere = "lace"; }) == without;
   d5 = pewter (everySpelling ({ chalk, ... }: stitch "chalk") { }) == without;
+  beside = args: args // { others.unread = throw "a supplier nobody asked for"; };
+  question = beside {
+    defs.hem = genAspects.guard (genAspects.pred.not (genAspects.pred.has "class")) (stitch "edge");
+  };
+  having = beside {
+    defs.hem = trim;
+    held.pewter = "lace";
+  };
+  lacking = beside { defs.hem = trim; };
+  d6 =
+    (stitches question).pewter == [ "edge" ]
+    && walks question
+    && (stitches having).pewter == [ "trim-lace" ]
+    && walks having
+    && (stitches lacking).pewter == "refused"
+    && !(walks lacking);
 in
 {
   construct = [ "a-function-of-class-is-refused-until-somebody-supplies-one" ];
@@ -213,6 +247,7 @@ in
     d3
     d4
     d5
+    d6
     ;
-  check = asserts (d1 && d2 && d3 && d4 && d5);
+  check = asserts (d1 && d2 && d3 && d4 && d5 && d6);
 }
