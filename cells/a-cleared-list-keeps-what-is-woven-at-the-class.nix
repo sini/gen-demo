@@ -1,0 +1,70 @@
+# The knot weaves a mark for a shuttle, with a function at the class key, and lists a fringe. For bone somebody clears the
+# list. The fringe is gone for bone and the mark stays: it is content of the class and no part of the list. Who forces the
+# class takes the mark, and a knot that lists nothing leaves the default list of another definition alone.
+{
+  asserts,
+  genAspects,
+  genDelivery,
+  genMerge,
+  genRules,
+  inputs,
+  lib,
+}:
+let
+  inherit
+    (import ../fixtures/asked-for.nix {
+      inherit
+        genAspects
+        genDelivery
+        genMerge
+        genRules
+        inputs
+        lib
+        ;
+    })
+    names
+    piece
+    weave
+    ;
+  inherit (genMerge) mkDefault mkForce;
+  mark = {
+    weave = { shuttle, ... }: { marks = [ "mark-${shuttle}" ]; };
+  };
+  fringe = { shuttle, ... }: piece "fringe-${shuttle}";
+  woven =
+    members: at: first: second:
+    (weave {
+      inherit at members;
+      pieces = [
+        {
+          pattern = { shuttle, ... }: names [ "knot" ];
+          inherit fringe;
+          knot = first;
+        }
+        { knot = second; }
+      ];
+    }).has;
+  knot = { loom, ... }: mark // names [ "fringe" ];
+  cleared = { shuttle, ... }: { includes = if shuttle == "bone" then mkForce [ ] else [ ]; };
+  forced =
+    { shuttle, ... }: if shuttle == "bone" then { weave = mkForce { marks = [ "plain" ]; }; } else { };
+in
+{
+  construct = [ "a-cleared-list-keeps-what-is-woven-at-the-class" ];
+  check = asserts (
+    woven [ "pattern" ] "chapel" knot cleared == "fringe-horn mark-bone mark-horn"
+    && woven [ "pattern" ] "bone" knot cleared == "mark-bone"
+    && woven [ "knot" ] "bone" knot cleared == "mark-bone"
+    # cleared for the loom itself, and by a plain definition
+    &&
+      woven [ "knot" ] "chapel" knot ({ loom, ... }: { includes = mkForce [ ]; }) == "mark-bone mark-horn"
+    && woven [ "knot" ] "chapel" knot { includes = mkForce [ ]; } == "mark-bone mark-horn"
+    # bone's own class value takes the mark, and leaves the list
+    && woven [ "pattern" ] "chapel" knot forced == "fringe-bone fringe-horn mark-horn plain"
+    # the knot lists nothing, so the default list stands
+    &&
+      woven [ "knot" ] "chapel" ({ loom, ... }: mark) (
+        { loom, ... }: { includes = mkDefault [ "fringe" ]; }
+      ) == "fringe-bone fringe-horn mark-bone mark-horn"
+  );
+}
