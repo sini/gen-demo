@@ -152,13 +152,17 @@ let
       ];
   d2 = refuses (marksOf p "bare");
   warpI = builtins.head r.reaches.warp.selvage;
+  wrongEdge = edges: edges // { ${warpI} = [ "pick" ]; };
   d3 =
     refuses (
       marksOf (projectWith (
         r
         // {
-          instantiates = r.instantiates // {
-            ${warpI} = [ "pick" ];
+          instantiates = wrongEdge r.instantiates;
+          byNode = r.byNode // {
+            warp = r.byNode.warp // {
+              instantiates = wrongEdge r.byNode.warp.instantiates;
+            };
           };
         }
       )) "warp"
