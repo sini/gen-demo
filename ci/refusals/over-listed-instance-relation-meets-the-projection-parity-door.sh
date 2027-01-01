@@ -40,7 +40,20 @@ row_over_listed_instance_relation_meets_the_projection_parity_door='let
     [ { freeformType = genMerge.types.lazyAttrsOf genMerge.types.anything; } ]
     ++ (genDelivery.project { selectNodes = v: v.hosts; inherit instances; } cnf { inherit aspects; hosts = { warp.aspects = [ "frame" ]; twill.aspects = [ "bobbin" ]; }; }).nodes.warp.classes.nixos
   )).config.marks;
-  overlisted = r // { reaches = r.reaches // { warp = r.reaches.warp // { inherit (r.reaches.twill) nap; }; }; };
+  warp = r.byNode.warp;
+  twill = r.byNode.twill;
+  nap = builtins.head twill.reaches.nap;
+  overlisted = r // {
+    reaches = r.reaches // { warp = r.reaches.warp // { inherit (r.reaches.twill) nap; }; };
+    byNode = r.byNode // {
+      warp = warp // {
+        reaches = warp.reaches // { inherit (twill.reaches) nap; };
+        vertices = warp.vertices // { ${nap} = twill.vertices.${nap}; };
+        instantiates = warp.instantiates // { ${nap} = twill.instantiates.${nap}; };
+        sites = warp.sites // { ${nap} = twill.sites.${nap}; };
+      };
+    };
+  };
   green = builtins.toJSON (builtins.sort builtins.lessThan (marksOf r));
   planted = builtins.toJSON (marksOf overlisted);
 in BODY'
