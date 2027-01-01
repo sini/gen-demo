@@ -1,4 +1,9 @@
-{ asserts, genProgram }:
+{
+  asserts,
+  genProgram,
+  genAlgebra,
+  inputs,
+}:
 let
   thread = name: builtins.substring 0 0 (builtins.toFile name name) + "thread";
   warp = thread "warp";
@@ -33,24 +38,65 @@ let
       promote = text;
     }
   ];
+  solve =
+    rules:
+    genProgram.ruleEdges (genProgram.model {
+      program = genProgram.program cloth rules;
+      interpretation = [ ];
+      complete = true;
+      prior = null;
+    }) rules;
+  t = (genAlgebra.term inputs.gen.lib.substrate.identity.hashIdentity).term;
+  member =
+    kind:
+    genProgram.emit {
+      ctor = "member";
+      inherit kind;
+      payload = { };
+    };
+  names = {
+    fact = v: {
+      head = "woven";
+      relata = cloth;
+      label = v.kind;
+    };
+    abnormal = _: {
+      head = "snag";
+      relata = [ ];
+    };
+  };
   read =
     a: b:
     let
-      rules = declare a ++ declare b;
-      model = genProgram.model {
-        program = genProgram.program cloth rules;
-        interpretation = [ ];
-        complete = true;
-        prior = null;
+      edges = solve (declare a ++ declare b);
+      body = genProgram.body {
+        name = "weave";
+        declared = null;
+        clauses = [
+          (member a)
+          (member b)
+        ];
       };
-      edges = genProgram.ruleEdges model rules;
+      fired = genProgram.instanceDeclarations names [
+        {
+          inherit body;
+          context = { };
+          at = "loom";
+          when = t.always;
+        }
+      ];
+      woven = (solve fired.declarations).reached;
     in
     builtins.length edges.reached == 1
     && builtins.length edges.promoted == 1
     && kept (builtins.head edges.reached).label
     && kept (builtins.head edges.promoted).kind
     && builtins.length edges.declined == 1
-    && kept (builtins.head edges.declined).label;
+    && kept (builtins.head edges.declined).label
+    && builtins.length (builtins.attrNames fired.firings) == 1
+    && kept (builtins.head (builtins.attrValues fired.firings)).kind
+    && builtins.length woven == 1
+    && kept (builtins.head woven).label;
 in
 {
   construct = [ "agreeing-rules-keep-both-store-dependencies" ];
