@@ -1,4 +1,4 @@
 {
   title = "a list priority stays with its receiver";
-  what = "The red bobbin forces trim while blue lists hem. The loom keeps its own finish route to both bobbins. The content graph shows the same routes whether the loom and red bobbin are inspected together or separately.";
+  what = "The red bobbin forces trim while blue lists hem. The loom keeps its own finish route, to blue alone. The content graph shows the same routes whether the loom and red bobbin are inspected together or separately.";
 }

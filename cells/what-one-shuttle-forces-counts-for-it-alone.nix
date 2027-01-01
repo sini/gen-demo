@@ -1,6 +1,6 @@
 # The loom's definition of the knot lists a fringe, horn's definition forces another list. What horn forces counts for horn:
-# bone keeps the fringe, and so does the loom where it lists the knot itself. What horn leaves out is left out for horn
-# alone, too.
+# bone keeps the fringe, and where the loom lists the knot itself, the loom keeps it for bone. What horn leaves out is left
+# out for horn alone, too.
 {
   asserts,
   genAspects,
@@ -51,7 +51,7 @@ in
   construct = [ "what-one-shuttle-forces-counts-for-it-alone" ];
   check = asserts (
     woven [ "pattern" ] hornForces == "bead-horn fringe-bone"
-    && woven [ "pattern" "knot" ] hornForces == "bead-horn fringe-bone fringe-horn"
+    && woven [ "pattern" "knot" ] hornForces == "bead-horn fringe-bone"
     && woven [ "pattern" ] hornOmits == "fringe-bone"
     # bone alone asks: what horn says of a knot that it did not ask for brings horn nothing
     && wovenFor (shuttle: shuttle == "bone") [ "pattern" ] hornForces == "fringe-bone"

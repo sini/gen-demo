@@ -26,7 +26,7 @@ let
     marked = false;
     bindings = { };
   };
-  # The loom's independently listed finish applies to both bobbins.
+  # The loom lists the finish for its bobbins. Red forces its own list, so the loom's brings red nothing.
   aspects =
     (genMerge.evalModuleTree { } [
       { options.aspects = (genAspects.mkAspectSchema cnf).mkAspectOption { }; }
@@ -97,10 +97,7 @@ in
   construct = [ "a-list-priority-stays-with-its-receiver" ];
   check = asserts (
     together.frame == {
-      "weave/frame" = [
-        "finish/blue"
-        "finish/red"
-      ];
+      "weave/frame" = [ "finish/blue" ];
       "weave/red" = [ "trim/static" ];
       "weave/blue" = [ "hem/static" ];
     }
