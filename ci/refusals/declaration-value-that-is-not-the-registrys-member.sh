@@ -35,7 +35,7 @@ check "T5 declaration-value-that-is-not-the-registrys-member unplanted (the memb
   "${row_declaration_value_that_is_not_the_registrys_member/BODY/green}" 0 "" "$tmpdir/declaration-value-that-is-not-the-registrys-member-green.err" 'gilded'
 check "T5 declaration-value-that-is-not-the-registrys-member planted   (a key-overridden member is refused as a non-member)" \
   "${row_declaration_value_that_is_not_the_registrys_member/BODY/red}" 1 \
-  "ref field 'tip' on kind 'lacet': declaration 'gilt' is not a member of the registry (available: 'gilt')" \
+  "ref field 'tip' on kind 'lacet': declaration 'gilt' declared at \`aglets.gilt' is not a member of the registry. It was declared there, but an identity field is not the entry's: the value was edited, or \`derive\` changed the entry. Write the key \"gilt\" to select the bound entry" \
   "$tmpdir/declaration-value-that-is-not-the-registrys-member-red.err"
 check "T5 declaration-value-that-is-not-the-registrys-member catchable  (the refusal is caught by tryEval, not an abort)" \
   "${row_declaration_value_that_is_not_the_registrys_member/BODY/caught}" 0 "" "$tmpdir/declaration-value-that-is-not-the-registrys-member-catch.err" 'CAUGHT'
