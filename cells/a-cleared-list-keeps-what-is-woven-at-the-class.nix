@@ -59,6 +59,13 @@ in
     &&
       woven [ "knot" ] "chapel" knot ({ loom, ... }: { includes = mkForce [ ]; }) == "mark-bone mark-horn"
     && woven [ "knot" ] "chapel" knot { includes = mkForce [ ]; } == "mark-bone mark-horn"
+    # On the bare path, plain definitions also keep the list and the class independent.
+    &&
+      woven [ "knot" ] "chapel" (mark // { includes = mkForce [ "fringe" ]; }) { }
+      == "fringe-bone fringe-horn mark-bone mark-horn"
+    &&
+      woven [ "knot" ] "chapel" mark { includes = mkDefault [ "fringe" ]; }
+      == "fringe-bone fringe-horn mark-bone mark-horn"
     # bone's own class value takes the mark, and leaves the list
     && woven [ "pattern" ] "chapel" knot forced == "fringe-bone fringe-horn mark-horn plain"
     # the knot lists nothing, so the default list stands
