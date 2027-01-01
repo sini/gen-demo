@@ -44,6 +44,11 @@ let
         { knot = second; }
       ];
     }).has;
+  byBobbin = {
+    includes = mkForce [ ];
+    weave = { bobbin, ... }: { marks = [ "thread-${bobbin}" ]; };
+  };
+  byShuttle = { shuttle, ... }: piece "plain-${shuttle}";
   knot = { loom, ... }: mark // names [ "fringe" ];
   cleared = { shuttle, ... }: { includes = if shuttle == "bone" then mkForce [ ] else [ ]; };
   forced =
@@ -66,6 +71,9 @@ in
     &&
       woven [ "knot" ] "chapel" mark { includes = mkDefault [ "fringe" ]; }
       == "fringe-bone fringe-horn mark-bone mark-horn"
+    # Only bone has a bobbin. Both shuttles get their own plain mark.
+    && woven [ "knot" ] "horn" byBobbin byShuttle == "plain-horn"
+    && woven [ "knot" ] "bone" byBobbin byShuttle == "plain-bone thread-silk"
     # bone's own class value takes the mark, and leaves the list
     && woven [ "pattern" ] "chapel" knot forced == "fringe-bone fringe-horn mark-horn plain"
     # the knot lists nothing, so the default list stands
