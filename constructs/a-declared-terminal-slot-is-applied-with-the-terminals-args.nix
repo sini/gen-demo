@@ -45,10 +45,13 @@ let
       "lambdas"
     ];
     aspectPaths = [
-      [
-        "loom"
-        "aspects"
-      ]
+      {
+        path = [
+          "loom"
+          "aspects"
+        ];
+        retainsLifts = false;
+      }
     ];
     rulePaths = [
       {
