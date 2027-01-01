@@ -30,7 +30,7 @@ row_a_forward_relay_refusal_at_depth_is_refused_by_name='let
   terminals.c = { modules, ... }: (lib.evalModules { modules = [ recv ] ++ modules; }).config.spools;
   projected = {
     nodes = lib.genAttrs (map tn (hops ++ [ d ])) (n: { bindings.node.name = n; classes.c = [ { spools.${n}.thread = n; } ]; });
-    occurrenceIds = lib.genAttrs (map tn (hops ++ [ d ])) (_: { c = [ "own" ]; });
+    instanceIds = lib.genAttrs (map tn (hops ++ [ d ])) (_: { c = [ "own" ]; });
   };
   at = foot: (genDelivery.realize { } terminals (genDelivery.forward {
     routes.c = builtins.listToAttrs (map (i: { name = tn (i + 1); value = [ (hop i (if i == 0 then foot else [ ])) ]; }) hops);

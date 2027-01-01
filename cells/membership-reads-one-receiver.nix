@@ -169,7 +169,7 @@ let
         selectNodes = _: builtins.mapAttrs (_: scope: { aspects = scope.members; }) here;
       } settings cfg;
       graph = result.membershipGraph.north;
-      full = result.occurrenceGraph.north;
+      full = result.contentGraph.north;
       first = graph.itemAt (builtins.head graph.roots);
       holder = builtins.head first.successors;
       trim = builtins.elemAt first.successors 1;

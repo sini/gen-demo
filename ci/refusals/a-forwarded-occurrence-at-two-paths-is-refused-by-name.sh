@@ -1,6 +1,6 @@
 # shellcheck shell=bash
-# ── a forwarded occurrence reaching one target at two paths is refused BY NAME (ADR-0025 item 1, ADR-0032 ruling 2) ──
-# The shape `forwarded-merges-carrying-a-path-deliver-at-depth` reads, cut to one merge: `s` owns the occurrence
+# ── a forwarded instance reaching one target at two paths is refused BY NAME (ADR-0025 item 1, ADR-0032 ruling 2) ──
+# The shape `forwarded-merges-carrying-a-path-deliver-at-depth` reads, cut to one merge: `s` owns the instance
 # `os`, relayed s -> m at the root and m -> x, m -> y at the root; `t` takes x at [ "sub" ] and y at a second path.
 # The planted arm puts y at [ "other" ], so `os` arrives at `t` at two paths and the read must end in `forward`'s own
 # refusal text, catchably. The unplanted arm puts y at [ "sub" ] too and reads `os` delivered once under `sub`, so a
@@ -35,7 +35,7 @@ row_a_forwarded_occurrence_at_two_paths_is_refused_by_name='let
       bindings.node.name = n;
       classes.c = if n == "s" then [ { spools.s.thread = "s"; } ] else [ ];
     });
-    occurrenceIds = lib.genAttrs [ "s" "m" "x" "y" "t" ] (n: { c = if n == "s" then [ "os" ] else [ ]; });
+    instanceIds = lib.genAttrs [ "s" "m" "x" "y" "t" ] (n: { c = if n == "s" then [ "os" ] else [ ]; });
   };
   at = py: (genDelivery.realize { } terminals (genDelivery.forward {
     routes.c = {
@@ -54,7 +54,7 @@ check "T5 a-forwarded-occurrence-at-two-paths-is-refused-by-name unplanted (both
   "$tmpdir/a-forwarded-occurrence-at-two-paths-is-refused-by-name-green.err" 's'
 check "T5 a-forwarded-occurrence-at-two-paths-is-refused-by-name planted   (the relays at [ \"sub\" ] and [ \"other\" ]: refused by name)" \
   "${row_a_forwarded_occurrence_at_two_paths_is_refused_by_name/BODY/planted}" 1 \
-  "gen-delivery: forward: occurrence [\"s\",\"c\",\"os\"] arrives at target c.t at 2 paths (sub, other; routes x/a, y/b)" \
+  "gen-delivery: forward: instance [\"s\",\"c\",\"os\"] arrives at target c.t at 2 paths (sub, other; routes x/a, y/b)" \
   "$tmpdir/a-forwarded-occurrence-at-two-paths-is-refused-by-name-red.err"
 check "T5 a-forwarded-occurrence-at-two-paths-is-refused-by-name catchable  (the refusal is caught by tryEval, not an abort)" \
   "${row_a_forwarded_occurrence_at_two_paths_is_refused_by_name/BODY/caught}" 0 "" \

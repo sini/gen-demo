@@ -87,7 +87,7 @@ let
           ) graph.roots
         );
     in
-    builtins.mapAttrs (_: read) p.occurrenceGraph;
+    builtins.mapAttrs (_: read) p.contentGraph;
   together = inspect [
     "frame"
     "red"
