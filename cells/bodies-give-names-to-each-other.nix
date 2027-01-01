@@ -189,10 +189,13 @@ let
   selvage = { ... }: [ (say "selvage") ];
 
   # A registered function that two bodies hand round: Gen can see that it is one.
-  shift = genAlgebra.mkIntensional hashIdentity {
-    revision = "1";
-    members.by = a: (n: n + a.by);
-  } "by" { by = 2; };
+  shiftBy =
+    by:
+    genAlgebra.mkIntensional hashIdentity {
+      revision = "1";
+      members.by = a: (n: n + a.by);
+    } "by" { inherit by; };
+  shift = shiftBy 2;
 
   # Two names with two values each; `drain` waits for a chain of names and leaves one giver of each.
   pairs = {
@@ -375,6 +378,20 @@ in
         drain = { ... }: [ (strike "spindle") ];
       } == {
         cellar = sure [ ];
+        loft = sure [ "3" ];
+      }
+    # the same inside a set, which two bodies give and each that hands it on writes anew, function and all: the
+    # second giver stands where the first is suppressed, and the circle settles
+    &&
+      at2 {
+        spindle = { ... }: [ (give { yarn.turn = shiftBy 2; }) ];
+        whorl = { ... }: [ (give { yarn.turn = shiftBy 2; }) ];
+        there = { yarn, ... }: [ (give { spun.turn = shiftBy yarn.turn.args.by; }) ];
+        back = { spun, ... }: [ (give { yarn.turn = shiftBy spun.turn.args.by; }) ];
+        reel = { yarn, ... }: [ (say (toString (yarn.turn 1))) ];
+        drain = { ... }: [ (strike "spindle") ];
+      } == {
+        cellar = sure [ "3" ];
         loft = sure [ "3" ];
       }
     # two names with two values each: the pair that survives is there once, built and asked alike, and an open
