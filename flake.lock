@@ -486,11 +486,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798781236,
-        "narHash": "sha256-i0Nu23bf5g4I0lIN8ScbNeV80vV/2AsdstXfD31pOQU=",
+        "lastModified": 1798797904,
+        "narHash": "sha256-ulBoZqEoYmTYpPx33FmXZe5qkDxaTP5wYwTW2dgqscc=",
         "owner": "sini",
         "repo": "gen-program",
-        "rev": "d21b38e679e182b4ee9235e66844f7ca45bd59e1",
+        "rev": "72bbefcdea8235bb64810e82926f1da10b1f6aa3",
         "type": "github"
       },
       "original": {
