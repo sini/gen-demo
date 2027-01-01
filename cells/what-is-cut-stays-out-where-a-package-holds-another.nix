@@ -21,6 +21,11 @@ let
     in
     base
     // {
+      # a piece that is a package holds the keys of one
+      freeformKeys = base.freeformKeys ++ [
+        "type"
+        "outPath"
+      ];
       keySemantics = base.keySemantics // {
         without.category = "cut";
       };
