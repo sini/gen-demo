@@ -154,6 +154,28 @@ let
   # An instance-key merge, the defect parity exists to catch: every loom reads godet's `tuck` vertex.
   merged = rel // {
     reaches = builtins.mapAttrs (_: r: r // { tuck = rel.reaches.godet.tuck; }) rel.reaches;
+    byNode = builtins.mapAttrs (
+      _: row:
+      let
+        godet = rel.byNode.godet;
+        tuck = builtins.head godet.reaches.tuck;
+      in
+      row
+      // {
+        reaches = row.reaches // {
+          inherit (godet.reaches) tuck;
+        };
+        vertices = row.vertices // {
+          ${tuck} = godet.vertices.${tuck};
+        };
+        instantiates = row.instantiates // {
+          ${tuck} = godet.instantiates.${tuck};
+        };
+        sites = row.sites // {
+          ${tuck} = godet.sites.${tuck};
+        };
+      }
+    ) rel.byNode;
   };
 in
 {
