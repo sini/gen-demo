@@ -51,6 +51,10 @@ let
   byShuttle = { shuttle, ... }: piece "plain-${shuttle}";
   knot = { loom, ... }: mark // names [ "fringe" ];
   cleared = { shuttle, ... }: { includes = if shuttle == "bone" then mkForce [ ] else [ ]; };
+  replace = {
+    includes = mkForce [ ];
+    weave = mkForce { marks = [ "plain" ]; };
+  };
   forced =
     { shuttle, ... }: if shuttle == "bone" then { weave = mkForce { marks = [ "plain" ]; }; } else { };
 in
@@ -76,6 +80,11 @@ in
     && woven [ "knot" ] "bone" byBobbin byShuttle == "plain-bone thread-silk"
     # bone's own class value takes the mark, and leaves the list
     && woven [ "pattern" ] "chapel" knot forced == "fringe-bone fringe-horn mark-horn plain"
+    && woven [ "knot" ] "chapel" mark replace == "plain"
+    && woven [ "knot" ] "chapel" replace mark == "plain"
+    && woven [ "knot" ] "chapel" ({ loom, ... }: mark) forced == "mark-horn plain"
+    && woven [ "knot" ] "bone" ({ loom, ... }: mark) forced == "plain"
+    && woven [ "knot" ] "horn" ({ loom, ... }: mark) forced == "mark-horn"
     # the knot lists nothing, so the default list stands
     &&
       woven [ "knot" ] "chapel" ({ loom, ... }: mark) (
