@@ -6,7 +6,7 @@
 # - a W1 chain: `t<i+1>` receives `t<i>`'s whole cell (`select = "cell"`), so `t4096` holds all 4097 spools;
 # - a twin ladder: `t<i+1>` receives `t<i>`'s cell by TWO routes, producers `a` and `b` (a merge at every level),
 #   so `t4096` holds the same 4097;
-# - an occurrence relay: `t1` receives `t0`'s cell, and every `t<i+1>` above receives only `t0`'s occurrence `own`
+# - an instance relay: `t1` receives `t0`'s cell, and every `t<i+1>` above receives only `t0`'s instance `own`
 #   from `t<i>`, so `t4096` holds two spools, `t0` and its own.
 # `forward` fills each target's carriage memos source first, so a read costs a constant stack depth however deep
 # the relay. Before that, these reads aborted with `max-call-depth exceeded`, a refusal `tryEval` cannot catch.
@@ -58,7 +58,7 @@ let
       bindings.node.name = n;
       classes.c = [ { spools.${n}.thread = n; } ];
     });
-    occurrenceIds = lib.genAttrs (map tn (hops ++ [ d ])) (_: {
+    instanceIds = lib.genAttrs (map tn (hops ++ [ d ])) (_: {
       c = [ "own" ];
     });
   };
@@ -102,7 +102,7 @@ in
         })
       ])
     );
-    occurrence = relay (
+    instance = relay (
       upward (
         i:
         if i == 0 then
@@ -117,7 +117,7 @@ in
             (route {
               name = "q${toString i}";
               node = tn i;
-              select.occurrence = {
+              select.instance = {
                 node = "t0";
                 class = "c";
                 id = "own";

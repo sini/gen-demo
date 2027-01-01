@@ -69,7 +69,7 @@ let
       bindings.node.name = n;
       classes.c = [ { spools.${n}.thread = n; } ];
     });
-    occurrenceIds = lib.genAttrs cells (_: {
+    instanceIds = lib.genAttrs cells (_: {
       c = [ "own" ];
     });
   };

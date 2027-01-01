@@ -1,6 +1,6 @@
 # `the-delivery-relation-and-its-requested-order` — den-hoag-zln6g stage 1. `project` publishes the
-# graph each node's order walks (`occurrenceGraph.<node>`: roots, successors and each item's element,
-# contributing occurrence and content), and `order` selects one of two disciplines over it.
+# graph each node's order walks (`contentGraph.<node>`: roots, successors and each item's element,
+# contributing instance and content), and `order` selects one of two disciplines over it.
 #
 #   R1 the declared order: `warp` reaches `selvage` and `bobbin`, `selvage -> pick -> nap` and
 #      `bobbin -> nap`; it delivers selvage bobbin pick nap, `nap` once.
@@ -9,7 +9,7 @@
 #   R3 the record is that graph: its roots and successors, read by element, are the authored
 #      includes, and a walk of it in the requested order is R2's list.
 #   R4 an applied body's inline position is an item: `weft`'s `heddle` instance reaches its body's
-#      content, whose element is its own, whose contributing occurrence is the instance, and whose
+#      content, whose element is its own, whose contributing id is the instance, and whose
 #      content is read from the record, never through the registry.
 #   R5 any other `order` is refused by name, catchably.
 {
@@ -88,8 +88,7 @@ let
   declared = projectWith { };
   requested = projectWith { order = "preorder"; };
   sequence = p: map marksOfModule p.nodes.warp.classes.nixos;
-  aligned =
-    p: p.nodes.warp.elementIds.nixos == sequence p && p.occurrenceIds.warp.nixos == sequence p;
+  aligned = p: p.nodes.warp.elementIds.nixos == sequence p && p.instanceIds.warp.nixos == sequence p;
   r1 =
     sequence declared == [
       "selvage"
@@ -131,7 +130,7 @@ let
     } g.roots).out;
   r3 =
     let
-      g = declared.occurrenceGraph.warp;
+      g = declared.contentGraph.warp;
       eid = k: g.items.${k}.eid;
     in
     map eid g.roots == [
@@ -155,7 +154,7 @@ let
     && map eid (walk g) == sequence requested;
   r4 =
     let
-      g = declared.occurrenceGraph.weft;
+      g = declared.contentGraph.weft;
       iid = builtins.head r.reaches.weft.heddle;
       inst = builtins.head g.roots;
       body = map (k: g.items.${k}) g.items.${inst}.successors;

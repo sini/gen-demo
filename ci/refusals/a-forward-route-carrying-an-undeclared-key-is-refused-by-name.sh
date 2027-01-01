@@ -32,7 +32,7 @@ row_a_forward_route_carrying_an_undeclared_key_is_refused_by_name='let
   projected = {
     nodes.pewter = { bindings.node.name = "pewter"; classes.weft = [ { spools.pewter.thread = "R"; } ]; };
     nodes.damask = { bindings.node.name = "damask"; classes.sett = [ { thread = "A"; } ]; };
-    occurrenceIds = { pewter.weft = [ "pewter" ]; damask.sett = [ "damask" ]; };
+    instanceIds = { pewter.weft = [ "pewter" ]; damask.sett = [ "damask" ]; };
   };
   at = r: (genDelivery.realize { } terminals (genDelivery.forward { routes.weft.pewter = [ r ]; } terminals projected).projected).weft.pewter;
   green = builtins.toJSON (at route);

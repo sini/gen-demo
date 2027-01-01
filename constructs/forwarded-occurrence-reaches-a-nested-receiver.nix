@@ -1,9 +1,9 @@
 # ── forwarded-occurrence-reaches-a-nested-receiver (ADR-0028; gen-delivery `forward`, den-hoag-6md1q C5) ──
 # Deliberately OUTSIDE `config.gen.composed`, the way C74 is: invented nodes and classes over the REAL
 # `genDelivery.forward` and `genDelivery.realize`, `project → forward → realize`. The projections are written by hand
-# (a cell's modules and the instance each belongs to, `occurrenceIds`), as `forward`'s lower-level resolved input.
+# (a cell's modules and the instance each belongs to, `instanceIds`), as `forward`'s lower-level resolved input.
 #
-# NESTED RECEIVER (spec G12): node `damask`'s occurrences, forwarded by `importsAt [ "spools" { dest = "name"; } ]`
+# NESTED RECEIVER (spec G12): node `damask`'s instances, forwarded by `importsAt [ "spools" { dest = "name"; } ]`
 # into node `pewter`'s attrsOf-submodule receiver (`shorthandOnlyDefinesConfig = true`, a `lines` and a `str`
 # option), beside pewter's own content (`R`, spindle `receiver`).
 #
@@ -33,13 +33,13 @@ let
       from = { inherit class node select; };
       recipe.importsAt = path;
     };
-  # cells: { <node>.<class> = [ [ <occurrence> <module> ] ]; }
+  # cells: { <node>.<class> = [ [ <instance> <module> ] ]; }
   projectedOf = cells: {
     nodes = builtins.mapAttrs (n: per: {
       bindings.node.name = n;
       classes = builtins.mapAttrs (_: map (p: builtins.elemAt p 1)) per;
     }) cells;
-    occurrenceIds = builtins.mapAttrs (_: builtins.mapAttrs (_: map builtins.head)) cells;
+    instanceIds = builtins.mapAttrs (_: builtins.mapAttrs (_: map builtins.head)) cells;
   };
 
   # ── the nested receiver ──
@@ -121,7 +121,7 @@ let
       check = f.check;
     };
   forwardNested = {
-    # one occurrence, group [ mA mB ]
+    # one instance, group [ mA mB ]
     oneOccurrence =
       nestedRun
         [
@@ -135,7 +135,7 @@ let
           ]
         ]
         [ (toPewter "declared") ];
-    # two occurrences, declared o1 then o2
+    # two instances, declared o1 then o2
     twoOccurrences =
       nestedRun
         [
@@ -149,7 +149,7 @@ let
           ]
         ]
         [ (toPewter "declared") ];
-    # equal content, distinct occurrences: both delivered
+    # equal content, distinct instances: both delivered
     equalContent =
       nestedRun
         [

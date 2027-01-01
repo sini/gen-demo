@@ -30,7 +30,7 @@ let
       bindings.node = { inherit name; };
       classes.weft = [ { threads = [ thread ]; } ];
     }) threads;
-    occurrenceIds = builtins.mapAttrs (name: _: { weft = [ "own-${name}" ]; }) threads;
+    instanceIds = builtins.mapAttrs (name: _: { weft = [ "own-${name}" ]; }) threads;
     containment.warp = {
       parent = null;
       marked = false;
