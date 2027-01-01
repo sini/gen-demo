@@ -1,8 +1,8 @@
 # A label is a plain aspect whose list holds a function of the loom: every loom that has the label is named on it.
 # A pattern, itself a function of the loom, brings the label, and the loom is named as if it listed the label itself:
-# the pattern received nothing but the loom. A sampler is made for one weaver of the loom. For whom would the
-# label below it stand, that weaver or the whole loom? Nobody says, so it is refused; once the loom reaches the
-# label another way as well, it is the loom's.
+# the pattern received nothing but the loom. A sampler is made for one weaver of the loom. It brings the label for that
+# weaver, and the function below it asks for the loom alone, so the loom is named there too. Each way brings what it does
+# not leave out itself.
 {
   asserts,
   genAspects,
@@ -96,11 +96,6 @@ let
     inherit built;
     isOpen = false;
   };
-  refused = {
-    built = "refused";
-    isOpen = true;
-  };
-
   labelled = {
     label = piece "label" // {
       includes = [ (ofLoom (piece "named")) ];
@@ -135,8 +130,8 @@ in
     ]
     # the same below a function that received only the loom
     && weave labelled [ "pattern" ] == weave labelled [ "label" ]
-    # below one that was made for a weaver nobody says for whom it stands
-    && weave labelled [ "sampler" ] == refused
+    # and below one that was made for a weaver
+    && weave labelled [ "sampler" ] == weave labelled [ "label" ]
     &&
       weave labelled [
         "sampler"
@@ -152,12 +147,15 @@ in
         "beam"
         "bell"
       ]
-    # The loom's own way cuts the bell and the sampler's does not: the bell would be missing without a word.
+    # The loom's own way cuts the bell and the sampler's does not: the sampler brings it.
     &&
       weave (framed { }) [
         "quiet"
         "sampler"
-      ] == refused
+      ] == has [
+        "beam"
+        "bell"
+      ]
     # Said on both ways it is gone, and listed by the loom it is there.
     &&
       weave (framed { without = [ "bell" ]; }) [
