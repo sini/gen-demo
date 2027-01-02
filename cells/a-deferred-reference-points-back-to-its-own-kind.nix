@@ -1,5 +1,5 @@
-# A deferred reference is looked up in the registry that holds it, so it points back to its own kind. One to another
-# kind is refused by name; the direct binding serves it.
+# A reference stated in `ownRefs` is looked up in the registry that holds it, so it points back to its own kind. One to
+# another kind is refused there by name; the direct binding serves it.
 {
   asserts,
   genMerge,
@@ -26,17 +26,10 @@ let
       ({ config, ... }: {
         options.lamps = mkInstanceRegistry { } schema.lamp;
         options.studios = mkInstanceRegistry {
-          refs.lamp =
-            if deferred then
-              {
-                instances = config.lamps;
-                deferred = true;
-              }
-            else
-              config.lamps;
-          refs.peer = {
-            instances = config.studios;
-            deferred = true;
+          ${if deferred then null else "refs"}.lamp = config.lamps;
+          ownRefs = {
+            peer = { };
+            ${if deferred then "lamp" else null} = { };
           };
         } schema.studio;
         config.lamps.amber = { };

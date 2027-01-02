@@ -29,14 +29,17 @@ let
         {
           options.traits = mkInstanceRegistry {
             inherit derive;
-            refs.needs =
-              if binding == "direct" then
-                config.otherTraits
-              else
-                {
-                  instances = if binding == "own" then config.traits else config.otherTraits;
+            ${if binding == "own" then "ownRefs" else "refs"}.needs =
+              {
+                own = { };
+                direct = config.otherTraits;
+                # the binding that read the other registry inside an entry and this one outside it
+                two-answers = {
+                  instances = config.otherTraits;
                   deferred = true;
                 };
+              }
+              .${binding};
             extraModules = [
               ({ config, ... }: {
                 options.neighbourTag = mkOption {
@@ -84,10 +87,10 @@ in
       "raw"
     ]
     &&
-      tags (read "other" null) == [
-        "other"
-        "raw"
-        "raw"
+      map (v: (builtins.tryEval v).success) (tags (read "two-answers" null)) == [
+        false
+        false
+        false
       ]
     &&
       tags (read "direct" null) == [
