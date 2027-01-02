@@ -27,6 +27,6 @@ in
     && gUndec.decision == "undefined"
     && gWithheld.decision == "withheld"
     && !(builtins.tryEval (fleetWithheld.aggregate.facts "g")).success
-    && !(builtins.tryEval (builtins.deepSeq fleetUnregistered fleetUnregistered)).success
+    && !(builtins.tryEval (builtins.length fleetUnregistered.declarations)).success
   );
 }
