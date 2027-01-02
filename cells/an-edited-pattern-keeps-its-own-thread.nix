@@ -20,8 +20,10 @@ let
     aspectModules = [ (genRules.lambdasMount "lambdas") ];
   };
   id = inputs.gen.lib.substrate.identity.hashIdentity "entity" [ "name" ] (_: "loom");
-  clothFrom =
-    pattern: list:
+  clothFrom = clothLess { };
+  # `cuts`: what the loom leaves out
+  clothLess =
+    cuts: pattern: list:
     let
       values =
         (genMerge.evalModuleTree { } [
@@ -63,7 +65,7 @@ let
               marked = false;
               bindings = { };
             };
-            cuts = { };
+            inherit cuts;
           }
           {
             loom = {
@@ -126,6 +128,12 @@ in
         "dyed on loom"
         "silk"
       ]
+    # a loom that leaves the trim out still weaves the edited pattern
+    &&
+      clothLess { loom = [ "trim" ]; } (mark "linen") (a: [
+        (a.pattern // mark "wool")
+        a.trim
+      ]) == [ "wool" ]
     && refuses (dyed (a: [ (a.pattern // mark "wool") ]))
     && refuses (dyed (a: [ (trimmed a) ]))
   );
