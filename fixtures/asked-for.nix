@@ -165,6 +165,8 @@ in
     {
       # what the scope has, where the two readings agree
       has = if woven == "refused" || woven == asked then woven else { inherit woven asked; };
+      # what an engine builds the scope from
+      modules = projected.nodes.${at}.classes.weave or [ ];
       # for one who asked, and for all who did
       leadsFor = leads graph.occurrenceAt;
       leadsForAny = leads (item: {
