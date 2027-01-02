@@ -30,27 +30,9 @@
   genValues,
 }:
 let
-  # den-hoag-8hlo3: `interfacing`'s function definition (`gen-modules/interfacing.nix`) is inline content,
-  # so it is a node of its own, `interfacing/includes/<address>`, its parent `interfacing`. Its address
-  # starts with its path module's anchor, the corpus source's store path, so it is read by structure:
-  # one such node, its anchor naming the module file, then the option path.
-  anon = builtins.filter (n: builtins.match "interfacing/includes/.*" n != null) c16Facts.nodes;
-  anonAddress = builtins.fromJSON (
-    builtins.head (builtins.match "interfacing/includes/(.*)" (builtins.head anon))
-  );
-  anonIsDeclared =
-    builtins.length anon == 1
-    && c16Facts.parentOf.${builtins.head anon} == "interfacing"
-    && builtins.match "k.*%2Fgen-modules%2Finterfacing.nix" (builtins.head anonAddress) != null
-    &&
-      builtins.tail anonAddress == [
-        "aspects"
-        "interfacing"
-        "includes"
-        0
-      ];
   # The guard `bartack.includes` places at position 1 is an anonymous parametric declaration, so a node
-  # of its own, `bartack/includes/<address>`, its parent `bartack`, read by structure as `anon` is.
+  # of its own, `bartack/includes/<address>`, its parent `bartack`, read by structure: its anchor names the corpus file,
+  # then the option path.
   placed = builtins.filter (n: builtins.match "bartack/includes/.*" n != null) c16Facts.nodes;
   placedAddress = builtins.fromJSON (
     builtins.head (builtins.match "bartack/includes/(.*)" (builtins.head placed))
@@ -79,8 +61,7 @@ in
     # `__guard` and is therefore NOT a guard leaf — so the node would be silently
     # ABSENT from this list rather than present. The membership assertion below
     # discriminates the fix from the defect on its own, without reading the value.
-    anonIsDeclared
-    && placedIsDeclared
+    placedIsDeclared
     &&
       c16Facts.nodes == [ "bartack" ]
       ++ placed
@@ -90,9 +71,6 @@ in
         "hemline/placket"
         "hemline/placket/eyelet"
         "interfacing"
-      ]
-      ++ anon
-      ++ [
         "selvage"
         "stitch"
         "stitch/trim"
@@ -106,9 +84,6 @@ in
         "hemline/placket"
         "hemline/placket/eyelet"
         "interfacing"
-      ]
-      ++ anon
-      ++ [
         "selvage"
         "stitch"
         "stitch/trim"
@@ -166,10 +141,6 @@ in
           to = "hemline/placket";
         }
         {
-          from = builtins.head anon;
-          to = "interfacing";
-        }
-        {
           from = "stitch/trim";
           to = "stitch";
         }
@@ -198,6 +169,11 @@ in
         (builtins.head placed)
         "hemline/placket"
       ]
+    # `interfacing`'s second definition is a module function (`gen-modules/interfacing.nix`). It is a
+    # definition of the aspect, not an include: the aspect declares what its include list names and no
+    # node of its own making.
+    && c16Facts.includesOf."interfacing" == [ "selvage" ]
+    && c16Assembled.nodes."interfacing".labelledEdges.declares == [ "selvage" ]
     # O6 — the query walks the scope the union produced.
     &&
       c16Follow "hemline" (genScope.wfl.star (genScope.wfl.lit "contains")) == [
@@ -253,7 +229,6 @@ in
         "hemline/facing"
         "hemline/placket/eyelet"
       ]
-      ++ anon
       ++ [
         "selvage"
         "stitch/trim"

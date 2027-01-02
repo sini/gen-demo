@@ -5,8 +5,7 @@
 # the guard has no row, a row for another position or a second row, or if it gains an edge.
 #
 # The manifest resolves every edge of a federation. So `mill` is federated too, for `mill/stitch`, and
-# of the corpus only `bartack` and the `hemline` it includes: `interfacing` holds an anonymous include,
-# which gen-link refuses by name. `aspect-bartack-barestring-edge.nix` pins the three edges the same list does have.
+# of the corpus only `bartack` and the `hemline` it includes. `aspect-bartack-barestring-edge.nix` pins the three edges the same list does have.
 {
   asserts,
   c16Cnf,

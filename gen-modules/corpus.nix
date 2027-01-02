@@ -287,7 +287,7 @@ in
     # ── C113 — A NODE RECEIVES WHAT ITS ASPECTS INCLUDE ──
     # `interfacing` carries no `nixos` here; it includes `selvage`, which does. Its second definition
     # is `interfacing.nix`, a `{ config, ... }:` function in its own file: the split shape, whose
-    # function part delivers too. No host lists either aspect; C113's own projection reads them.
+    # function definition delivers too. No host lists either aspect; C113's own projection reads them.
     aspects.selvage.nixos.environment.etc."gen-demo/selvage".text = "selvage";
     aspects.interfacing.includes = [ "selvage" ];
   };
